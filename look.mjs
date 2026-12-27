@@ -66,6 +66,7 @@ export default {
 		'wordmark-background': 'var(--brand)',
 		'wordmark-foreground': 'var(--brand-foreground)',
 		'wordmark-inset': '1rem',
+		'foot-name-height': '11rem',
 		'menu-font': font( 'display' ),
 		'menu-size': '1.1875rem',
 		'menu-weight': '700',
