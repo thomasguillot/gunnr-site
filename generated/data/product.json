@@ -1,0 +1,490 @@
+{
+	"name": "Gunnr",
+	"version": "1.0.0",
+	"requires": "7.2",
+	"tested": "7.2",
+	"php": "8.3",
+	"patterns": [
+		{
+			"slug": "author-card",
+			"title": "Author Card",
+			"description": "A writer: initials, name, a short biography and a link to their stories.",
+			"categories": [
+				"gunnr",
+				"team",
+				"about"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "fact-box",
+			"title": "Fact Box",
+			"description": "What a reader needs in a few lines: where, when, how much.",
+			"categories": [
+				"gunnr-story-parts",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "footer-simple",
+			"title": "Footer, Simple",
+			"description": "One line: the site title, the menu and the credit.",
+			"categories": [
+				"footer"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "footer",
+			"title": "Footer",
+			"description": "The site title at poster size over three columns: about, the most used sections and the latest stories. Small print below.",
+			"categories": [
+				"footer"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "header-masthead",
+			"title": "Header, Masthead",
+			"description": "The site title across the page like a front cover, with the tagline above and the menu on a line below.",
+			"categories": [
+				"header"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "header",
+			"title": "Header",
+			"description": "The site title on a block of color, the menu and a search button that opens a field.",
+			"categories": [
+				"header"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "key-figures",
+			"title": "Key Figures",
+			"description": "Three large numbers, each with a line that says what it counts.",
+			"categories": [
+				"gunnr-story-parts",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "latest-five",
+			"title": "Latest Five",
+			"description": "The five newest stories, numbered with large numerals.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "lead-split",
+			"title": "Lead Story in Color",
+			"description": "One story on the main color of the style: a poster headline beside a tall picture.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "lead-story",
+			"title": "Lead Story with Latest Five",
+			"description": "The lead story with its headline on a block of color across the picture, beside a numbered list of the five newest stories.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "listings",
+			"title": "Listings",
+			"description": "What is on and when, as a table with dates, events and places.",
+			"categories": [
+				"gunnr-story-parts",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "long-read",
+			"title": "Long Read Band",
+			"description": "A long read across the whole page in the main color of the style, with a poster headline under a wide picture.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "more-and-picks",
+			"title": "More Stories and Editor’s Picks",
+			"description": "More of your stories as a dated list. It goes on after the lead and the latest five, beside a rail with the other stories you have made sticky. A site with a page at the address “newsletter” gets a box that links to it.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "navigation-overlay",
+			"title": "Navigation Overlay",
+			"description": "The small-screen menu in the main color of the style: the site title and a close button, the menu in poster type and a search field.",
+			"categories": [
+				"navigation"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "newsletter",
+			"title": "Newsletter Band",
+			"description": "A sign-up band in the main color of the style. The button is a link: put the sign-up form of your newsletter plugin in its place.",
+			"categories": [
+				"gunnr",
+				"call-to-action",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "opinion",
+			"title": "Opinion Row",
+			"description": "Four columns with the portraits of their writers.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "photo-essay",
+			"title": "Photo Essay",
+			"description": "A wide picture and two smaller ones, with a caption column that reads as a story.",
+			"categories": [
+				"gunnr",
+				"gallery"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "pull-quote",
+			"title": "Pull Quote",
+			"description": "A loud quote between two rules, with its speaker.",
+			"categories": [
+				"gunnr",
+				"testimonials",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "question-and-answer",
+			"title": "Questions and Answers",
+			"description": "An interview as questions and answers, with the questions in bold type.",
+			"categories": [
+				"gunnr-story-parts",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "related",
+			"title": "Related Stories",
+			"description": "Three stories from the same section as the one being read. In other places, the latest three.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "review",
+			"title": "Review",
+			"description": "A verdict with a score, the case for and against, and the details of the thing reviewed.",
+			"categories": [
+				"gunnr-story-parts",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "section-cards",
+			"title": "Section Cards",
+			"description": "A section of the magazine as four cards in a row, on the paper color.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "section-columns",
+			"title": "Section Columns",
+			"description": "A section of the magazine as three columns of text and pictures, divided by hairlines.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "section-heading",
+			"title": "Section Heading",
+			"description": "A heading under a rule, and a link at the other end.",
+			"categories": [
+				"gunnr",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "section-row",
+			"title": "Section Row",
+			"description": "A section of the magazine, chosen from its most used categories: one large story and four small ones.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "story-grid",
+			"title": "Story Grid",
+			"description": "Six stories as a grid of cards with excerpts.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "story-list",
+			"title": "Story List, Compact",
+			"description": "Nine headlines in three ruled columns, without pictures.",
+			"categories": [
+				"gunnr",
+				"query",
+				"posts"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "timeline",
+			"title": "Timeline",
+			"description": "Moments in order, each with its time. Any unit works: years, hours, chapters.",
+			"categories": [
+				"gunnr-story-parts",
+				"text"
+			],
+			"inserter": true
+		}
+	],
+	"templates": [
+		"404",
+		"archive",
+		"author",
+		"front-page",
+		"index",
+		"page-no-title",
+		"page",
+		"search",
+		"single-long-read",
+		"single"
+	],
+	"changelog": [
+		{
+			"version": "1.0.0",
+			"changes": [
+				"First version.",
+				"A front page that fills itself: the lead story, the five newest, rows for your sections, a long read, opinion, more stories and editor's picks.",
+				"Six styles, each by day and by night: Signal, Gazette, Velvet, Citrus, Fern and Concrete, with palettes and typesets to mix.",
+				"Story pictures in the tones of the style, through the duotone filter of WordPress.",
+				"Section styles for the Group block: Color, Deep, Ink and Paper.",
+				"Seventeen magazine patterns and six for use inside a story, two headers and two footers.",
+				"Templates for the front page, sections, authors, search, the not-found page, stories, Long Read, pages, and Page, No Title.",
+				"Right-to-left support, and an accessibility pass: accessibility.txt says what was tested."
+			]
+		}
+	],
+	"families": [
+		{
+			"slug": "signal",
+			"title": "Signal",
+			"natural": "day",
+			"sides": {
+				"day": {
+					"slug": "signal",
+					"title": "Signal",
+					"print": [
+						"#17110f",
+						"#cf0a1d",
+						"#ffffff"
+					],
+					"hasPrint": false
+				},
+				"night": {
+					"slug": "signal-night",
+					"title": "Signal, Night",
+					"print": [
+						"#17110f",
+						"#cf0a1d",
+						"#ffffff"
+					],
+					"hasPrint": false
+				}
+			}
+		},
+		{
+			"slug": "gazette",
+			"title": "Gazette",
+			"natural": "night",
+			"sides": {
+				"night": {
+					"slug": "gazette",
+					"title": "Gazette, Night",
+					"print": [
+						"#0b1533",
+						"#3a5396",
+						"#dfe7fb"
+					],
+					"hasPrint": true
+				},
+				"day": {
+					"slug": "gazette-day",
+					"title": "Gazette, Day",
+					"print": [
+						"#14296b",
+						"#3b55ad",
+						"#f6e7c2"
+					],
+					"hasPrint": true
+				}
+			}
+		},
+		{
+			"slug": "velvet",
+			"title": "Velvet",
+			"natural": "night",
+			"sides": {
+				"night": {
+					"slug": "velvet",
+					"title": "Velvet, Night",
+					"print": [
+						"#0d0b0c",
+						"#8a2f57",
+						"#ffc4d8"
+					],
+					"hasPrint": true
+				},
+				"day": {
+					"slug": "velvet-day",
+					"title": "Velvet, Day",
+					"print": [
+						"#160d11",
+						"#8f2454",
+						"#ff9cc0"
+					],
+					"hasPrint": true
+				}
+			}
+		},
+		{
+			"slug": "citrus",
+			"title": "Citrus",
+			"natural": "day",
+			"sides": {
+				"day": {
+					"slug": "citrus",
+					"title": "Citrus, Day",
+					"print": [
+						"#0c1c4a",
+						"#2747a3",
+						"#ffe978"
+					],
+					"hasPrint": true
+				},
+				"night": {
+					"slug": "citrus-night",
+					"title": "Citrus, Night",
+					"print": [
+						"#0c1c4a",
+						"#2f52b8",
+						"#fff3b0"
+					],
+					"hasPrint": true
+				}
+			}
+		},
+		{
+			"slug": "fern",
+			"title": "Fern",
+			"natural": "night",
+			"sides": {
+				"night": {
+					"slug": "fern",
+					"title": "Fern, Night",
+					"print": [
+						"#062414",
+						"#2f7d46",
+						"#dcefc4"
+					],
+					"hasPrint": true
+				},
+				"day": {
+					"slug": "fern-day",
+					"title": "Fern, Day",
+					"print": [
+						"#0c3a20",
+						"#2f8a52",
+						"#f2f8ee"
+					],
+					"hasPrint": true
+				}
+			}
+		},
+		{
+			"slug": "concrete",
+			"title": "Concrete",
+			"natural": "day",
+			"sides": {
+				"day": {
+					"slug": "concrete",
+					"title": "Concrete, Day",
+					"print": [
+						"#1a1b1c",
+						"#ecece9"
+					],
+					"hasPrint": true
+				},
+				"night": {
+					"slug": "concrete-night",
+					"title": "Concrete, Night",
+					"print": [
+						"#141516",
+						"#dededa"
+					],
+					"hasPrint": true
+				}
+			}
+		}
+	]
+}

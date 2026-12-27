@@ -1,0 +1,53 @@
+{
+	"styles": [
+		{
+			"slug": "signal",
+			"title": "Signal"
+		},
+		{
+			"slug": "signal-night",
+			"title": "Signal, Night"
+		},
+		{
+			"slug": "gazette",
+			"title": "Gazette, Night"
+		},
+		{
+			"slug": "gazette-day",
+			"title": "Gazette, Day"
+		},
+		{
+			"slug": "velvet",
+			"title": "Velvet, Night"
+		},
+		{
+			"slug": "velvet-day",
+			"title": "Velvet, Day"
+		},
+		{
+			"slug": "citrus",
+			"title": "Citrus, Day"
+		},
+		{
+			"slug": "citrus-night",
+			"title": "Citrus, Night"
+		},
+		{
+			"slug": "fern",
+			"title": "Fern, Night"
+		},
+		{
+			"slug": "fern-day",
+			"title": "Fern, Day"
+		},
+		{
+			"slug": "concrete",
+			"title": "Concrete, Day"
+		},
+		{
+			"slug": "concrete-night",
+			"title": "Concrete, Night"
+		}
+	],
+	"palettes": []
+}

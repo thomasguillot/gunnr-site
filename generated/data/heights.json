@@ -1,0 +1,42 @@
+{
+	"form-guide": {
+		"first": 91,
+		"tallest": 91
+	},
+	"lineup": {
+		"first": 868,
+		"tallest": 868
+	},
+	"liveblog-entries": {
+		"first": 1990,
+		"tallest": 1990
+	},
+	"liveblog": {
+		"first": 2204,
+		"tallest": 2204
+	},
+	"match-stats": {
+		"first": 267,
+		"tallest": 267
+	},
+	"player-card": {
+		"first": 396,
+		"tallest": 396
+	},
+	"scoreboard": {
+		"first": 315,
+		"tallest": 315
+	},
+	"standings-short": {
+		"first": 506,
+		"tallest": 506
+	},
+	"standings": {
+		"first": 506,
+		"tallest": 506
+	},
+	"timeline": {
+		"first": 468,
+		"tallest": 468
+	}
+}
