@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { defineSite, root } from 'documentation-site/config';
 
 // The names that the demos had before. Every page of today redirects from its old address, with and without the slash at the end.
-const renamed = { 'ellery-post': 'gunnr', 'two-blocks-over': 'citrus', 'doors-at-eight': 'velvet' };
+const renamed = { 'ellery-post': 'home', 'two-blocks-over': 'away', 'doors-at-eight': 'third' };
 const pagesOf = ( name ) => {
 	const folder = join( root, 'generated/demo', name );
 	return existsSync( folder ) ? readdirSync( folder, { recursive: true } ).map( String ).filter( ( file ) => /(^|\/)index\.html$/.test( file ) ).map( ( file ) => file.replace( /index\.html$/, '' ) ).sort() : [];
@@ -32,16 +32,15 @@ export default defineSite( {
 	links: [ { text: 'About', href: '/about/' } ],
 	menu: { text: 'Styles', href: '/styles/' },
 	sources: {
-		// The names of the demos are newer than release 1.0.0, so this is the main branch until the next one.
-		gunnr: { repository: 'https://github.com/thomasguillot/gunnr.git', ref: 'main' },
+		gunnr: { repository: 'https://github.com/thomasguillot/gunnr.git', ref: '1.0.0' },
 		// For the live examples on Match day.
 		gaffr: { repository: 'https://github.com/thomasguillot/gaffr.git', ref: '1.0.0', build: [ 'npm ci --no-audit --no-fund', 'npm run build' ] },
 	},
-	// The three magazines. `seed` picks the content, and `search` is the word of the one page of results.
+	// The three magazines, named like the styles they wear. `seed` picks the content, and `search` is the word of the one page of results.
 	demos: [
-		{ href: '/demo/gunnr/', name: 'Gunnr', seed: 'gunnr', search: 'goal', blueprint: 'demo/gunnr/blueprint.json' },
-		{ href: '/demo/citrus/', name: 'Citrus', seed: 'citrus', search: 'soup', blueprint: 'demo/citrus/blueprint.json' },
-		{ href: '/demo/velvet/', name: 'Velvet', seed: 'velvet', search: 'record', blueprint: 'demo/velvet/blueprint.json' },
+		{ href: '/demo/home/', name: 'Home', seed: 'home', search: 'goal', blueprint: 'demo/home/blueprint.json' },
+		{ href: '/demo/away/', name: 'Away', seed: 'away', search: 'soup', blueprint: 'demo/away/blueprint.json' },
+		{ href: '/demo/third/', name: 'Third', seed: 'third', search: 'record', blueprint: 'demo/third/blueprint.json' },
 	],
 	moved,
 	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}' },
@@ -87,7 +86,7 @@ export default defineSite( {
 		{
 			title: 'Styles and patterns',
 			pages: [
-				{ text: 'Styles', href: '/styles/', doc: 'styles.md', keywords: 'color palette dark mode light mode night day variation' },
+				{ text: 'Styles', href: '/styles/', doc: 'styles.md', keywords: 'color palette dark light kit variation home away third fourth goalkeeper' },
 				{ text: 'Patterns', href: '/patterns/', doc: 'patterns.md', keywords: 'review fact box timeline listings quote grid newsletter' },
 				{ text: 'Templates', href: '/templates/', doc: 'templates.md', keywords: 'layout archive category author search 404' },
 			],

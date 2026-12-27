@@ -17,15 +17,15 @@
 				},
 				{
 					"heading": "try-it-with-a-demo-first",
-					"content": "Gunnr, about soccer"
+					"content": "Home, about soccer"
 				},
 				{
 					"heading": "try-it-with-a-demo-first",
-					"content": "Citrus, about food and the city"
+					"content": "Away, about food and the city"
 				},
 				{
 					"heading": "try-it-with-a-demo-first",
-					"content": "Velvet, about music and film"
+					"content": "Third, about music and film"
 				},
 				{
 					"heading": "try-it-with-a-demo-first",
@@ -81,7 +81,7 @@
 				},
 				{
 					"heading": "take-a-first-look",
-					"content": "**Your style.** Go to **Appearance**, **Editor**, **Styles**, choose **Browse styles** and pick one of the six, by day or by night."
+					"content": "**Your style.** Go to **Appearance**, **Editor**, **Styles**, choose **Browse styles** and pick one of the five."
 				},
 				{
 					"heading": "take-a-first-look",
@@ -236,7 +236,7 @@
 				},
 				{
 					"heading": "if-the-picture-has-other-colors-on-the-front-page",
-					"content": "Every style but Signal prints the pictures in lists in its own colors. The story itself shows them in full color. Styles says how to turn that off."
+					"content": "Every style but Home prints the pictures in lists in its own colors. The story itself shows them in full color. Styles says how to turn that off."
 				}
 			],
 			"headings": [
@@ -691,12 +691,12 @@
 	},
 	{
 		"title": "Styles",
-		"description": "Six styles, each by day and by night, or light and dark. A style sets the colors, type, texture, corners and rules. Its title says which side it is, such as Gazette, Night.",
+		"description": "Five styles, named like the kits of a team: Home, Away, Third, Fourth and Goalkeeper. A style sets the colors, type, texture, corners and rules.",
 		"url": "/styles/",
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: color palette dark mode light mode night day variation"
+					"content": "Keywords: color palette dark light kit variation home away third fourth goalkeeper"
 				},
 				{
 					"content": "This page is for site owners. After it, you can pick a style, mix two of them and color a part of a page."
@@ -711,28 +711,24 @@
 					"content": "Choose the **Review** button at the bottom of the screen, then **Save**."
 				},
 				{
-					"heading": "signal",
-					"content": "White, red and near-black, with bold capitals over sentence-case headlines. Square corners, no texture. By day it is the default, and WordPress lists it as **Default**."
+					"heading": "home",
+					"content": "White, red and near-black, with bold capitals over sentence-case headlines. Square corners, no texture. It is the default, and WordPress lists it as **Default**."
 				},
 				{
-					"heading": "gazette",
-					"content": "Navy and pale gold, with serif headlines, thin rules and column lines."
-				},
-				{
-					"heading": "velvet",
-					"content": "Black and pink, with lighter capitals, round corners, pill labels and halftone dots."
-				},
-				{
-					"heading": "citrus",
+					"heading": "away",
 					"content": "Yellow and navy, with heavy capitals set tight, thick rules and broad diagonal stripes, like a market awning."
 				},
 				{
-					"heading": "fern",
-					"content": "Green and off-white, with medium-weight headlines in sentence case, slightly round corners and ruled paper."
+					"heading": "third",
+					"content": "Black and pink, with lighter capitals, round corners, pill labels and halftone dots."
 				},
 				{
-					"heading": "concrete",
-					"content": "Gray and orange, with heavy headlines, sans-serif text, thin rules and grid paper."
+					"heading": "fourth",
+					"content": "Navy and pale gold, with serif headlines, thin rules and column lines."
+				},
+				{
+					"heading": "goalkeeper",
+					"content": "Green and off-white, with medium-weight headlines in sentence case, slightly round corners and ruled paper."
 				},
 				{
 					"heading": "mix-your-own",
@@ -752,7 +748,7 @@
 				},
 				{
 					"heading": "pictures-in-the-styles-tones",
-					"content": "Every style but Signal prints the pictures in story lists in its own tones, so any photo sits well on a colored page. The picture at the top of an article, and those in its text, keep their colors."
+					"content": "Every style but Home prints the pictures in story lists in its own tones, so any photo sits well on a colored page. The picture at the top of an article, and those in its text, keep their colors."
 				},
 				{
 					"heading": "pictures-in-the-styles-tones",
@@ -794,7 +790,7 @@
 				},
 				{
 					"heading": "color-one-section",
-					"content": "| Style | What it does                                                          |\n| ----- | --------------------------------------------------------------------- |\n| Ink   | The other side of the style: night on a day page, day on a night page |",
+					"content": "| Style | What it does                                                               |\n| ----- | -------------------------------------------------------------------------- |\n| Ink   | The page’s colors turned around: dark on a light page, light on a dark one |",
 					"table": "table-0"
 				},
 				{
@@ -813,28 +809,24 @@
 			],
 			"headings": [
 				{
-					"id": "signal",
-					"content": "Signal"
+					"id": "home",
+					"content": "Home"
 				},
 				{
-					"id": "gazette",
-					"content": "Gazette"
+					"id": "away",
+					"content": "Away"
 				},
 				{
-					"id": "velvet",
-					"content": "Velvet"
+					"id": "third",
+					"content": "Third"
 				},
 				{
-					"id": "citrus",
-					"content": "Citrus"
+					"id": "fourth",
+					"content": "Fourth"
 				},
 				{
-					"id": "fern",
-					"content": "Fern"
-				},
-				{
-					"id": "concrete",
-					"content": "Concrete"
+					"id": "goalkeeper",
+					"content": "Goalkeeper"
 				},
 				{
 					"id": "mix-your-own",
@@ -1099,7 +1091,7 @@
 				},
 				{
 					"heading": "how-a-style-works",
-					"content": "Each color holds its day and its night side in one value, with the CSS function `light-dark()`. A style says which side it shows. The section style **Ink** switches to the other one, and everything inside follows."
+					"content": "Each color holds two values, the one of the page and its reverse, with the CSS function `light-dark()`. A style says which of CSS’s two color schemes its page uses. The section style **Ink** switches to the other one, and everything inside follows."
 				},
 				{
 					"heading": "how-a-style-works",
@@ -1148,7 +1140,7 @@
 	},
 	{
 		"title": "Add a style",
-		"description": "Make a seventh style, by day and by night, that passes the same checks as the others.",
+		"description": "Make a sixth style that passes the same checks as the others.",
 		"url": "/develop/add-a-style/",
 		"structuredData": {
 			"contents": [
@@ -1163,23 +1155,27 @@
 				},
 				{
 					"heading": "1-the-colors",
-					"content": "Add the style to `STYLES`. Each side has twelve colors, in the order of `NAMES`: base, surface, ink, muted, line, accent, accent ink, link, spot, spot ink, deep and deep ink. `scheme` is its natural side."
+					"content": "Add the style to `STYLES`. `page` holds the colors of the page, and `reverse` those of a section in the **Ink** style. Each is twelve colors, in the order of `NAMES`: base, surface, ink, muted, line, accent, accent ink, link, spot, spot ink, deep and deep ink. `scheme` is `light` for a light page and `dark` for a dark one."
 				},
 				{
 					"heading": "2-the-strip-behind-the-lead",
-					"content": "Add it to `BANDS`, by day and by night. It must differ from the accent, or the block behind the site title gets lost."
+					"content": "Add it to `BANDS`, for the page and in reverse. It must differ from the accent, or the block behind the site title gets lost."
 				},
 				{
 					"heading": "3-the-tones-of-the-pictures",
 					"content": "Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray."
 				},
 				{
-					"heading": "4-the-shape",
-					"content": "Add it to `SHAPE`. `texture` is a name from `TEXTURES` and `type` a name from `TYPE`."
+					"heading": "4-the-shape-and-the-type",
+					"content": "Add it to `SHAPE`. `texture` is a name from `TEXTURES`."
 				},
 				{
-					"heading": "4-the-shape",
+					"heading": "4-the-shape-and-the-type",
 					"content": "A new texture is a CSS background drawn in `currentColor`. Keep it faint, because text sits on it."
+				},
+				{
+					"heading": "4-the-shape-and-the-type",
+					"content": "Then add its headlines and reading text to `TYPE`. Start from a copy of another entry."
 				},
 				{
 					"heading": "5-build-and-check",
@@ -1187,11 +1183,11 @@
 				},
 				{
 					"heading": "5-build-and-check",
-					"content": "The first writes `12-harbor.json` and `13-harbor-night.json` in `styles/`, and a palette in `styles/colors/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak."
+					"content": "The first writes `05-harbor.json` in `styles/`, a palette in `styles/colors/` and a typeset in `styles/typography/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak. `tests/php/templates-test.php` lists the styles by title, so add yours there."
 				},
 				{
 					"heading": "6-look-at-it",
-					"content": "Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these by day and by night:"
+					"content": "Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these:"
 				},
 				{
 					"heading": "6-look-at-it",
@@ -1228,8 +1224,8 @@
 					"content": "3. The tones of the pictures"
 				},
 				{
-					"id": "4-the-shape",
-					"content": "4. The shape"
+					"id": "4-the-shape-and-the-type",
+					"content": "4. The shape and the type"
 				},
 				{
 					"id": "5-build-and-check",
@@ -1309,7 +1305,7 @@
 				},
 				{
 					"heading": "4-build-then-fit-it",
-					"content": "`TYPE` has an entry for each type option. Change the ones that use the family."
+					"content": "`TYPE` has an entry for each style. Change the ones that use the family."
 				},
 				{
 					"heading": "5-finish",
@@ -1389,7 +1385,7 @@
 				},
 				{
 					"heading": "3-a-style-of-your-own",
-					"content": "Every color has a day and a night side, in `light-dark()`. The colors under `custom`, `color` repeat the palette for the section styles, so change both."
+					"content": "Every color holds two values in `light-dark()`: the one of the page, and its reverse, which the **Ink** section style shows. The colors under `custom`, `color` repeat the palette for the section styles, so change both."
 				},
 				{
 					"heading": "4-templates-and-patterns",
@@ -1470,7 +1466,7 @@
 				},
 				{
 					"heading": "what-the-theme-does",
-					"content": "Text has a contrast of at least 5.18:1 in all six styles, by day and by night. The rule asks for 4.5:1."
+					"content": "Text has a contrast of at least 5.18:1 in all five styles. The rule asks for 4.5:1."
 				},
 				{
 					"heading": "what-the-theme-does",
@@ -1518,7 +1514,7 @@
 				},
 				{
 					"heading": "what-is-up-to-you",
-					"content": "**Pictures that need their color.** Every style but Signal prints pictures in lists in its own colors. If color carries the point, say it in the caption too."
+					"content": "**Pictures that need their color.** Every style but Home prints pictures in lists in its own colors. If color carries the point, say it in the caption too."
 				},
 				{
 					"heading": "what-is-up-to-you",

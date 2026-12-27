@@ -4,18 +4,19 @@ import { join } from 'node:path';
 import { collect, folderOf, needFiles } from 'documentation-site/files';
 import { json, themeFacts } from 'documentation-site/wordpress';
 import look from '../look.mjs';
-import { choicesOf, designOf, duotonesOf, familiesOf } from './design.mjs';
+import { choicesOf, designOf, duotonesOf, kitsOf } from './design.mjs';
 
 needFiles( { gunnr: [ 'theme.json', 'style.css', 'readme.txt' ], gaffr: [ 'src' ] } );
 const [ folder, gaffr ] = [ 'gunnr', 'gaffr' ].map( folderOf );
 const { save, saveFont, write } = collect();
-const { families, variations } = familiesOf( folder );
+const kits = kitsOf( folder );
+const styles = kits.map( ( { slug, title } ) => ( { slug, title } ) );
 
-save( 'styles/look.css', designOf( { folder, look, wears: { colors: 'signal', scheme: 'light' }, band: { slug: 'gaffr', colors: 'fern', scheme: 'dark' }, saveFont } ) );
-save( 'styles/choices.css', choicesOf( { families, variations } ) );
-save( 'data/choices.json', { styles: families.flatMap( ( { sides } ) => Object.values( sides ) ).map( ( { slug, title } ) => ( { slug, title } ) ), palettes: [] } );
-save( 'data/duotones.json', duotonesOf( families ) );
-save( 'data/product.json', { ...themeFacts( folder ), families } );
+save( 'styles/look.css', designOf( { folder, look, wears: 'home', band: { slug: 'gaffr', wears: 'goalkeeper' }, saveFont } ) );
+save( 'styles/choices.css', choicesOf( kits ) );
+save( 'data/choices.json', { styles, palettes: [] } );
+save( 'data/duotones.json', duotonesOf( kits ) );
+save( 'data/product.json', { ...themeFacts( folder ), styles } );
 // The names of the blocks in the live examples.
 save( 'data/blocks.json', readdirSync( join( gaffr, 'src' ) ).filter( ( name ) => existsSync( join( gaffr, 'src', name, 'block.json' ) ) ).map( ( slug ) => ( { slug, title: json( gaffr, 'src', slug, 'block.json' ).title } ) ) );
 write( [ 'gunnr', 'gaffr' ] );

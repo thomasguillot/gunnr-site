@@ -1,6 +1,6 @@
 // Takes the pictures of the documentation from the demo magazines of the theme in sources/, on throwaway sites. All come from the magazine
-// called Gunnr in Signal, the style a new site has: the templates (t-*), patterns (p-*), headers (h-*) and editor (e-*). shot-* is its front
-// page in every style, and only demo-citrus and demo-velvet show the other two magazines.
+// Home in the style Home, which a new site has: the templates (t-*), patterns (p-*), headers (h-*) and editor (e-*). shot-* is its front
+// page in every style, and only demo-away and demo-third show the other two magazines.
 // Needs a browser once: npx playwright-core install chromium. A name or two limits it, such as "t- e-sticky".
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -9,7 +9,7 @@ import { folderOf } from 'documentation-site/files';
 import { api, close, editor, finish, open, origin, show, visit } from 'documentation-site/playground';
 
 const theme = folderOf( 'gunnr' );
-const { families, patterns } = JSON.parse( readFileSync( join( root, 'generated/data/product.json' ), 'utf8' ) );
+const { styles, patterns } = JSON.parse( readFileSync( join( root, 'generated/data/product.json' ), 'utf8' ) );
 const only = process.argv.slice( 2 );
 const images = join( root, 'images' );
 const wanted = ( name ) => ! only.length || only.some( ( word ) => name.startsWith( word ) );
@@ -39,7 +39,7 @@ const front = ( slug ) => picture( `demo-${ slug }.jpg`, ( file ) => visit( 1280
 	await page.screenshot( file );
 } ) );
 
-async function styles( ...names ) {
+async function shots( names ) {
 	for ( const name of names ) {
 		await picture( `shot-${ name }.jpg`, ( file ) => visit( 1280, 900, 1, async ( page, context ) => {
 			await context.addCookies( [ { name: 'wp_static_export', value: name + '.nolive', url: origin } ] );
@@ -172,11 +172,11 @@ async function documentation() {
 }
 
 const magazines = [
-	[ 'citrus', [], () => {} ],
-	[ 'velvet', [], () => {} ],
-	[ 'gunnr', [ 'shot-', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
-		await styles( ...families.flatMap( ( { sides } ) => Object.values( sides ) ).map( ( { slug } ) => slug ) );
-		await picture( 'full-gunnr.jpg', ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
+	[ 'away', [], () => {} ],
+	[ 'third', [], () => {} ],
+	[ 'home', [ 'shot-', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
+		await shots( styles.map( ( { slug } ) => slug ) );
+		await picture( 'full-home.jpg', ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
 			await show( page, '/' );
 			await page.screenshot( { ...file, fullPage: true } );
 		} ) );

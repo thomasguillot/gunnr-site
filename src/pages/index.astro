@@ -9,7 +9,7 @@ import HomeEnd from 'documentation-site/components/HomeEnd.astro';
 import Lead from 'documentation-site/components/Lead.astro';
 import Section from 'documentation-site/components/Section.astro';
 import { playground, product, site } from 'documentation-site/site';
-import front from '../../images/full-gunnr.jpg';
+import front from '../../images/full-home.jpg';
 import essay from '../../images/p-photo-essay.jpg';
 import listings from '../../images/p-listings.jpg';
 import review from '../../images/p-review.jpg';
@@ -17,14 +17,14 @@ import '../home.css';
 
 const files = import.meta.glob< { default: ImageMetadata } >( '../../images/demo-*.jpg', { eager: true } );
 const about: Record< string, { subject: string; style: string } > = {
-	Gunnr: { subject: 'Soccer', style: 'Signal, by day' },
-	Citrus: { subject: 'Eating and walking in a city', style: 'Citrus, by day' },
-	Velvet: { subject: 'Records, films and small venues', style: 'Velvet, by night' },
+	Home: { subject: 'Soccer', style: 'White and red, with bold capitals' },
+	Away: { subject: 'Eating and walking in a city', style: 'Yellow and navy, with thick rules and stripes' },
+	Third: { subject: 'Records, films and small venues', style: 'Black and pink, with round corners and dots' },
 };
 const fronts = site.demos.map( ( { href, name, seed, blueprint } ) => ( { href, name: name!, ...about[ name! ], image: files[ `../../images/demo-${ seed }.jpg` ].default, inBrowser: playground( blueprint! ) } ) );
-const { families, patterns, templates } = product;
+const { styles, patterns, templates } = product;
 const figures = [
-	[ families.length, 'styles, each by day and by night' ],
+	[ styles.length, 'styles' ],
 	[ patterns.filter( ( item ) => item.categories[ 0 ].startsWith( 'gunnr' ) ).length, 'patterns for pages and stories' ],
 	[ templates.length, 'templates' ],
 ];
@@ -35,13 +35,13 @@ const subjects = [
 ];
 ---
 
-<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with six styles, each by day and by night. The front page fills itself from your stories.">
+<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with five styles, named like the kits of a team. The front page fills itself from your stories.">
 	<Lead title="The front page that fills itself">
 		<ul class="fronts" slot="stage" aria-label="Three magazines made with Gunnr">
 			{ fronts.map( ( { name, subject, style, image, href, inBrowser }, index ) => (
 				<li>
 					<a href={ href }>
-						<Image src={ image } alt={ `The front page of ${ name }` } widths={ [ 480, 800, 960, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 700px) 30vw, 82vw" loading={ index ? 'lazy' : 'eager' } />
+						<Image src={ image } alt={ `The front page of a magazine called Gunnr, in the style ${ name }` } widths={ [ 480, 800, 960, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 700px) 30vw, 82vw" loading={ index ? 'lazy' : 'eager' } />
 						<b>{ name }</b>
 						<span>{ subject }</span>
 						<span>{ style }</span>
@@ -66,18 +66,19 @@ const subjects = [
 				<li><h3>The editor’s picks</h3><p>Your other sticky stories, if you have any.</p></li>
 			</ol>
 			<div class="page-shot" tabindex="0" role="region" aria-label="The front page of a soccer magazine">
-				<Image src={ front } alt="The whole front page of the demo called Gunnr: a lead story about the champions, the five latest, then news, a league table and the next matches, a long read, match reports, analysis, opinion and more stories" format="avif" quality={ 65 } widths={ [ 480, 800, 1280 ] } sizes="(min-width: 961px) 48rem, 100vw" />
+				<Image src={ front } alt="The whole front page of the demo Home: a lead story about the champions, the five latest, then news, a league table and the next matches, a long read, match reports, analysis, opinion and more stories" format="avif" quality={ 65 } widths={ [ 480, 800, 1280 ] } sizes="(min-width: 961px) 48rem, 100vw" />
 			</div>
 		</div>
 	</Section>
 
-	<Section title="Six styles, by day and by night" id="styles" more={ { href: '/styles/', text: 'All styles' } }>
+	<Section title="Five styles" id="styles" more={ { href: '/styles/', text: 'All styles' } }>
+		<p class="intro">The styles are named like the kits of a team.</p>
 		<ul class="tiles">
-			{ families.map( ( family ) => (
+			{ styles.map( ( { slug, title } ) => (
 				<li>
-					<a href={ '/styles/#' + family.slug }>
-						<span class="tiles__name">{ family.title }</span>
-						{ [ 'day', 'night' ].map( ( side ) => <span class="tile" data-swatch={ family.slug } style={ `color-scheme: ${ side === 'day' ? 'light' : 'dark' }` } aria-hidden="true"><b>Aa</b><i></i></span> ) }
+					<a href={ '/styles/#' + slug }>
+						<span class="tiles__name">{ title }</span>
+						<span class="tile" data-swatch={ slug } aria-hidden="true"><b>Aa</b><i></i></span>
 					</a>
 				</li>
 			) ) }
@@ -93,7 +94,7 @@ const subjects = [
 	<HomeEnd>
 		<Fragment slot="facts">
 			<div><h3>Your stories stay yours</h3><p>The patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look. <a href="/patterns/">All patterns</a></p></div>
-			<div><h3>Pictures in the colors of the style</h3><p>Every style but Signal prints the pictures in lists in its own tones. The story itself shows them in full color. <a href="/styles/#pictures-in-the-styles-tones">How to turn it off</a></p></div>
+			<div><h3>Pictures in the colors of the style</h3><p>Every style but Home prints the pictures in lists in its own tones. The story itself shows them in full color. <a href="/styles/#pictures-in-the-styles-tones">How to turn it off</a></p></div>
 		</Fragment>
 	</HomeEnd>
 

@@ -316,7 +316,7 @@
 			"changes": [
 				"First version.",
 				"A front page that fills itself: the lead story, the five newest, rows for your sections, a long read, opinion, more stories and editor's picks.",
-				"Six styles, each by day and by night: Signal, Gazette, Velvet, Citrus, Fern and Concrete, with palettes and typesets to mix.",
+				"Five styles: Home, Away, Third, Fourth and Goalkeeper, with palettes and typesets to mix.",
 				"Story pictures in the tones of the style, through the duotone filter of WordPress.",
 				"Section styles for the Group block: Color, Deep, Ink and Paper.",
 				"Seventeen magazine patterns and six for use inside a story, two headers and two footers.",
@@ -325,166 +325,26 @@
 			]
 		}
 	],
-	"families": [
+	"styles": [
 		{
-			"slug": "signal",
-			"title": "Signal",
-			"natural": "day",
-			"sides": {
-				"day": {
-					"slug": "signal",
-					"title": "Signal",
-					"print": [
-						"#17110f",
-						"#cf0a1d",
-						"#ffffff"
-					],
-					"hasPrint": false
-				},
-				"night": {
-					"slug": "signal-night",
-					"title": "Signal, Night",
-					"print": [
-						"#17110f",
-						"#cf0a1d",
-						"#ffffff"
-					],
-					"hasPrint": false
-				}
-			}
+			"slug": "home",
+			"title": "Home"
 		},
 		{
-			"slug": "gazette",
-			"title": "Gazette",
-			"natural": "night",
-			"sides": {
-				"night": {
-					"slug": "gazette",
-					"title": "Gazette, Night",
-					"print": [
-						"#0b1533",
-						"#3a5396",
-						"#dfe7fb"
-					],
-					"hasPrint": true
-				},
-				"day": {
-					"slug": "gazette-day",
-					"title": "Gazette, Day",
-					"print": [
-						"#14296b",
-						"#3b55ad",
-						"#f6e7c2"
-					],
-					"hasPrint": true
-				}
-			}
+			"slug": "away",
+			"title": "Away"
 		},
 		{
-			"slug": "velvet",
-			"title": "Velvet",
-			"natural": "night",
-			"sides": {
-				"night": {
-					"slug": "velvet",
-					"title": "Velvet, Night",
-					"print": [
-						"#0d0b0c",
-						"#8a2f57",
-						"#ffc4d8"
-					],
-					"hasPrint": true
-				},
-				"day": {
-					"slug": "velvet-day",
-					"title": "Velvet, Day",
-					"print": [
-						"#160d11",
-						"#8f2454",
-						"#ff9cc0"
-					],
-					"hasPrint": true
-				}
-			}
+			"slug": "third",
+			"title": "Third"
 		},
 		{
-			"slug": "citrus",
-			"title": "Citrus",
-			"natural": "day",
-			"sides": {
-				"day": {
-					"slug": "citrus",
-					"title": "Citrus, Day",
-					"print": [
-						"#0c1c4a",
-						"#2747a3",
-						"#ffe978"
-					],
-					"hasPrint": true
-				},
-				"night": {
-					"slug": "citrus-night",
-					"title": "Citrus, Night",
-					"print": [
-						"#0c1c4a",
-						"#2f52b8",
-						"#fff3b0"
-					],
-					"hasPrint": true
-				}
-			}
+			"slug": "fourth",
+			"title": "Fourth"
 		},
 		{
-			"slug": "fern",
-			"title": "Fern",
-			"natural": "night",
-			"sides": {
-				"night": {
-					"slug": "fern",
-					"title": "Fern, Night",
-					"print": [
-						"#062414",
-						"#2f7d46",
-						"#dcefc4"
-					],
-					"hasPrint": true
-				},
-				"day": {
-					"slug": "fern-day",
-					"title": "Fern, Day",
-					"print": [
-						"#0c3a20",
-						"#2f8a52",
-						"#f2f8ee"
-					],
-					"hasPrint": true
-				}
-			}
-		},
-		{
-			"slug": "concrete",
-			"title": "Concrete",
-			"natural": "day",
-			"sides": {
-				"day": {
-					"slug": "concrete",
-					"title": "Concrete, Day",
-					"print": [
-						"#1a1b1c",
-						"#ecece9"
-					],
-					"hasPrint": true
-				},
-				"night": {
-					"slug": "concrete-night",
-					"title": "Concrete, Night",
-					"print": [
-						"#141516",
-						"#dededa"
-					],
-					"hasPrint": true
-				}
-			}
+			"slug": "goalkeeper",
+			"title": "Goalkeeper"
 		}
 	]
 }

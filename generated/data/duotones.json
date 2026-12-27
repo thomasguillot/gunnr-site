@@ -1,38 +1,6 @@
 [
 	{
-		"id": "gazette-night",
-		"colors": [
-			"#0b1533",
-			"#3a5396",
-			"#dfe7fb"
-		]
-	},
-	{
-		"id": "gazette-day",
-		"colors": [
-			"#14296b",
-			"#3b55ad",
-			"#f6e7c2"
-		]
-	},
-	{
-		"id": "velvet-night",
-		"colors": [
-			"#0d0b0c",
-			"#8a2f57",
-			"#ffc4d8"
-		]
-	},
-	{
-		"id": "velvet-day",
-		"colors": [
-			"#160d11",
-			"#8f2454",
-			"#ff9cc0"
-		]
-	},
-	{
-		"id": "citrus-day",
+		"id": "away",
 		"colors": [
 			"#0c1c4a",
 			"#2747a3",
@@ -40,41 +8,27 @@
 		]
 	},
 	{
-		"id": "citrus-night",
+		"id": "third",
 		"colors": [
-			"#0c1c4a",
-			"#2f52b8",
-			"#fff3b0"
+			"#0d0b0c",
+			"#8a2f57",
+			"#ffc4d8"
 		]
 	},
 	{
-		"id": "fern-night",
+		"id": "fourth",
+		"colors": [
+			"#0b1533",
+			"#3a5396",
+			"#dfe7fb"
+		]
+	},
+	{
+		"id": "goalkeeper",
 		"colors": [
 			"#062414",
 			"#2f7d46",
 			"#dcefc4"
-		]
-	},
-	{
-		"id": "fern-day",
-		"colors": [
-			"#0c3a20",
-			"#2f8a52",
-			"#f2f8ee"
-		]
-	},
-	{
-		"id": "concrete-day",
-		"colors": [
-			"#1a1b1c",
-			"#ecece9"
-		]
-	},
-	{
-		"id": "concrete-night",
-		"colors": [
-			"#141516",
-			"#dededa"
 		]
 	}
 ]

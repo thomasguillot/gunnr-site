@@ -37,7 +37,7 @@ The [README](https://github.com/thomasguillot/gunnr/blob/main/README.md#structur
 
 ## How a style works
 
-Each color holds its day and its night side in one value, with the CSS function `light-dark()`. A style says which side it shows. The section style **Ink** switches to the other one, and everything inside follows.
+Each color holds two values, the one of the page and its reverse, with the CSS function `light-dark()`. A style says which of CSS’s two color schemes its page uses. The section style **Ink** switches to the other one, and everything inside follows.
 
 Shapes and type are custom properties too, such as `--wp--custom--shape--radius`. So a block never needs a rule for one style.
 

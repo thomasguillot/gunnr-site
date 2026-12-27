@@ -1,6 +1,6 @@
 ---
 title: "Add a style"
-description: "Make a seventh style, by day and by night, that passes the same checks as the others."
+description: "Make a sixth style that passes the same checks as the others."
 path: "develop/add-a-style"
 source: "docs/develop/add-a-style.md"
 ---
@@ -11,19 +11,19 @@ Everything happens in `bin/build-theme-json.py`.
 
 ## 1. The colors
 
-Add the style to `STYLES`. Each side has twelve colors, in the order of `NAMES`: base, surface, ink, muted, line, accent, accent ink, link, spot, spot ink, deep and deep ink. `scheme` is its natural side.
+Add the style to `STYLES`. `page` holds the colors of the page, and `reverse` those of a section in the **Ink** style. Each is twelve colors, in the order of `NAMES`: base, surface, ink, muted, line, accent, accent ink, link, spot, spot ink, deep and deep ink. `scheme` is `light` for a light page and `dark` for a dark one.
 
 ```python
 "harbor": {
     "title": "Harbor", "scheme": "light",
-    "light": "#f3efe6 #e7e0d2 #14232b #4c5a61 #cbc2b0 #0b5c6b #ffffff #0a5260 #d9822b #14232b #3b2a20 #ffffff",
-    "dark": "#10222a #183039 #f4f0e7 #b3c0c5 #36505a #f0a04b #10222a #f6b873 #7fd0dc #10222a #1c3d47 #f4f0e7",
+    "page": "#f3efe6 #e7e0d2 #14232b #4c5a61 #cbc2b0 #0b5c6b #ffffff #0a5260 #d9822b #14232b #3b2a20 #ffffff",
+    "reverse": "#10222a #183039 #f4f0e7 #b3c0c5 #36505a #f0a04b #10222a #f6b873 #7fd0dc #10222a #1c3d47 #f4f0e7",
 },
 ```
 
 ## 2. The strip behind the lead
 
-Add it to `BANDS`, by day and by night. It must differ from the accent, or the block behind the site title gets lost.
+Add it to `BANDS`, for the page and in reverse. It must differ from the accent, or the block behind the site title gets lost.
 
 ```python
 "harbor": ("#dcd2be", "#1f3c47"),
@@ -34,18 +34,20 @@ Add it to `BANDS`, by day and by night. It must differ from the accent, or the b
 Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray.
 
 ```python
-"harbor": (("#14232b", "#0b7186", "#f3efe6"), ("#10222a", "#2a6f7f", "#f6dcb8")),
+"harbor": ("#14232b", "#0b7186", "#f3efe6"),
 ```
 
-## 4. The shape
+## 4. The shape and the type
 
-Add it to `SHAPE`. `texture` is a name from `TEXTURES` and `type` a name from `TYPE`.
+Add it to `SHAPE`. `texture` is a name from `TEXTURES`.
 
 ```python
-"harbor": {"texture": "ruled", "type": "essay", "radius": "0.25rem", "control": "0.25rem", "field": "0.25rem", "labelRadius": "0.25rem", "rule": "2px", "bar": "6px"},
+"harbor": {"texture": "ruled", "radius": "0.25rem", "control": "0.25rem", "field": "0.25rem", "labelRadius": "0.25rem", "rule": "2px", "bar": "6px"},
 ```
 
 A new texture is a CSS background drawn in `currentColor`. Keep it faint, because text sits on it.
+
+Then add its headlines and reading text to `TYPE`. Start from a copy of another entry.
 
 ## 5. Build and check
 
@@ -57,11 +59,11 @@ npm run test:contrast
 npm run test:schemas
 ```
 
-The first writes `12-harbor.json` and `13-harbor-night.json` in `styles/`, and a palette in `styles/colors/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak.
+The first writes `05-harbor.json` in `styles/`, a palette in `styles/colors/` and a typeset in `styles/typography/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak. `tests/php/templates-test.php` lists the styles by title, so add yours there.
 
 ## 6. Look at it
 
-Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these by day and by night:
+Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these:
 
 - the block behind the site title against the strip under it;
 - the pictures on the front page;

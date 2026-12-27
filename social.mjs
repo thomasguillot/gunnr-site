@@ -1,7 +1,7 @@
-/** What images/social.png shows: the title, beside the front page of the demo called Gunnr. */
+/** What images/social.png shows: the title, beside the front page of the demo Home. */
 import { readFileSync } from 'node:fs';
 
-const front = 'data:image/jpeg;base64,' + readFileSync( new URL( './images/demo-gunnr.jpg', import.meta.url ) ).toString( 'base64' );
+const front = 'data:image/jpeg;base64,' + readFileSync( new URL( './images/demo-home.jpg', import.meta.url ) ).toString( 'base64' );
 export const html = `<main style="display:grid;grid-template-columns:500px 1fr;height:630px;overflow:hidden;background:#17110f;color:#fff">
 	<div style="display:flex;flex-direction:column;justify-content:space-between;padding:52px 0 48px 52px">
 		<h1 style="margin:0;font-family:var(--display-font);font-weight:var(--display-weight);letter-spacing:var(--display-tracking);line-height:var(--display-leading);text-transform:var(--display-case);max-width:none;font-size:92px"><span class="highlight">The front<br>page that<br>fills itself</span></h1>
