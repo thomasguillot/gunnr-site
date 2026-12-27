@@ -1,0 +1,25 @@
+---
+import '../../generated/styles/choices.css';
+import { Image } from 'astro:assets';
+import Zoom from 'documentation-site/components/Zoom.astro';
+import { product } from 'documentation-site/site';
+import '../shots.css';
+
+const shots = import.meta.glob< { default: ImageMetadata } >( '../../images/shot-*.jpg', { eager: true } );
+const family = product.families.find( ( item ) => item.slug === Astro.props.family )!;
+const order = family.natural === 'day' ? [ 'day', 'night' ] : [ 'night', 'day' ];
+const swatches = [ 'accent', 'base', 'surface', 'deep', 'ink', 'link' ];
+---
+
+<div class="gallery">
+	{ order.map( ( side ) => (
+		<figure>
+			<Zoom src={ shots[ `../../images/shot-${ family.sides[ side ].slug }.jpg` ].default }><Image src={ shots[ `../../images/shot-${ family.sides[ side ].slug }.jpg` ].default } alt={ `The top of a front page in ${ family.sides[ side ].title }` } widths={ [ 400, 640, 1280 ] } sizes="(min-width: 700px) 26rem, 100vw" /></Zoom>
+			<figcaption>
+				<span>{ family.sides[ side ].title }</span>
+				<button type="button" class="button button--small button--quiet" data-kind="style" data-try={ family.sides[ side ].slug } aria-label={ `Try it here: ${ family.sides[ side ].title }` }>Try it here</button>
+			</figcaption>
+			<ul class="swatches" data-swatch={ family.slug } style={ `color-scheme: ${ side === 'day' ? 'light' : 'dark' }` } aria-hidden="true">{ swatches.map( ( slug ) => <li style={ `background: var(--wp--preset--color--${ slug })` }></li> ) }</ul>
+		</figure>
+	) ) }
+</div>

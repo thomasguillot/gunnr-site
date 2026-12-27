@@ -1,0 +1,28 @@
+.fronts { display: grid; gap: 1rem; grid-auto-columns: min(82%, 24rem); grid-auto-flow: column; list-style: none; margin-inline: calc(var(--edge) * -1); overflow-x: auto; overscroll-behavior-inline: contain; padding: 0 var(--edge) var(--edge); scroll-padding-inline: var(--edge); scroll-snap-type: x mandatory; }
+.fronts li { scroll-snap-align: start; }
+.fronts a { color: var(--foreground); display: grid; font-family: var(--font-ui); font-size: 1.0625rem; line-height: 1.35; text-decoration: none; }
+.fronts img { aspect-ratio: 5 / 4; border: 1px solid var(--border); margin-block-end: 0.875rem; object-fit: cover; object-position: top; width: 100%; }
+.fronts b { font-family: var(--head-font); font-size: 1.75rem; font-weight: var(--head-weight); letter-spacing: var(--head-tracking); line-height: 1.05; }
+.fronts u { color: var(--link); font-weight: 600; margin-block-start: 0.375rem; text-underline-offset: 0.16em; }
+.fronts a:hover u { text-decoration: none; }
+.fronts .fronts__try { color: var(--link); display: inline-block; font-size: 1rem; padding-block: 0.25rem; text-decoration: underline; }
+.fronts .fronts__try:hover { text-decoration: none; }
+.page-shot { border: 1px solid var(--border); max-height: 42rem; overflow-y: auto; }
+.page-shot img { width: 100%; }
+.tiles { display: grid; gap: 1.5rem 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; }
+.tiles a { color: var(--foreground); display: grid; grid-template-columns: 1fr 1fr; text-decoration: none; }
+.tiles__name { font-family: var(--head-font); font-size: 1.75rem; font-weight: var(--head-weight); grid-column: 1 / -1; line-height: 1.1; padding-block-end: 0.5rem; }
+.tiles a:hover .tiles__name { text-decoration: underline; }
+.tile { background: var(--wp--preset--color--base); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--wp--preset--color--ink) 25%, transparent); color: var(--wp--preset--color--ink); display: flex; flex-direction: column; height: clamp(9rem, 18vw, 15rem); justify-content: space-between; overflow: hidden; padding: 0.875rem; position: relative; }
+.tile::before { background: var(--wp--custom--shape--texture); content: ""; inset: 0; position: absolute; }
+.tile b { font-family: var(--wp--custom--typography--display); font-size: clamp(2.75rem, 5.5vw, 4.75rem); font-weight: var(--wp--custom--typography--display-weight); letter-spacing: var(--wp--custom--typography--display-tracking); line-height: var(--wp--custom--typography--display-leading); }
+.tile i { background: var(--wp--preset--color--accent); height: 32%; margin: 0 -0.875rem -0.875rem; position: relative; }
+@media (min-width: 700px) {
+	.fronts { grid-auto-columns: minmax(0, 1fr); overflow: visible; padding-block: 0; }
+	.tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media print {
+	.fronts__try { display: none !important; }
+	.fronts { grid-auto-columns: minmax(0, 1fr); overflow: visible; }
+	.page-shot { max-height: 20cm; overflow: hidden; }
+}

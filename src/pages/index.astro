@@ -1,0 +1,110 @@
+---
+import '../../generated/styles/choices.css';
+import { Image } from 'astro:assets';
+import Base from 'documentation-site/components/Base.astro';
+import Buttons from 'documentation-site/components/Buttons.astro';
+import Figures from 'documentation-site/components/Figures.astro';
+import Frame from 'documentation-site/components/Frame.astro';
+import HomeEnd from 'documentation-site/components/HomeEnd.astro';
+import Lead from 'documentation-site/components/Lead.astro';
+import Section from 'documentation-site/components/Section.astro';
+import { playground, product, site } from 'documentation-site/site';
+import front from '../../images/full-two-blocks-over.jpg';
+import essay from '../../images/p-photo-essay.jpg';
+import listings from '../../images/p-listings.jpg';
+import review from '../../images/p-review.jpg';
+import '../home.css';
+
+const files = import.meta.glob< { default: ImageMetadata } >( '../../images/demo-*.jpg', { eager: true } );
+const about: Record< string, { subject: string; style: string } > = {
+	'Two Blocks Over': { subject: 'Eating and walking in a city', style: 'Citrus, by day' },
+	'Doors at Eight': { subject: 'Records, films and small venues', style: 'Velvet, by night' },
+	'The Ellery Post': { subject: 'Soccer', style: 'Signal, by day' },
+};
+const fronts = site.demos.map( ( { href, name, seed, blueprint } ) => ( { href, name: name!, ...about[ name! ], image: files[ `../../images/demo-${ seed }.jpg` ].default, inBrowser: playground( blueprint! ) } ) );
+const { families, patterns, templates } = product;
+const figures = [
+	[ families.length, 'styles, each by day and by night' ],
+	[ patterns.filter( ( item ) => item.categories[ 0 ].startsWith( 'gunnr' ) ).length, 'patterns for pages and stories' ],
+	[ templates.length, 'templates' ],
+];
+const subjects = [
+	{ title: 'Food and film', text: 'Reviews with a score, a verdict and a fact box.', href: '/patterns/#review', image: review, position: 'center top', alt: 'A review of a film with a score of four, a verdict, and what is for and against it' },
+	{ title: 'City news', text: 'Listings, timelines and key figures.', href: '/patterns/#listings', image: listings, alt: 'A what’s-on list with dates, events and places' },
+	{ title: 'Travel', text: 'Photo essays and long reads with a full-width opener.', href: '/patterns/#photo-essay', image: essay, alt: 'A photo essay on black, called A morning at the harbor, with three drawings' },
+];
+---
+
+<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with six styles, each by day and by night. The front page fills itself from your stories.">
+	<Lead title="The front page that fills itself">
+		<ul class="fronts" slot="stage" aria-label="Three magazines made with Gunnr">
+			{ fronts.map( ( { name, subject, style, image, href, inBrowser }, index ) => (
+				<li>
+					<a href={ href }>
+						<Image src={ image } alt={ `The front page of ${ name }` } widths={ [ 480, 800, 960, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 700px) 30vw, 82vw" loading={ index ? 'lazy' : 'eager' } />
+						<b>{ name }</b>
+						<span>{ subject }</span>
+						<span>{ style }</span>
+						<u>View the demo</u>
+					</a>
+					<a class="fronts__try" href={ inBrowser } aria-label={ `Try it in your browser: ${ name }` }>Try it in your browser</a>
+				</li>
+			) ) }
+		</ul>
+		<p class="lead__standfirst">Gunnr is a WordPress theme for magazines and blogs. Publish stories, pick the ones that matter, and it lays out the page. It suits any subject, from food to soccer, or football.</p>
+		<Buttons />
+		<Fragment slot="rail"><Figures title="In the theme" items={ figures } /></Fragment>
+	</Lead>
+
+	<Section title="How the front page is made" id="how" more={ { href: '/front-page/', text: 'How it works' } }>
+		<div class="split">
+			<ol class="ranked">
+				<li><h3>The lead</h3><p>Your newest sticky story, or the newest story when none is sticky.</p></li>
+				<li><h3>The latest five</h3><p>Your newest stories after the lead, with large numerals.</p></li>
+				<li><h3>The sections</h3><p>Your most used categories take a row each, in turn.</p></li>
+				<li><h3>Opinion and long reads</h3><p>Categories with those names get rows of their own.</p></li>
+				<li><h3>The editor’s picks</h3><p>Your other sticky stories, if you have any.</p></li>
+			</ol>
+			<div class="page-shot" tabindex="0" role="region" aria-label="The front page of Two Blocks Over">
+				<Image src={ front } alt="The front page of Two Blocks Over in yellow and navy: a lead story about a small restaurant, the five latest, then rows for food, what is on, a long read, neighborhoods, shops and opinion" format="avif" quality={ 65 } widths={ [ 480, 800, 1280 ] } sizes="(min-width: 961px) 48rem, 100vw" />
+			</div>
+		</div>
+	</Section>
+
+	<Section title="Six styles, by day and by night" id="styles" more={ { href: '/styles/', text: 'All styles' } }>
+		<ul class="tiles">
+			{ families.map( ( family ) => (
+				<li>
+					<a href={ '/styles/#' + family.slug }>
+						<span class="tiles__name">{ family.title }</span>
+						{ [ 'day', 'night' ].map( ( side ) => <span class="tile" data-swatch={ family.slug } style={ `color-scheme: ${ side === 'day' ? 'light' : 'dark' }` } aria-hidden="true"><b>Aa</b><i></i></span> ) }
+					</a>
+				</li>
+			) ) }
+		</ul>
+	</Section>
+
+	<Section title="Any subject" id="subjects" more={ { href: '/patterns/', text: 'All patterns' } }>
+		<ul class="cards">
+			{ subjects.map( ( item ) => <li><Image src={ item.image } alt={ item.alt } widths={ [ 400, 800, 1280 ] } sizes="(min-width: 961px) 26rem, 100vw" style={ item.position && `object-position: ${ item.position }` } /><h3><a href={ item.href }>{ item.title }</a></h3><p>{ item.text }</p></li> ) }
+		</ul>
+	</Section>
+
+	<HomeEnd>
+		<Fragment slot="facts">
+			<div><h3>Your stories stay yours</h3><p>The patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look. <a href="/patterns/">All patterns</a></p></div>
+			<div><h3>Pictures in the colors of the style</h3><p>Every style but Signal prints the pictures in lists in its own tones. The story itself shows them in full color. <a href="/styles/#pictures-in-the-styles-tones">How to turn it off</a></p></div>
+		</Fragment>
+	</HomeEnd>
+
+	<section class="band band--gaffr" aria-labelledby="related-title">
+		<div class="wrap band__row">
+			<div>
+				<h2 id="related-title">Covering a match?</h2>
+				<p>Gaffr is a plugin with a live blog and match blocks. Gunnr does not need it, and dresses its blocks in your style when it is there.</p>
+				<p class="buttons"><a class="button" href="/match-day/">See a match day</a></p>
+			</div>
+			<Frame block="scoreboard" theme="gunnr" />
+		</div>
+	</section>
+</Base>

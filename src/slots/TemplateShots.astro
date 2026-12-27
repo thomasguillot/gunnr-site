@@ -1,0 +1,28 @@
+---
+import { Image } from 'astro:assets';
+import Zoom from 'documentation-site/components/Zoom.astro';
+import '../shots.css';
+
+const shots = import.meta.glob< { default: ImageMetadata } >( '../../images/t-*.jpg', { eager: true } );
+const { group } = Astro.props;
+const templates = [
+	[ 'front', 'Front Page' ],
+	[ 'latest', 'Index' ],
+	[ 'section', 'All Archives' ],
+	[ 'author', 'Author Archives' ],
+	[ 'search', 'Search Results' ],
+	[ '404', 'Page: 404' ],
+	[ 'article', 'Single Posts' ],
+	[ 'page', 'Pages' ],
+];
+const shown = group === 'picked by you' ? [ [ 'long', 'Long Read' ] ] : templates;
+---
+
+<ul class="template-shots">
+	{ shown.map( ( [ file, name ] ) => (
+		<li>
+			<Zoom src={ shots[ `../../images/t-${ file }.jpg` ].default }><Image src={ shots[ `../../images/t-${ file }.jpg` ].default } alt={ `The top of a page with the template ${ name }` } widths={ [ 260, 400, 780 ] } sizes="(min-width: 700px) 16rem, 100vw" /></Zoom>
+			<p>{ name }</p>
+		</li>
+	) ) }
+</ul>

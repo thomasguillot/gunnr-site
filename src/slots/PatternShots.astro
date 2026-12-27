@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import Zoom from 'documentation-site/components/Zoom.astro';
+import { product } from 'documentation-site/site';
+import '../shots.css';
+
+const shots = import.meta.glob< { default: ImageMetadata } >( '../../images/p-*.jpg', { eager: true } );
+const patterns = product.patterns.filter( ( item ) => item.categories[ 0 ] === Astro.props.category );
+const shot = ( slug: string ) => {
+	const file = shots[ `../../images/p-${ slug }.jpg` ];
+	if ( ! file ) {
+		throw new Error( 'There is no picture of the pattern ' + slug );
+	}
+	return file.default;
+};
+---
+
+<ul class="pattern-shots">
+	{ patterns.map( ( { slug, title, description } ) => (
+		<li id={ slug }>
+			<h3>{ title }</h3>
+			<p>{ description }</p>
+			<Zoom src={ shot( slug ) }><Image src={ shot( slug ) } alt={ `The pattern ${ title } on a page` } widths={ [ 390, 800, 1280 ] } sizes="(min-width: 1100px) 49rem, 100vw" /></Zoom>
+		</li>
+	) ) }
+</ul>
