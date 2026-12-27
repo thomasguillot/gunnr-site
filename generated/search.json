@@ -1,0 +1,1685 @@
+[
+	{
+		"title": "Install Gunnr",
+		"description": "Put the theme on your site and see your own stories in it.",
+		"url": "/install/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: download upload activate requirements demo"
+				},
+				{
+					"content": "This page is for site owners. It takes a few minutes, and you do not need to know any code."
+				},
+				{
+					"heading": "try-it-with-a-demo-first",
+					"content": "Gunnr comes with three made-up magazines. You can open each one in your browser without installing anything:"
+				},
+				{
+					"heading": "try-it-with-a-demo-first",
+					"content": "Two Blocks Over, about food and the city"
+				},
+				{
+					"heading": "try-it-with-a-demo-first",
+					"content": "Doors at Eight, about music and film"
+				},
+				{
+					"heading": "try-it-with-a-demo-first",
+					"content": "The Ellery Post, about soccer"
+				},
+				{
+					"heading": "try-it-with-a-demo-first",
+					"content": "Each uses another style. Nothing you do there is kept."
+				},
+				{
+					"heading": "what-you-need",
+					"content": "WordPress 7.2 or later."
+				},
+				{
+					"heading": "what-you-need",
+					"content": "PHP 8.3 or later. Your host can tell you which version you have. In WordPress it is under **Tools**, **Site Health**, **Info**, **Server**."
+				},
+				{
+					"heading": "what-you-need",
+					"content": "Gunnr needs no plugins."
+				},
+				{
+					"heading": "install-the-theme",
+					"content": "Download `gunnr.zip` from the latest release."
+				},
+				{
+					"heading": "install-the-theme",
+					"content": "In WordPress, go to **Appearance**, **Themes** and choose **Add Theme**, then **Upload Theme**."
+				},
+				{
+					"heading": "install-the-theme",
+					"content": "Pick the zip file, choose **Install Now**, then **Activate**."
+				},
+				{
+					"heading": "install-the-theme",
+					"content": "Your posts and pages stay as they are. If you change your mind, activate your old theme again."
+				},
+				{
+					"heading": "update-the-theme",
+					"content": "Gunnr is downloaded from GitHub for now, so WordPress does not tell you about new versions. To update, download the new `gunnr.zip`, upload it the same way and choose **Replace installed with uploaded**. Your stories, styles and changes in the Site Editor stay."
+				},
+				{
+					"heading": "take-a-first-look",
+					"content": "Open your site. The front page has already filled itself with your stories. If it looks empty, it needs more of them, and pictures. How the front page works says what shows when."
+				},
+				{
+					"heading": "take-a-first-look",
+					"content": "These are the first things to set:"
+				},
+				{
+					"heading": "take-a-first-look",
+					"content": "**Your name.** Go to **Appearance**, **Editor**, **Identity** and fill in the site title and tagline. The title is set large, and Gunnr sizes it to fit. You can add a logo here too."
+				},
+				{
+					"heading": "take-a-first-look",
+					"content": "**Your menu.** Go to **Appearance**, **Editor**, **Navigation** and add your sections. Until you do, the header lists your pages. Edit the menu says how."
+				},
+				{
+					"heading": "take-a-first-look",
+					"content": "**Your style.** Go to **Appearance**, **Editor**, **Styles**, choose **Browse styles** and pick one of the six, by day or by night."
+				},
+				{
+					"heading": "take-a-first-look",
+					"content": "Choose the **Review** button at the bottom of the screen, then **Save**. Until then, only you see the change."
+				},
+				{
+					"heading": "next",
+					"content": "Publish your first stories"
+				},
+				{
+					"heading": "next",
+					"content": "Decide what the front page shows"
+				}
+			],
+			"headings": [
+				{
+					"id": "try-it-with-a-demo-first",
+					"content": "Try it with a demo first"
+				},
+				{
+					"id": "what-you-need",
+					"content": "What you need"
+				},
+				{
+					"id": "install-the-theme",
+					"content": "Install the theme"
+				},
+				{
+					"id": "update-the-theme",
+					"content": "Update the theme"
+				},
+				{
+					"id": "take-a-first-look",
+					"content": "Take a first look"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Your first stories",
+		"description": "What to fill in, so that a story looks right everywhere.",
+		"url": "/first-stories/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: post article featured image excerpt long read"
+				},
+				{
+					"content": "This page is for editors. After it, you can publish a story that looks good on the front page, in its section and on its own page."
+				},
+				{
+					"heading": "before-you-publish",
+					"content": "**Headline.** Gunnr sets it large, so a short one works best."
+				},
+				{
+					"heading": "before-you-publish",
+					"content": "**Featured image.** Use a wide, large picture. Those of the demos are 1800 by 1200 pixels. Lists crop it, most often to 3 by 2, so keep the subject in the middle. Describe it in the **Alt Text** field: that text also names the link around the picture."
+				},
+				{
+					"heading": "before-you-publish",
+					"content": "**Excerpt.** One or two sentences. It is the introduction on the front page and under the headline of the story. Without one, WordPress uses the first words of the text."
+				},
+				{
+					"heading": "before-you-publish",
+					"content": "**Category.** Pick one. It is the label on the story, and it decides the row on the front page."
+				},
+				{
+					"heading": "before-you-publish",
+					"content": "**Author.** The story ends with the writer’s name, picture and biography. The biography is in the writer’s profile, under **Users**. The picture is the writer’s Gravatar, or the one from an avatar plugin."
+				},
+				{
+					"heading": "before-you-publish",
+					"content": "A story without a picture works too. When it leads the front page, its headline is set larger."
+				},
+				{
+					"heading": "make-it-the-lead",
+					"content": "Choose **Status** in the sidebar, check **Sticky** and save. How the front page works has the details."
+				},
+				{
+					"heading": "give-it-a-full-width-opening",
+					"content": "The **Long Read** template opens with the picture across the screen and the headline over it. The first letter of the text is set large."
+				},
+				{
+					"heading": "give-it-a-full-width-opening",
+					"content": "Choose **Template** in the sidebar."
+				},
+				{
+					"heading": "give-it-a-full-width-opening",
+					"content": "Pick **Long Read**, then save."
+				},
+				{
+					"heading": "give-it-a-full-width-opening",
+					"content": "It suits a story with a strong picture and a longer text. The headline covers the bottom of the picture, so keep faces out of there."
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "Gunnr has panels for reviews, facts, figures, interviews, timelines and listings."
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "Open the block inserter, the plus button at the top."
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "Choose **Patterns**, then **Gunnr Story Parts**."
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "Click a pattern, and replace its text with yours."
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "Patterns shows all of them."
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "Some blocks also have looks of their own. Select the block and open **Styles** in the sidebar:"
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "| Block               | Looks |\n| ------------------- | ----- |\n| Quote and Pullquote | Loud  |",
+					"table": "table-0"
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "| Block | Looks           |\n| ----- | --------------- |\n| List  | Ruled, Numerals |",
+					"table": "table-0"
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "| Block | Looks                     |\n| ----- | ------------------------- |\n| Table | Facts, Listings, Timeline |",
+					"table": "table-0"
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "| Block | Looks        |\n| ----- | ------------ |\n| Image | Offset Color |",
+					"table": "table-0"
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "| Block     | Looks                                        |\n| --------- | -------------------------------------------- |\n| Paragraph | Label, Kicker, Lead, Small Print, Big Number |",
+					"table": "table-0"
+				},
+				{
+					"heading": "add-more-than-text",
+					"content": "| Block     | Looks     |\n| --------- | --------- |\n| Separator | Short Bar |",
+					"table": "table-0"
+				},
+				{
+					"heading": "if-the-picture-has-other-colors-on-the-front-page",
+					"content": "Every style but Signal prints the pictures in lists in its own colors. The story itself shows them in full color. Styles says how to turn that off."
+				}
+			],
+			"headings": [
+				{
+					"id": "before-you-publish",
+					"content": "Before you publish"
+				},
+				{
+					"id": "make-it-the-lead",
+					"content": "Make it the lead"
+				},
+				{
+					"id": "give-it-a-full-width-opening",
+					"content": "Give it a full-width opening"
+				},
+				{
+					"id": "add-more-than-text",
+					"content": "Add more than text"
+				},
+				{
+					"id": "if-the-picture-has-other-colors-on-the-front-page",
+					"content": "If the picture has other colors on the front page"
+				}
+			]
+		}
+	},
+	{
+		"title": "How the front page works",
+		"description": "What shows where, and how to change it.",
+		"url": "/front-page/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: home lead sticky latest editor picks category newsletter"
+				},
+				{
+					"content": "This page is for editors. After it, you can lead with the story you want and choose the sections. You do not have to build anything: publish stories, and the page fills itself."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**The lead.** Your newest sticky story, or the newest story when none is sticky."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**Latest stories.** The five newest after the lead, numbered."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**Your most used category**, as a row with one large story and four small ones."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**A long read** across the whole page."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**Your next two categories**, one as cards and one as columns."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**Opinion**, with the portraits of the writers."
+				},
+				{
+					"heading": "the-order-of-the-page",
+					"content": "**More stories**, the next eight after the lead and the latest five, beside the **Editor’s picks**. Without picks, the list takes the whole width."
+				},
+				{
+					"heading": "choose-the-lead-and-the-picks",
+					"content": "Make a story sticky. The newest sticky story leads the page, and the others become the editor’s picks. Nothing else gets in there: with one sticky story or none, there are no picks."
+				},
+				{
+					"heading": "choose-the-lead-and-the-picks",
+					"content": "Open the story and choose **Status** in the sidebar."
+				},
+				{
+					"heading": "choose-the-lead-and-the-picks",
+					"content": "Check **Sticky**, then save."
+				},
+				{
+					"heading": "choose-the-lead-and-the-picks",
+					"content": "The lead is the sticky story with the newest date, not the one you made sticky last. To lead with an older story, it has to be the only sticky one, or the newest of them."
+				},
+				{
+					"heading": "choose-the-lead-and-the-picks",
+					"content": "To take a story off the front page again, clear the box. Sticky stories also come first on the page that lists all your stories."
+				},
+				{
+					"heading": "choose-the-sections",
+					"content": "The category rows take your most used categories in turn. When two are used as often, the alphabet decides. WordPress puts stories without a category in Uncategorized. That one is left out here and in the footer, and lists do not print its name. If you rename it, or choose another default category under **Settings**, **Writing**, it counts like any other. A site without other categories has no rows, and goes from the latest stories to More stories."
+				},
+				{
+					"heading": "choose-the-sections",
+					"content": "Opinion and long reads look at the category’s slug, which is the short name in its address. You can see it under **Posts**, **Categories**."
+				},
+				{
+					"heading": "choose-the-sections",
+					"content": "| Row     | Slugs it looks for, in this order                      |\n| ------- | ------------------------------------------------------ |\n| Opinion | `opinion`, `columns`, `comment`, `op-ed`, `editorials` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "choose-the-sections",
+					"content": "| Row       | Slugs it looks for, in this order                           |\n| --------- | ----------------------------------------------------------- |\n| Long read | `long-reads`, `features`, `essays`, `stories`, `interviews` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "choose-the-sections",
+					"content": "Each row takes the first one it finds. Without one, the row is left out."
+				},
+				{
+					"heading": "choose-the-sections",
+					"content": "The rows count every story you ever published. A new section shows once it is among your three most used, and one story can change which sections show. To fix the rows, pick the categories yourself."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "Go to **Appearance**, **Editor**, **Templates** and open **Front Page**. Click the page to edit it."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "Click a story in the row, then choose **Edit pattern** in the sidebar."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "Select the Query Loop block. List View helps to find it."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "In the sidebar, under **Filters**, change **Categories**."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "Change the heading and the link beside it as well. They do not follow the category."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "Save."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "The first row has two Query Loop blocks, one for the large story and one for the small ones. Change both."
+				},
+				{
+					"heading": "pick-a-category-yourself",
+					"content": "Once you save the template, the page keeps the categories it had at that moment. New ones no longer appear by themselves. To go back to the automatic page, open **Templates**, find **Front Page**, open its **Actions** menu and choose **Reset**."
+				},
+				{
+					"heading": "when-a-story-does-not-show-twice",
+					"content": "A story shown with its picture, or in the opinion row, does not come again in a row further down, nor as a pick. The numbered list and **More stories** are different: they are for headlines, so a story can be there and in its section. No story is in both of them."
+				},
+				{
+					"heading": "with-only-a-few-stories",
+					"content": "Gunnr leaves out rows that would only repeat what is above."
+				},
+				{
+					"heading": "with-only-a-few-stories",
+					"content": "| Stories on the site | What shows        |\n| ------------------- | ----------------- |\n| None                | “No stories yet.” |",
+					"table": "table-1"
+				},
+				{
+					"heading": "with-only-a-few-stories",
+					"content": "| Stories on the site | What shows                      |\n| ------------------- | ------------------------------- |\n| 1                   | The lead, across the whole page |",
+					"table": "table-1"
+				},
+				{
+					"heading": "with-only-a-few-stories",
+					"content": "| Stories on the site | What shows                         |\n| ------------------- | ---------------------------------- |\n| 2 to 4              | The lead, and the others beside it |",
+					"table": "table-1"
+				},
+				{
+					"heading": "with-only-a-few-stories",
+					"content": "| Stories on the site | What shows               |\n| ------------------- | ------------------------ |\n| 5 or 6              | The section rows as well |",
+					"table": "table-1"
+				},
+				{
+					"heading": "with-only-a-few-stories",
+					"content": "| Stories on the site | What shows                                                    |\n| ------------------- | ------------------------------------------------------------- |\n| 7 or more           | Everything, with More stories, and the picks if you made some |",
+					"table": "table-1"
+				},
+				{
+					"heading": "add-your-own-content",
+					"content": "Set a static page as your home page under **Settings**, **Reading**. The magazine front page stays, and the content of that page appears after the first category row. It is a good place for a table, a notice or a list of events."
+				},
+				{
+					"heading": "offer-a-newsletter",
+					"content": "Publish a page with the slug `newsletter`. A box that links to it appears beside More stories, under the editor’s picks."
+				},
+				{
+					"heading": "what-you-see-in-the-editor",
+					"content": "The editor shows the same lead, latest stories and More stories as the site. It loads each list on its own, so a category row or a pick can repeat a story there that the site leaves out."
+				},
+				{
+					"heading": "what-you-see-in-the-editor",
+					"content": "If the home page is the shop page of WooCommerce, your products show instead of the magazine front page."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-order-of-the-page",
+					"content": "The order of the page"
+				},
+				{
+					"id": "choose-the-lead-and-the-picks",
+					"content": "Choose the lead and the picks"
+				},
+				{
+					"id": "choose-the-sections",
+					"content": "Choose the sections"
+				},
+				{
+					"id": "pick-a-category-yourself",
+					"content": "Pick a category yourself"
+				},
+				{
+					"id": "when-a-story-does-not-show-twice",
+					"content": "When a story does not show twice"
+				},
+				{
+					"id": "with-only-a-few-stories",
+					"content": "With only a few stories"
+				},
+				{
+					"id": "add-your-own-content",
+					"content": "Add your own content"
+				},
+				{
+					"id": "offer-a-newsletter",
+					"content": "Offer a newsletter"
+				},
+				{
+					"id": "what-you-see-in-the-editor",
+					"content": "What you see in the editor"
+				}
+			]
+		}
+	},
+	{
+		"title": "Headers and footers",
+		"description": "Pick the top and bottom of your site, and change what is in them.",
+		"url": "/headers-and-footers/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: menu navigation logo title masthead"
+				},
+				{
+					"content": "This page is for site owners. After it, you can swap the header or the footer everywhere, edit the menu and add a logo."
+				},
+				{
+					"heading": "the-two-headers",
+					"content": "**Header** has your site title on a block of color, the menu beside it and a search button."
+				},
+				{
+					"heading": "the-two-headers",
+					"content": "**Header, Masthead** sets the title across the page, like the cover of a magazine. Your tagline is above it, and the menu below."
+				},
+				{
+					"heading": "change-the-header-everywhere",
+					"content": "Go to **Appearance**, **Editor**, **Patterns**, and choose **Header** under the template parts."
+				},
+				{
+					"heading": "change-the-header-everywhere",
+					"content": "Open the part called **Header**. Click it to edit it."
+				},
+				{
+					"heading": "change-the-header-everywhere",
+					"content": "In the sidebar, under **Design**, click the one you want."
+				},
+				{
+					"heading": "change-the-header-everywhere",
+					"content": "Save."
+				},
+				{
+					"heading": "change-the-header-everywhere",
+					"content": "All templates use this part, so the whole site changes."
+				},
+				{
+					"heading": "change-the-header-everywhere",
+					"content": "To use another header on one kind of page only, open that template instead. Select the header, open the menu with three dots in its toolbar and choose **Replace**."
+				},
+				{
+					"heading": "the-two-footers",
+					"content": "**Footer** has the title at poster size, your eight most used categories and the four latest stories."
+				},
+				{
+					"heading": "the-two-footers",
+					"content": "**Footer, Simple** is one line: the title, your pages and a credit."
+				},
+				{
+					"heading": "the-two-footers",
+					"content": "You change it the same way: under the template parts, choose **Footer**, open the part and pick one under **Design**."
+				},
+				{
+					"heading": "the-two-footers",
+					"content": "Both list all your pages. To choose which ones, delete the Page List block and add a Navigation block in its place."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "Until you make a menu, the header lists your pages. The footer finds your categories by itself, but the header does not, so add them here."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "Go to **Appearance**, **Editor**, **Navigation**."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "The first time, there is no plus button, because the menu is one list of all your pages. Open the **Actions** menu, the three dots beside the name of the menu, and choose **Edit**. Click the list of pages, choose **Detach** in the toolbar and confirm. Choose **Save**, then go back to **Navigation**. From then on, a new page is not added to the menu by itself."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "Use the plus button under the list to add a link. Search for a category or a page by name."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "Drag links to change their order, or open the menu beside one to remove it."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "Choose the **Review** button at the bottom, then **Save**."
+				},
+				{
+					"heading": "edit-the-menu",
+					"content": "Six to eight short names fit in one line. On a small screen the menu becomes a button that opens it across the page, with a search field."
+				},
+				{
+					"heading": "your-name-and-logo",
+					"content": "Both are under **Appearance**, **Editor**, **Identity**."
+				},
+				{
+					"heading": "your-name-and-logo",
+					"content": "Gunnr sizes the title to fit. Up to twelve letters stay on one line. A longer name takes two lines, so “The Harbor Weekly” works, and a name of one very long word gets smaller."
+				},
+				{
+					"heading": "your-name-and-logo",
+					"content": "A logo shows in the block of color, beside the title. To show the logo alone, open the header, select the Site Title block and delete it."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-two-headers",
+					"content": "The two headers"
+				},
+				{
+					"id": "change-the-header-everywhere",
+					"content": "Change the header everywhere"
+				},
+				{
+					"id": "the-two-footers",
+					"content": "The two footers"
+				},
+				{
+					"id": "edit-the-menu",
+					"content": "Edit the menu"
+				},
+				{
+					"id": "your-name-and-logo",
+					"content": "Your name and logo"
+				}
+			]
+		}
+	},
+	{
+		"title": "Match day",
+		"description": "What Gunnr does with the blocks of Gaffr, a plugin for live and match coverage.",
+		"url": "/match-day/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: gaffr soccer football live blog scoreboard standings"
+				},
+				{
+					"content": "Gunnr works without Gaffr. When the plugin is active, its blocks take the colors, type and corners of your style, and follow the section they sit in. There is nothing to turn on."
+				},
+				{
+					"heading": "scoreboard",
+					"content": "First against second in the Seaboard League: Lakemont Athletic at home to Port Ellery, the champions."
+				},
+				{
+					"heading": "scoreboard",
+					"content": "How to use Scoreboard on the Gaffr site"
+				},
+				{
+					"heading": "live-blog",
+					"content": "How to use Live Blog on the Gaffr site"
+				},
+				{
+					"heading": "match-stats",
+					"content": "How to use Match Stats on the Gaffr site"
+				},
+				{
+					"heading": "lineup",
+					"content": "The field stays green in every style."
+				},
+				{
+					"heading": "lineup",
+					"content": "How to use Lineup on the Gaffr site"
+				},
+				{
+					"heading": "match-timeline",
+					"content": "From the round before: Port Ellery 3, Fort Adeline 2. Yellow and red cards keep their own colors."
+				},
+				{
+					"heading": "match-timeline",
+					"content": "How to use Match Timeline on the Gaffr site"
+				},
+				{
+					"heading": "standings",
+					"content": "How to use Standings on the Gaffr site"
+				},
+				{
+					"heading": "form-guide",
+					"content": "How to use Form Guide on the Gaffr site"
+				},
+				{
+					"heading": "player-card",
+					"content": "How to use Player Card on the Gaffr site"
+				}
+			],
+			"headings": [
+				{
+					"id": "scoreboard",
+					"content": "Scoreboard"
+				},
+				{
+					"id": "live-blog",
+					"content": "Live blog"
+				},
+				{
+					"id": "match-stats",
+					"content": "Match stats"
+				},
+				{
+					"id": "lineup",
+					"content": "Lineup"
+				},
+				{
+					"id": "match-timeline",
+					"content": "Match timeline"
+				},
+				{
+					"id": "standings",
+					"content": "Standings"
+				},
+				{
+					"id": "form-guide",
+					"content": "Form guide"
+				},
+				{
+					"id": "player-card",
+					"content": "Player card"
+				}
+			]
+		}
+	},
+	{
+		"title": "Styles",
+		"description": "Six styles, each by day and by night, or light and dark. A style sets the colors, type, texture, corners and rules. Its title says which side it is, such as Gazette, Night.",
+		"url": "/styles/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: color palette dark mode light mode night day variation"
+				},
+				{
+					"content": "This page is for site owners. After it, you can pick a style, mix two of them and color a part of a page."
+				},
+				{
+					"content": "Go to **Appearance**, **Editor**, **Styles** and choose **Browse styles**."
+				},
+				{
+					"content": "Click one. The site beside it changes, but your visitors do not see it yet."
+				},
+				{
+					"content": "Choose the **Review** button at the bottom of the screen, then **Save**."
+				},
+				{
+					"heading": "signal",
+					"content": "White, red and near-black, with bold capitals over sentence-case headlines. Square corners, no texture. By day it is the default, and WordPress lists it as **Default**."
+				},
+				{
+					"heading": "gazette",
+					"content": "Navy and pale gold, with serif headlines, thin rules and column lines."
+				},
+				{
+					"heading": "velvet",
+					"content": "Black and pink, with lighter capitals, round corners, pill labels and halftone dots."
+				},
+				{
+					"heading": "citrus",
+					"content": "Yellow and navy, with heavy capitals set tight, thick rules and broad diagonal stripes, like a market awning."
+				},
+				{
+					"heading": "fern",
+					"content": "Green and off-white, with medium-weight headlines in sentence case, slightly round corners and ruled paper."
+				},
+				{
+					"heading": "concrete",
+					"content": "Gray and orange, with heavy headlines, sans-serif text, thin rules and grid paper."
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "Pick the style first, because a style sets everything. Then change one part of it:"
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "A **palette** takes the colors of another style and leaves the rest alone. It is under **Colors**, **Edit palette**, **Palettes**."
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "A **typeset** takes the lettering of another style. It is under **Typography**, **Typesets**."
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "Both parts have the name of the style they come from."
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "Every style but Signal prints the pictures in story lists in its own tones, so any photo sits well on a colored page. The picture at the top of an article, and those in its text, keep their colors."
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "This is WordPress’s own duotone filter. To turn it off for a list:"
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "Go to **Appearance**, **Editor**, **Templates** and open the template with the list."
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "Click a picture in the list, then choose **Edit pattern** in the sidebar."
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "Select the Featured Image block and open **Styles** in the sidebar."
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "Under **Filters**, choose **Duotone**, then **Unset**, the crossed-out circle. Save."
+				},
+				{
+					"heading": "pictures-in-the-styles-tones",
+					"content": "**Clear** does something else: it goes back to the tones of the style. The setting covers every story in that list. One story cannot be left out."
+				},
+				{
+					"heading": "color-one-section",
+					"content": "The Group block has four section styles, under **Styles** in the sidebar. Everything inside follows."
+				},
+				{
+					"heading": "color-one-section",
+					"content": "| Style | What it does   |\n| ----- | -------------- |\n| Color | The main color |",
+					"table": "table-0"
+				},
+				{
+					"heading": "color-one-section",
+					"content": "| Style | What it does           |\n| ----- | ---------------------- |\n| Deep  | A second, darker color |",
+					"table": "table-0"
+				},
+				{
+					"heading": "color-one-section",
+					"content": "| Style | What it does                                                          |\n| ----- | --------------------------------------------------------------------- |\n| Ink   | The other side of the style: night on a day page, day on a night page |",
+					"table": "table-0"
+				},
+				{
+					"heading": "color-one-section",
+					"content": "| Style | What it does         |\n| ----- | -------------------- |\n| Paper | The page’s own color |",
+					"table": "table-0"
+				},
+				{
+					"heading": "if-a-style-does-not-apply",
+					"content": "The styles use modern CSS color functions. WordPress removes those when the person saving is not allowed to post unfiltered HTML, which is the case for site administrators on a multisite network. A network administrator can apply the style."
+				},
+				{
+					"heading": "if-a-style-does-not-apply",
+					"content": "The colors need Chrome or Edge 123, Firefox 120, Safari 17.5, or later."
+				}
+			],
+			"headings": [
+				{
+					"id": "signal",
+					"content": "Signal"
+				},
+				{
+					"id": "gazette",
+					"content": "Gazette"
+				},
+				{
+					"id": "velvet",
+					"content": "Velvet"
+				},
+				{
+					"id": "citrus",
+					"content": "Citrus"
+				},
+				{
+					"id": "fern",
+					"content": "Fern"
+				},
+				{
+					"id": "concrete",
+					"content": "Concrete"
+				},
+				{
+					"id": "mix-your-own",
+					"content": "Mix your own"
+				},
+				{
+					"id": "pictures-in-the-styles-tones",
+					"content": "Pictures in the style’s tones"
+				},
+				{
+					"id": "color-one-section",
+					"content": "Color one section"
+				},
+				{
+					"id": "if-a-style-does-not-apply",
+					"content": "If a style does not apply"
+				}
+			]
+		}
+	},
+	{
+		"title": "Patterns",
+		"description": "Ready-made pieces for a page or a story, with a picture of each.",
+		"url": "/patterns/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: review fact box timeline listings quote grid newsletter"
+				},
+				{
+					"content": "This page is for editors. After it, you know what there is, where to find it and what to change in it."
+				},
+				{
+					"heading": "use-a-pattern",
+					"content": "Open the block inserter, the plus button at the top of the editor."
+				},
+				{
+					"heading": "use-a-pattern",
+					"content": "Choose **Patterns**, then **Gunnr** or **Gunnr Story Parts**."
+				},
+				{
+					"heading": "use-a-pattern",
+					"content": "Click a pattern to add it."
+				},
+				{
+					"heading": "use-a-pattern",
+					"content": "What you add is yours. Change the text where it stands. To add, move or delete blocks, click in the pattern and choose **Edit pattern** in the sidebar. The **Settings** button at the top opens the sidebar. The patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look."
+				},
+				{
+					"heading": "for-pages",
+					"content": "These are in the **Gunnr** category. Most of them list stories, and fill themselves."
+				},
+				{
+					"heading": "for-pages",
+					"content": "To choose the stories in a list, choose **Edit pattern**, select the Query Loop block and use its settings in the sidebar. **List View**, at the top, helps to find the block. When the list is the whole pattern, the block has the name of the pattern there."
+				},
+				{
+					"heading": "for-use-in-a-story",
+					"content": "These are in the **Gunnr Story Parts** category. Replace the text with yours."
+				},
+				{
+					"heading": "for-use-in-a-story",
+					"content": "Listings, facts and timelines are Table blocks. To add rows, choose **Edit pattern**, click in the table and use **Edit table** in the toolbar."
+				},
+				{
+					"heading": "color-a-pattern",
+					"content": "Many patterns are a Group block, or are inside one. Select the group, open **Styles** in the sidebar and pick **Color**, **Deep**, **Ink** or **Paper**. Styles explains them."
+				}
+			],
+			"headings": [
+				{
+					"id": "use-a-pattern",
+					"content": "Use a pattern"
+				},
+				{
+					"id": "for-pages",
+					"content": "For pages"
+				},
+				{
+					"id": "for-use-in-a-story",
+					"content": "For use in a story"
+				},
+				{
+					"id": "color-a-pattern",
+					"content": "Color a pattern"
+				}
+			]
+		}
+	},
+	{
+		"title": "Templates",
+		"description": "Which layout shows when, and how to change one.",
+		"url": "/templates/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: layout archive category author search 404"
+				},
+				{
+					"content": "This page is for site owners. After it, you know which template a page of your site uses, and you can change it without breaking it."
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "You do not choose these. They follow the kind of page."
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template   | Where it shows                               |\n| ---------- | -------------------------------------------- |\n| Front Page | Your home page. See How the front page works |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template | Where it shows                 |\n| -------- | ------------------------------ |\n| Index    | The page with all your stories |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template     | Where it shows              |\n| ------------ | --------------------------- |\n| All Archives | A category, a tag or a date |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template        | Where it shows                                        |\n| --------------- | ----------------------------------------------------- |\n| Author Archives | A writer’s stories, under their picture and biography |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template       | Where it shows      |\n| -------------- | ------------------- |\n| Search Results | What a search found |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template  | Where it shows                 |\n| --------- | ------------------------------ |\n| Page: 404 | An address that does not exist |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template     | Where it shows |\n| ------------ | -------------- |\n| Single Posts | A story        |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-wordpress-picks",
+					"content": "| Template | Where it shows |\n| -------- | -------------- |\n| Pages    | A page         |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-ones-you-pick",
+					"content": "| Template  | For   | Use it when                           |\n| --------- | ----- | ------------------------------------- |\n| Long Read | Posts | A story deserves a full-width opening |",
+					"table": "table-1"
+				},
+				{
+					"heading": "the-ones-you-pick",
+					"content": "| Template       | For   | Use it when                                                     |\n| -------------- | ----- | --------------------------------------------------------------- |\n| Page, No Title | Pages | The page brings its own heading, such as one made with patterns |",
+					"table": "table-1"
+				},
+				{
+					"heading": "the-ones-you-pick",
+					"content": "Open the post or page, choose **Template** in the sidebar and pick one."
+				},
+				{
+					"heading": "change-a-template",
+					"content": "Go to **Appearance**, **Editor**, **Templates** and open the template. Click the page to edit it."
+				},
+				{
+					"heading": "change-a-template",
+					"content": "Click the part you want to change. If the sidebar shows **Edit pattern**, choose it to reach the blocks inside."
+				},
+				{
+					"heading": "change-a-template",
+					"content": "Save."
+				},
+				{
+					"heading": "change-a-template",
+					"content": "The change shows everywhere the template is used. It is saved on your site, not in the theme, so an update does not touch it. The other side of that is that an update does not improve it either."
+				},
+				{
+					"heading": "change-a-template",
+					"content": "To go back to the theme’s version, open **Templates**, find the template, open its **Actions** menu and choose **Reset**."
+				},
+				{
+					"heading": "a-section-of-its-own",
+					"content": "A category can have its own layout. In **Templates**, choose **Add Template**, then the kind of page. WordPress shows it in place of All Archives."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-ones-wordpress-picks",
+					"content": "The ones WordPress picks"
+				},
+				{
+					"id": "the-ones-you-pick",
+					"content": "The ones you pick"
+				},
+				{
+					"id": "change-a-template",
+					"content": "Change a template"
+				},
+				{
+					"id": "a-section-of-its-own",
+					"content": "A section of its own"
+				}
+			]
+		}
+	},
+	{
+		"title": "How the theme is built",
+		"description": "Where things are, and what writes what.",
+		"url": "/develop/structure/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: files scripts build python code"
+				},
+				{
+					"content": "This page is for developers. After it, you can find the file behind anything you see, and change it without the next build undoing your work."
+				},
+				{
+					"heading": "two-scripts-write-most-of-it",
+					"content": "There is no bundler. The folder is the theme, and you can edit the CSS and the PHP functions directly. The rest is written by two Python scripts:"
+				},
+				{
+					"heading": "two-scripts-write-most-of-it",
+					"content": "| Script                    | Writes                                   |\n| ------------------------- | ---------------------------------------- |\n| `bin/build-theme-json.py` | `theme.json` and everything in `styles/` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "two-scripts-write-most-of-it",
+					"content": "| Script                  | Writes                                 |\n| ----------------------- | -------------------------------------- |\n| `bin/build-patterns.py` | `patterns/`, `templates/` and `parts/` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "two-scripts-write-most-of-it",
+					"content": "Do not edit those files by hand. The next run overwrites them, and deletes files it did not write. Change the script, then run it from the theme folder:"
+				},
+				{
+					"heading": "two-scripts-write-most-of-it",
+					"content": "They need Python 3.10 or later and nothing else. `npm run build` runs both."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**A color, a font, a size or a space:** `theme.json`, so `bin/build-theme-json.py`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**The blocks on a page:** the pattern behind its template. A template is one line that points to a pattern, and those patterns start with `hidden-`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**Something `theme.json` cannot express:** `style.css`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**Which stories a list shows:** `functions.php`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**The blocks of Gaffr:** `assets/css/gaffr.css`, which only loads with that plugin. Their type, and that of the results of Gaffr Racing, is in `gaffr()` in `bin/build-theme-json.py`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "The README has the full list, with every function, the classes that `functions.php` reads and the places a story list can have."
+				},
+				{
+					"heading": "how-a-style-works",
+					"content": "Each color holds its day and its night side in one value, with the CSS function `light-dark()`. A style says which side it shows. The section style **Ink** switches to the other one, and everything inside follows."
+				},
+				{
+					"heading": "how-a-style-works",
+					"content": "Shapes and type are custom properties too, such as `--wp--custom--shape--radius`. So a block never needs a rule for one style."
+				},
+				{
+					"heading": "how-the-front-page-finds-its-stories",
+					"content": "A Query Loop block can say which place it has, in the `gunnr` key of its `query`: `lead`, `latest`, `fresh`, `picks` and so on. The theme then adds what WordPress cannot do itself: leave out stories that the page has already shown, and put sticky stories first without going over the number asked for. What an editor sets in the block still counts."
+				},
+				{
+					"heading": "how-the-front-page-finds-its-stories",
+					"content": "A row that finds no story is left out, heading included."
+				},
+				{
+					"heading": "work-on-it",
+					"content": "While you work on patterns, set `WP_DEVELOPMENT_MODE` to `theme` in `wp-config.php`. Otherwise WordPress keeps the old ones in its cache."
+				},
+				{
+					"heading": "work-on-it",
+					"content": "`demo/` holds a site to work on. Contribute says how to start it and which checks to run."
+				}
+			],
+			"headings": [
+				{
+					"id": "two-scripts-write-most-of-it",
+					"content": "Two scripts write most of it"
+				},
+				{
+					"id": "where-to-look",
+					"content": "Where to look"
+				},
+				{
+					"id": "how-a-style-works",
+					"content": "How a style works"
+				},
+				{
+					"id": "how-the-front-page-finds-its-stories",
+					"content": "How the front page finds its stories"
+				},
+				{
+					"id": "work-on-it",
+					"content": "Work on it"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a style",
+		"description": "Make a seventh style, by day and by night, that passes the same checks as the others.",
+		"url": "/develop/add-a-style/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: colors contrast texture"
+				},
+				{
+					"content": "This page is for developers who work on the theme itself. For one site, a child theme is the better place. The example here adds a style called Harbor."
+				},
+				{
+					"content": "Everything happens in `bin/build-theme-json.py`."
+				},
+				{
+					"heading": "1-the-colors",
+					"content": "Add the style to `STYLES`. Each side has twelve colors, in the order of `NAMES`: base, surface, ink, muted, line, accent, accent ink, link, spot, spot ink, deep and deep ink. `scheme` is its natural side."
+				},
+				{
+					"heading": "2-the-strip-behind-the-lead",
+					"content": "Add it to `BANDS`, by day and by night. It must differ from the accent, or the block behind the site title gets lost."
+				},
+				{
+					"heading": "3-the-tones-of-the-pictures",
+					"content": "Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray."
+				},
+				{
+					"heading": "4-the-shape",
+					"content": "Add it to `SHAPE`. `texture` is a name from `TEXTURES` and `type` a name from `TYPE`."
+				},
+				{
+					"heading": "4-the-shape",
+					"content": "A new texture is a CSS background drawn in `currentColor`. Keep it faint, because text sits on it."
+				},
+				{
+					"heading": "5-build-and-check",
+					"content": "The checks need the tools from Change the theme, step 4."
+				},
+				{
+					"heading": "5-build-and-check",
+					"content": "The first writes `12-harbor.json` and `13-harbor-night.json` in `styles/`, and a palette in `styles/colors/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak."
+				},
+				{
+					"heading": "6-look-at-it",
+					"content": "Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these by day and by night:"
+				},
+				{
+					"heading": "6-look-at-it",
+					"content": "the block behind the site title against the strip under it;"
+				},
+				{
+					"heading": "6-look-at-it",
+					"content": "the pictures on the front page;"
+				},
+				{
+					"heading": "6-look-at-it",
+					"content": "a section with each of Color, Deep, Ink and Paper;"
+				},
+				{
+					"heading": "6-look-at-it",
+					"content": "a story, with its links and quotes."
+				},
+				{
+					"heading": "6-look-at-it",
+					"content": "To use the style with `demo/export-static.py --style`, add its name to `STYLES` there too."
+				}
+			],
+			"headings": [
+				{
+					"id": "1-the-colors",
+					"content": "1. The colors"
+				},
+				{
+					"id": "2-the-strip-behind-the-lead",
+					"content": "2. The strip behind the lead"
+				},
+				{
+					"id": "3-the-tones-of-the-pictures",
+					"content": "3. The tones of the pictures"
+				},
+				{
+					"id": "4-the-shape",
+					"content": "4. The shape"
+				},
+				{
+					"id": "5-build-and-check",
+					"content": "5. Build and check"
+				},
+				{
+					"id": "6-look-at-it",
+					"content": "6. Look at it"
+				}
+			]
+		}
+	},
+	{
+		"title": "Change a typeface",
+		"description": "Swap the fonts of the theme without losing the fit of the headlines.",
+		"url": "/develop/change-a-typeface/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: font family woff2"
+				},
+				{
+					"content": "This page is for developers who work on the theme itself, or on a copy of it. The example puts Archivo Condensed in the place of Mona Sans Condensed."
+				},
+				{
+					"content": "Gunnr has three families. `display` is for headlines, labels and numerals, `sans` for the interface, and `text` for reading. The first two are one pair of files at two widths."
+				},
+				{
+					"heading": "1-add-the-files",
+					"content": "Put the `.woff2` files and the license in a folder of their own in `assets/fonts/`. The script builds each file name from its parts:"
+				},
+				{
+					"heading": "1-add-the-files",
+					"content": "A range is the set of characters in a file. The theme’s own fonts come as `latin` and `latin-ext`. Here one file has them all."
+				},
+				{
+					"heading": "2-change-the-family",
+					"content": "In `bin/build-theme-json.py`, change the entry in `FACES`. Keep its slug, because everything else uses it."
+				},
+				{
+					"heading": "3-load-it-early",
+					"content": "In `functions.php`, change the file in `gunnr_preload_font()`. It is the only other place that names a font."
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "Fonts differ in width and height, so look at the site before you call it done. Archivo is wider than Mona Sans at 75 percent, and a long site title takes one more line."
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "| What looks wrong                    | What to change                                          |\n| ----------------------------------- | ------------------------------------------------------- |\n| Headlines are too wide or too small | `displayScale` in `TYPE`. A wide font needs less than 1 |",
+					"table": "table-0"
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "| What looks wrong                                  | What to change                               |\n| ------------------------------------------------- | -------------------------------------------- |\n| Lines of a headline touch, or stand too far apart | `displayLeading` and `headLeading` in `TYPE` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "| What looks wrong                                                    | What to change               |\n| ------------------------------------------------------------------- | ---------------------------- |\n| The blocks of color behind the lead headline overlap or leave a gap | `highlightLeading` in `TYPE` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "| What looks wrong                                                | What to change                                                                               |\n| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |\n| The site title takes too many lines, or does not fill its place | `wordmarkAdvance` in `FACE_SETTINGS`: the width of an average letter, as a share of its size |",
+					"table": "table-0"
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "| What looks wrong                                    | What to change                                                                                                                                                 |\n| --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Titles start above or below the numeral beside them | `headRise` in `TYPE`, and `numeralRise` in `FACE_SETTINGS`. How far the capitals or the figures reach above the middle of their line, as a share of their size |",
+					"table": "table-0"
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "| What looks wrong                               | What to change                                       |\n| ---------------------------------------------- | ---------------------------------------------------- |\n| Labels and numerals are too light or too heavy | `labelWeight` and `numeralWeight` in `FACE_SETTINGS` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "4-build-then-fit-it",
+					"content": "`TYPE` has an entry for each type option. Change the ones that use the family."
+				},
+				{
+					"heading": "5-finish",
+					"content": "Run `npm run test:schemas`."
+				},
+				{
+					"heading": "5-finish",
+					"content": "Update the font credits in `readme.txt` and `README.md`."
+				},
+				{
+					"heading": "5-finish",
+					"content": "Check the license of the font. It must allow you to share the files with the theme."
+				}
+			],
+			"headings": [
+				{
+					"id": "1-add-the-files",
+					"content": "1. Add the files"
+				},
+				{
+					"id": "2-change-the-family",
+					"content": "2. Change the family"
+				},
+				{
+					"id": "3-load-it-early",
+					"content": "3. Load it early"
+				},
+				{
+					"id": "4-build-then-fit-it",
+					"content": "4. Build, then fit it"
+				},
+				{
+					"id": "5-finish",
+					"content": "5. Finish"
+				}
+			]
+		}
+	},
+	{
+		"title": "Make a child theme",
+		"description": "Change Gunnr for one site, and keep getting its updates.",
+		"url": "/develop/child-theme/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: css functions override"
+				},
+				{
+					"content": "This page is for developers. After it, you have a child theme with its own colors, CSS and patterns."
+				},
+				{
+					"content": "You may not need one. Styles, menus, templates and patterns can all be changed in the editor, and an update leaves those changes alone. Use a child theme to keep changes in files, or to add code."
+				},
+				{
+					"heading": "1-two-files",
+					"content": "Make a folder in `wp-content/themes/`, such as `harbor-weekly`, with a `style.css`:"
+				},
+				{
+					"heading": "1-two-files",
+					"content": "Gunnr loads its own stylesheet, but not yours. Add a `functions.php`:"
+				},
+				{
+					"heading": "1-two-files",
+					"content": "Activate it under **Appearance**, **Themes**. Gunnr must stay installed."
+				},
+				{
+					"heading": "2-settings",
+					"content": "Add a `theme.json` with only what you change. WordPress takes the rest from Gunnr. This rounds the corners of pictures and buttons:"
+				},
+				{
+					"heading": "2-settings",
+					"content": "A style that you pick in the editor comes after this file, and brings its own shape."
+				},
+				{
+					"heading": "3-a-style-of-your-own",
+					"content": "Copy a file from Gunnr’s `styles/` folder to `styles/` in the child theme, and give it a new file name, such as `harbor.json`. With the old name it replaces Gunnr’s style. Give it a new `title` and change the colors. It appears in the editor beside Gunnr’s styles."
+				},
+				{
+					"heading": "3-a-style-of-your-own",
+					"content": "Every color has a day and a night side, in `light-dark()`. The colors under `custom`, `color` repeat the palette for the section styles, so change both."
+				},
+				{
+					"heading": "4-templates-and-patterns",
+					"content": "A file with the same name wins over Gunnr’s:"
+				},
+				{
+					"heading": "4-templates-and-patterns",
+					"content": "`patterns/newsletter.php` replaces the newsletter band. Keep the `Slug` line as it is."
+				},
+				{
+					"heading": "4-templates-and-patterns",
+					"content": "`patterns/hidden-front-page.php` replaces the front page."
+				},
+				{
+					"heading": "4-templates-and-patterns",
+					"content": "`parts/header.html` replaces the header."
+				},
+				{
+					"heading": "4-templates-and-patterns",
+					"content": "WordPress caches the list of patterns, so a new file in `patterns/` does not show at once. While you work, set `WP_DEVELOPMENT_MODE` to `theme` in `wp-config.php`. When you publish, raise the `Version` in `style.css`."
+				},
+				{
+					"heading": "4-templates-and-patterns",
+					"content": "Change as few as you can. A file that you copy no longer gets Gunnr’s fixes."
+				},
+				{
+					"heading": "5-php",
+					"content": "Each function in Gunnr’s `functions.php` is only defined if it does not exist yet, and a child theme loads first. So you can write your own version under the same name. `gunnr_front_section()` is one that a site may want: it chooses the categories of the front page."
+				},
+				{
+					"heading": "5-php",
+					"content": "Functions can change between versions. Look at the changelog before you update."
+				}
+			],
+			"headings": [
+				{
+					"id": "1-two-files",
+					"content": "1. Two files"
+				},
+				{
+					"id": "2-settings",
+					"content": "2. Settings"
+				},
+				{
+					"id": "3-a-style-of-your-own",
+					"content": "3. A style of your own"
+				},
+				{
+					"id": "4-templates-and-patterns",
+					"content": "4. Templates and patterns"
+				},
+				{
+					"id": "5-php",
+					"content": "5. PHP"
+				}
+			]
+		}
+	},
+	{
+		"title": "Accessibility",
+		"description": "What Gunnr does, what was tested, and what is up to you.",
+		"url": "/accessibility/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: wcag contrast keyboard screen reader"
+				},
+				{
+					"content": "The aim is WCAG 2.2, level AA. The full report, with the pages, screen sizes and figures, is in accessibility.txt. It ships with the theme."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "A skip link to the content, and a visible outline on every element that has the focus."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Links in text are underlined."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Text has a contrast of at least 5.18:1 in all six styles, by day and by night. The rule asks for 4.5:1."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "The numerals beside stories are decoration, so screen readers skip them."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "A table that is too wide scrolls in its own box, with the keyboard as well."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "Things move only if the visitor has not asked for less motion."
+				},
+				{
+					"heading": "what-the-theme-does",
+					"content": "The menu on small screens keeps the focus inside, and closes with Escape."
+				},
+				{
+					"heading": "what-was-tested",
+					"content": "With axe-core on the front page, stories, sections, search and pages. By keyboard on the front page, a section, the list of stories and a long read. Contrast on the same pages, in every style. Page widths from 320 to 1440 pixels."
+				},
+				{
+					"heading": "what-was-not-tested",
+					"content": "Screen readers."
+				},
+				{
+					"heading": "what-was-not-tested",
+					"content": "Forced colors, such as the contrast themes of Windows. There are styles for them, but only the top of the front page has been looked at, in a simulation in Chrome."
+				},
+				{
+					"heading": "what-was-not-tested",
+					"content": "Real phones and tablets."
+				},
+				{
+					"heading": "what-was-not-tested",
+					"content": "A palette of one style mixed with the type of another."
+				},
+				{
+					"heading": "what-was-not-tested",
+					"content": "If you can test one of these, your report helps."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "**Alternative text.** Describe each picture. On the front page, that text is the name of a link."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "**Pictures that need their color.** Every style but Signal prints pictures in lists in its own colors. If color carries the point, say it in the caption too."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "**Headings in order.** The headline of a story is the first level. Start with Heading 2 in the text."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "**Links that say where they go.** Not “click here”."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "**Header rows.** Turn on **Header section** for a table with column names."
+				},
+				{
+					"heading": "what-is-up-to-you",
+					"content": "**Your own colors.** A color that you pick for one block is not checked by anyone but you."
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "Open an issue on GitHub. Say which page, which browser and, if you use one, which assistive technology."
+				}
+			],
+			"headings": [
+				{
+					"id": "what-the-theme-does",
+					"content": "What the theme does"
+				},
+				{
+					"id": "what-was-tested",
+					"content": "What was tested"
+				},
+				{
+					"id": "what-was-not-tested",
+					"content": "What was not tested"
+				},
+				{
+					"id": "what-is-up-to-you",
+					"content": "What is up to you"
+				},
+				{
+					"id": "report-a-problem",
+					"content": "Report a problem"
+				}
+			]
+		}
+	},
+	{
+		"title": "Contribute",
+		"description": "Report a problem, fix one, or make the documentation better.",
+		"url": "/contribute/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: bug issue pull request help"
+				},
+				{
+					"content": "Gunnr is free software. Help is welcome, and small things count."
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "Open an issue. These help most:"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "what you did, what you expected and what happened;"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "your versions of WordPress, PHP and Gunnr;"
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "the style in use, and a picture of the problem."
+				},
+				{
+					"heading": "report-a-problem",
+					"content": "First switch off your plugins, and see if it is still there."
+				},
+				{
+					"heading": "fix-the-documentation",
+					"content": "Every page has a file in `docs/`. Choose **Improve this page on GitHub** at the bottom of a page on the site, or edit the file here. Write short sentences in US English, and use the words that are on the screen."
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "Before a larger change, open an issue. It saves you work that may not fit."
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "Copy the repository and link the folder into `wp-content/themes/gunnr`."
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "Start a site with the demo. This needs only Node:"
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "Make your change. `theme.json`, the styles, patterns and templates are written by scripts, so change those: see How the theme is built."
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "Run the checks that need no WordPress:"
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "Open a pull request against `main`. Say what changes for people who use the theme, and add pictures from before and after if they can see it."
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "The same checks run on every pull request, with more that need WordPress. The README lists the tools and explains the rest, releases included."
+				},
+				{
+					"heading": "change-the-theme",
+					"content": "A change to what people see changes its page in `docs/` too, in the same pull request."
+				},
+				{
+					"heading": "commit-messages",
+					"content": "They follow Conventional Commits, because the version number and the changelog come from them: `fix:` for a fix, `feat:` for something new, `docs:` for documentation."
+				},
+				{
+					"heading": "license",
+					"content": "Gunnr is under the GNU GPL, version 2 or later. What you contribute is under the same license."
+				}
+			],
+			"headings": [
+				{
+					"id": "report-a-problem",
+					"content": "Report a problem"
+				},
+				{
+					"id": "fix-the-documentation",
+					"content": "Fix the documentation"
+				},
+				{
+					"id": "change-the-theme",
+					"content": "Change the theme"
+				},
+				{
+					"id": "commit-messages",
+					"content": "Commit messages"
+				},
+				{
+					"id": "license",
+					"content": "License"
+				}
+			]
+		}
+	},
+	{
+		"title": "Changelog",
+		"description": "What changed in each version.",
+		"url": "/changelog/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: version release"
+				},
+				{
+					"content": "The same list is in readme.txt, and each version has a page under releases."
+				}
+			],
+			"headings": []
+		}
+	}
+]

@@ -1,0 +1,66 @@
+---
+title: "Change a typeface"
+description: "Swap the fonts of the theme without losing the fit of the headlines."
+path: "develop/change-a-typeface"
+source: "docs/develop/change-a-typeface.md"
+---
+
+This page is for developers who work on the theme itself, or on a copy of it. The example puts Archivo Condensed in the place of Mona Sans Condensed.
+
+Gunnr has three families. `display` is for headlines, labels and numerals, `sans` for the interface, and `text` for reading. The first two are one pair of files at two widths.
+
+## 1. Add the files
+
+Put the `.woff2` files and the license in a folder of their own in `assets/fonts/`. The script builds each file name from its parts:
+
+```
+assets/fonts/archivo-condensed/archivo-condensed-all-wght-normal.woff2
+             folder            folder            |   |    style
+                                                 |   axis
+                                                 range
+```
+
+A range is the set of characters in a file. The theme’s own fonts come as `latin` and `latin-ext`. Here one file has them all.
+
+## 2. Change the family
+
+In `bin/build-theme-json.py`, change the entry in `FACES`. Keep its slug, because everything else uses it.
+
+```python
+{"name": "Archivo Condensed", "slug": "display",
+ "fontFamily": "\"Archivo Condensed\", \"Arial Narrow\", sans-serif",
+ "fontFace": faces("Archivo Condensed", "archivo-condensed", "100 900", ranges=(("all", "U+0-10FFFF"),))},
+```
+
+## 3. Load it early
+
+In `functions.php`, change the file in `gunnr_preload_font()`. It is the only other place that names a font.
+
+```php
+'href' => get_theme_file_uri( 'assets/fonts/archivo-condensed/archivo-condensed-all-wght-normal.woff2' ),
+```
+
+## 4. Build, then fit it
+
+```sh
+python3 bin/build-theme-json.py
+```
+
+Fonts differ in width and height, so look at the site before you call it done. Archivo is wider than Mona Sans at 75 percent, and a long site title takes one more line.
+
+| What looks wrong | What to change |
+| --- | --- |
+| Headlines are too wide or too small | `displayScale` in `TYPE`. A wide font needs less than 1 |
+| Lines of a headline touch, or stand too far apart | `displayLeading` and `headLeading` in `TYPE` |
+| The blocks of color behind the lead headline overlap or leave a gap | `highlightLeading` in `TYPE` |
+| The site title takes too many lines, or does not fill its place | `wordmarkAdvance` in `FACE_SETTINGS`: the width of an average letter, as a share of its size |
+| Titles start above or below the numeral beside them | `headRise` in `TYPE`, and `numeralRise` in `FACE_SETTINGS`. How far the capitals or the figures reach above the middle of their line, as a share of their size |
+| Labels and numerals are too light or too heavy | `labelWeight` and `numeralWeight` in `FACE_SETTINGS` |
+
+`TYPE` has an entry for each type option. Change the ones that use the family.
+
+## 5. Finish
+
+- Run `npm run test:schemas`.
+- Update the font credits in `readme.txt` and `README.md`.
+- Check the license of the font. It must allow you to share the files with the theme.

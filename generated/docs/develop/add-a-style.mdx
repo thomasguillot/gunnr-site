@@ -1,0 +1,71 @@
+---
+title: "Add a style"
+description: "Make a seventh style, by day and by night, that passes the same checks as the others."
+path: "develop/add-a-style"
+source: "docs/develop/add-a-style.md"
+---
+
+This page is for developers who work on the theme itself. For one site, a [child theme](/develop/child-theme/) is the better place. The example here adds a style called Harbor.
+
+Everything happens in `bin/build-theme-json.py`.
+
+## 1. The colors
+
+Add the style to `STYLES`. Each side has twelve colors, in the order of `NAMES`: base, surface, ink, muted, line, accent, accent ink, link, spot, spot ink, deep and deep ink. `scheme` is its natural side.
+
+```python
+"harbor": {
+    "title": "Harbor", "scheme": "light",
+    "light": "#f3efe6 #e7e0d2 #14232b #4c5a61 #cbc2b0 #0b5c6b #ffffff #0a5260 #d9822b #14232b #3b2a20 #ffffff",
+    "dark": "#10222a #183039 #f4f0e7 #b3c0c5 #36505a #f0a04b #10222a #f6b873 #7fd0dc #10222a #1c3d47 #f4f0e7",
+},
+```
+
+## 2. The strip behind the lead
+
+Add it to `BANDS`, by day and by night. It must differ from the accent, or the block behind the site title gets lost.
+
+```python
+"harbor": ("#dcd2be", "#1f3c47"),
+```
+
+## 3. The tones of the pictures
+
+Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray.
+
+```python
+"harbor": (("#14232b", "#0b7186", "#f3efe6"), ("#10222a", "#2a6f7f", "#f6dcb8")),
+```
+
+## 4. The shape
+
+Add it to `SHAPE`. `texture` is a name from `TEXTURES` and `type` a name from `TYPE`.
+
+```python
+"harbor": {"texture": "ruled", "type": "essay", "radius": "0.25rem", "control": "0.25rem", "field": "0.25rem", "labelRadius": "0.25rem", "rule": "2px", "bar": "6px"},
+```
+
+A new texture is a CSS background drawn in `currentColor`. Keep it faint, because text sits on it.
+
+## 5. Build and check
+
+The checks need the tools from [Change the theme](/contribute/#change-the-theme), step 4.
+
+```sh
+python3 bin/build-theme-json.py
+npm run test:contrast
+npm run test:schemas
+```
+
+The first writes `12-harbor.json` and `13-harbor-night.json` in `styles/`, and a palette in `styles/colors/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak.
+
+## 6. Look at it
+
+Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these by day and by night:
+
+- the block behind the site title against the strip under it;
+- the pictures on the front page;
+- a section with each of Color, Deep, Ink and Paper;
+- a story, with its links and quotes.
+
+To use the style with `demo/export-static.py --style`, add its name to `STYLES` there too.

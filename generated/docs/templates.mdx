@@ -1,0 +1,52 @@
+---
+title: "Templates"
+description: "Which layout shows when, and how to change one."
+path: "templates"
+source: "docs/templates.md"
+---
+
+import TemplateShots from '/src/slots/TemplateShots.astro';
+
+This page is for site owners. After it, you know which template a page of your site uses, and you can change it without breaking it.
+
+## The ones WordPress picks
+
+You do not choose these. They follow the kind of page.
+
+<TemplateShots group="picked by WordPress" />
+
+| Template | Where it shows |
+| --- | --- |
+| Front Page | Your home page. See [How the front page works](/front-page/) |
+| Index | The page with all your stories |
+| All Archives | A category, a tag or a date |
+| Author Archives | A writer’s stories, under their picture and biography |
+| Search Results | What a search found |
+| Page: 404 | An address that does not exist |
+| Single Posts | A story |
+| Pages | A page |
+
+## The ones you pick
+
+<TemplateShots group="picked by you" />
+
+| Template | For | Use it when |
+| --- | --- | --- |
+| Long Read | Posts | A story deserves a full-width opening |
+| Page, No Title | Pages | The page brings its own heading, such as one made with patterns |
+
+Open the post or page, choose **Template** in the sidebar and pick one.
+
+## Change a template
+
+1. Go to **Appearance**, **Editor**, **Templates** and open the template. Click the page to edit it.
+2. Click the part you want to change. If the sidebar shows **Edit pattern**, choose it to reach the blocks inside.
+3. Save.
+
+The change shows everywhere the template is used. It is saved on your site, not in the theme, so an update does not touch it. The other side of that is that an update does not improve it either.
+
+To go back to the theme’s version, open **Templates**, find the template, open its **Actions** menu and choose **Reset**.
+
+## A section of its own
+
+A category can have its own layout. In **Templates**, choose **Add Template**, then the kind of page. WordPress shows it in place of All Archives.

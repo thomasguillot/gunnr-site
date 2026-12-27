@@ -1,0 +1,92 @@
+---
+title: "Styles"
+description: "Six styles, each by day and by night, or light and dark. A style sets the colors, type, texture, corners and rules. Its title says which side it is, such as Gazette, Night."
+path: "styles"
+source: "docs/styles.md"
+---
+
+import TryNote from '/src/slots/TryNote.astro';
+import StyleShots from '/src/slots/StyleShots.astro';
+
+This page is for site owners. After it, you can pick a style, mix two of them and color a part of a page.
+
+1. Go to **Appearance**, **Editor**, **Styles** and choose **Browse styles**.
+2. Click one. The site beside it changes, but your visitors do not see it yet.
+3. Choose the **Review** button at the bottom of the screen, then **Save**.
+
+<TryNote />
+
+## Signal
+
+White, red and near-black, with bold capitals over sentence-case headlines. Square corners, no texture. By day it is the default, and WordPress lists it as **Default**.
+
+<StyleShots family="signal" />
+
+## Gazette
+
+Navy and pale gold, with serif headlines, thin rules and column lines.
+
+<StyleShots family="gazette" />
+
+## Velvet
+
+Black and pink, with lighter capitals, round corners, pill labels and halftone dots.
+
+<StyleShots family="velvet" />
+
+## Citrus
+
+Yellow and navy, with heavy capitals set tight, thick rules and broad diagonal stripes, like a market awning.
+
+<StyleShots family="citrus" />
+
+## Fern
+
+Green and off-white, with medium-weight headlines in sentence case, slightly round corners and ruled paper.
+
+<StyleShots family="fern" />
+
+## Concrete
+
+Gray and orange, with heavy headlines, sans-serif text, thin rules and grid paper.
+
+<StyleShots family="concrete" />
+
+## Mix your own
+
+Pick the style first, because a style sets everything. Then change one part of it:
+
+- A **palette** takes the colors of another style and leaves the rest alone. It is under **Colors**, **Edit palette**, **Palettes**.
+- A **typeset** takes the lettering of another style. It is under **Typography**, **Typesets**.
+
+Both parts have the name of the style they come from.
+
+## Pictures in the style’s tones
+
+Every style but Signal prints the pictures in story lists in its own tones, so any photo sits well on a colored page. The picture at the top of an article, and those in its text, keep their colors.
+
+This is WordPress’s own duotone filter. To turn it off for a list:
+
+1. Go to **Appearance**, **Editor**, **Templates** and open the template with the list.
+2. Click a picture in the list, then choose **Edit pattern** in the sidebar.
+3. Select the Featured Image block and open **Styles** in the sidebar.
+4. Under **Filters**, choose **Duotone**, then **Unset**, the crossed-out circle. Save.
+
+**Clear** does something else: it goes back to the tones of the style. The setting covers every story in that list. One story cannot be left out.
+
+## Color one section
+
+The Group block has four section styles, under **Styles** in the sidebar. Everything inside follows.
+
+| Style | What it does |
+| --- | --- |
+| Color | The main color |
+| Deep | A second, darker color |
+| Ink | The other side of the style: night on a day page, day on a night page |
+| Paper | The page’s own color |
+
+## If a style does not apply
+
+The styles use modern CSS color functions. WordPress removes those when the person saving is not allowed to post unfiltered HTML, which is the case for site administrators on a multisite network. A network administrator can apply the style.
+
+The colors need Chrome or Edge 123, Firefox 120, Safari 17.5, or later.
