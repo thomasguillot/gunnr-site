@@ -49,6 +49,7 @@ In full: `npm run sources`, `npm run generate`, `npm run docs`, `npm run example
 - WordPress runs in throwaway sites that the scripts start and delete. They share a port, so run one at a time. The scripts that take pictures need a browser once: `npx playwright-core install chromium`.
 - A script checks what it needs before it changes anything, and replaces its old output only when the new one is complete.
 - `generated/data/made-from.json` holds the commit that each part was made from. The build fails when a product has moved on.
+- Every picture comes from the demo called Gunnr, in Signal, the default style. Only what is about another style shows one: `shot-*` on the page Styles, and `demo-citrus.jpg` and `demo-velvet.jpg` on the home page.
 - When a control in the editor gets another name, `npm run pictures` says which picture it could not take. It does not notice an ugly crop, so look at every new picture.
 
 ## Check it

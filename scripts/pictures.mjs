@@ -1,5 +1,6 @@
-// Takes the pictures of the documentation from the three demo magazines of the theme in sources/, on throwaway sites. The front pages are
-// demo-* and the styles shot-*. Two Blocks Over in Signal has the templates (t-*), patterns (p-*), headers (h-*) and editor (e-*).
+// Takes the pictures of the documentation from the demo magazines of the theme in sources/, on throwaway sites. All come from the magazine
+// called Gunnr in Signal, the style a new site has: the templates (t-*), patterns (p-*), headers (h-*) and editor (e-*). shot-* is its front
+// page in every style, and only demo-citrus and demo-velvet show the other two magazines.
 // Needs a browser once: npx playwright-core install chromium. A name or two limits it, such as "t- e-sticky".
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -8,7 +9,7 @@ import { folderOf } from 'documentation-site/files';
 import { api, close, editor, finish, open, origin, show, visit } from 'documentation-site/playground';
 
 const theme = folderOf( 'gunnr' );
-const { patterns } = JSON.parse( readFileSync( join( root, 'generated/data/product.json' ), 'utf8' ) );
+const { families, patterns } = JSON.parse( readFileSync( join( root, 'generated/data/product.json' ), 'utf8' ) );
 const only = process.argv.slice( 2 );
 const images = join( root, 'images' );
 const wanted = ( name ) => ! only.length || only.some( ( word ) => name.startsWith( word ) );
@@ -63,20 +64,17 @@ const select = ( page, name, key ) => page.evaluate( ( [ type, value ] ) => {
 	window.wp.data.dispatch( 'core/block-editor' ).selectBlock( id );
 }, [ name, key ] );
 
-// Two Blocks Over in Signal, the style a new site has.
 async function documentation() {
-	const story = '/the-counter-that-does-not-take-your-name/';
+	const story = '/champions-three-points-clear/';
 	const facts = await visit( 1280, 900, 1, async ( page ) => {
 		await editor( page, '/wp-admin/post-new.php' );
-		const id = await page.evaluate( () => window.wp.data.resolveSelect( 'core' ).__experimentalGetCurrentGlobalStylesId() );
-		await api( page, '/wp/v2/global-styles/' + id, 'POST', { styles: {}, settings: {} } );
 		const [ post ] = await api( page, '/wp/v2/posts?slug=' + story.replaceAll( '/', '' ) );
-		const [ long ] = await api( page, '/wp/v2/posts?slug=the-bakers-hour' );
-		const [ author ] = await api( page, '/wp/v2/users?search=Obeng' );
+		const [ long ] = await api( page, '/wp/v2/posts?slug=the-day-the-title-came-home' );
+		const [ author ] = await api( page, '/wp/v2/users?search=Quint' );
 		return { post: post.id, long: new URL( long.link ).pathname, author: new URL( author.link ).pathname };
 	} );
 
-	for ( const [ name, path ] of [ [ 'front', '/' ], [ 'latest', '/latest/' ], [ 'section', '/category/eat/' ], [ 'author', facts.author ], [ 'search', '/?s=soup' ], [ '404', '/nothing-here/' ], [ 'article', story ], [ 'long', facts.long ], [ 'page', '/about/' ] ] ) {
+	for ( const [ name, path ] of [ [ 'front', '/' ], [ 'latest', '/latest/' ], [ 'section', '/category/news/' ], [ 'author', facts.author ], [ 'search', '/?s=goal' ], [ '404', '/nothing-here/' ], [ 'article', story ], [ 'long', facts.long ], [ 'page', '/about/' ] ] ) {
 		await picture( `t-${ name }.jpg`, ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
 			await show( page, path );
 			await page.screenshot( file );
@@ -174,11 +172,11 @@ async function documentation() {
 }
 
 const magazines = [
-	[ 'ellery-post', [ 'shot-signal' ], () => styles( 'signal', 'signal-night' ) ],
-	[ 'doors-at-eight', [ 'shot-velvet', 'shot-concrete' ], () => styles( 'velvet', 'velvet-day', 'concrete', 'concrete-night' ) ],
-	[ 'two-blocks-over', [ 'shot-citrus', 'shot-gazette', 'shot-fern', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
-		await styles( 'citrus', 'citrus-night', 'gazette', 'gazette-day', 'fern', 'fern-day' );
-		await picture( 'full-two-blocks-over.jpg', ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
+	[ 'citrus', [], () => {} ],
+	[ 'velvet', [], () => {} ],
+	[ 'gunnr', [ 'shot-', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
+		await styles( ...families.flatMap( ( { sides } ) => Object.values( sides ) ).map( ( { slug } ) => slug ) );
+		await picture( 'full-gunnr.jpg', ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
 			await show( page, '/' );
 			await page.screenshot( { ...file, fullPage: true } );
 		} ) );
