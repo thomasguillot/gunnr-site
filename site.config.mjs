@@ -1,4 +1,18 @@
-import { defineSite } from 'documentation-site/config';
+import { existsSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { defineSite, root } from 'documentation-site/config';
+
+// The names that the demos had before. Every page of today redirects from its old address, with and without the slash at the end.
+const renamed = { 'ellery-post': 'gunnr', 'two-blocks-over': 'citrus', 'doors-at-eight': 'velvet' };
+const pagesOf = ( name ) => {
+	const folder = join( root, 'generated/demo', name );
+	return existsSync( folder ) ? readdirSync( folder, { recursive: true } ).map( String ).filter( ( file ) => /(^|\/)index\.html$/.test( file ) ).map( ( file ) => file.replace( /index\.html$/, '' ) ).sort() : [];
+};
+const moved = Object.fromEntries( Object.entries( renamed ).flatMap( ( [ from, to ] ) => pagesOf( to ).flatMap( ( page ) => {
+	const before = `/demo/${ from }/${ page }`;
+	const now = `/demo/${ to }/${ page }`;
+	return [ [ before, now ], [ before.slice( 0, -1 ), now ] ];
+} ) ) );
 
 // The name, the address, the tagline and the port are in family.json, which the other sites have too.
 export default defineSite( {
@@ -7,7 +21,7 @@ export default defineSite( {
 	repository: 'https://github.com/thomasguillot/gunnr',
 	scheme: 'light',
 	icon: { color: '#cf0a1d', path: 'M9 6h14v5H14v10h4v-3h-2v-4h7v12H9z' },
-	social: 'Gunnr: The front page that fills itself, below the front pages of three magazines',
+	social: 'Gunnr: The front page that fills itself, beside the front page of a soccer magazine',
 	readers: 'For the people who fill the pages, and for those who build on the theme.',
 	alone: 'It works without Gaffr, and without any other plugin.',
 	license: 'GPL',
@@ -18,16 +32,18 @@ export default defineSite( {
 	links: [ { text: 'About', href: '/about/' } ],
 	menu: { text: 'Styles', href: '/styles/' },
 	sources: {
-		gunnr: { repository: 'https://github.com/thomasguillot/gunnr.git', ref: '1.0.0' },
+		// The names of the demos are newer than release 1.0.0, so this is the main branch until the next one.
+		gunnr: { repository: 'https://github.com/thomasguillot/gunnr.git', ref: 'main' },
 		// For the live examples on Match day.
 		gaffr: { repository: 'https://github.com/thomasguillot/gaffr.git', ref: '1.0.0', build: [ 'npm ci --no-audit --no-fund', 'npm run build' ] },
 	},
 	// The three magazines. `seed` picks the content, and `search` is the word of the one page of results.
 	demos: [
-		{ href: '/demo/two-blocks-over/', name: 'Two Blocks Over', seed: 'two-blocks-over', search: 'soup', blueprint: 'demo/two-blocks-over/blueprint.json' },
-		{ href: '/demo/doors-at-eight/', name: 'Doors at Eight', seed: 'doors-at-eight', search: 'record', blueprint: 'demo/doors-at-eight/blueprint.json' },
-		{ href: '/demo/ellery-post/', name: 'The Ellery Post', seed: 'ellery-post', search: 'goal', blueprint: 'demo/ellery-post/blueprint.json' },
+		{ href: '/demo/gunnr/', name: 'Gunnr', seed: 'gunnr', search: 'goal', blueprint: 'demo/gunnr/blueprint.json' },
+		{ href: '/demo/citrus/', name: 'Citrus', seed: 'citrus', search: 'soup', blueprint: 'demo/citrus/blueprint.json' },
+		{ href: '/demo/velvet/', name: 'Velvet', seed: 'velvet', search: 'record', blueprint: 'demo/velvet/blueprint.json' },
 	],
+	moved,
 	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}' },
 	related: {
 		slug: 'gaffr',

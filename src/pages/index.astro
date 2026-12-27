@@ -9,7 +9,7 @@ import HomeEnd from 'documentation-site/components/HomeEnd.astro';
 import Lead from 'documentation-site/components/Lead.astro';
 import Section from 'documentation-site/components/Section.astro';
 import { playground, product, site } from 'documentation-site/site';
-import front from '../../images/full-two-blocks-over.jpg';
+import front from '../../images/full-gunnr.jpg';
 import essay from '../../images/p-photo-essay.jpg';
 import listings from '../../images/p-listings.jpg';
 import review from '../../images/p-review.jpg';
@@ -17,9 +17,9 @@ import '../home.css';
 
 const files = import.meta.glob< { default: ImageMetadata } >( '../../images/demo-*.jpg', { eager: true } );
 const about: Record< string, { subject: string; style: string } > = {
-	'Two Blocks Over': { subject: 'Eating and walking in a city', style: 'Citrus, by day' },
-	'Doors at Eight': { subject: 'Records, films and small venues', style: 'Velvet, by night' },
-	'The Ellery Post': { subject: 'Soccer', style: 'Signal, by day' },
+	Gunnr: { subject: 'Soccer', style: 'Signal, by day' },
+	Citrus: { subject: 'Eating and walking in a city', style: 'Citrus, by day' },
+	Velvet: { subject: 'Records, films and small venues', style: 'Velvet, by night' },
 };
 const fronts = site.demos.map( ( { href, name, seed, blueprint } ) => ( { href, name: name!, ...about[ name! ], image: files[ `../../images/demo-${ seed }.jpg` ].default, inBrowser: playground( blueprint! ) } ) );
 const { families, patterns, templates } = product;
@@ -65,8 +65,8 @@ const subjects = [
 				<li><h3>Opinion and long reads</h3><p>Categories with those names get rows of their own.</p></li>
 				<li><h3>The editor’s picks</h3><p>Your other sticky stories, if you have any.</p></li>
 			</ol>
-			<div class="page-shot" tabindex="0" role="region" aria-label="The front page of Two Blocks Over">
-				<Image src={ front } alt="The front page of Two Blocks Over in yellow and navy: a lead story about a small restaurant, the five latest, then rows for food, what is on, a long read, neighborhoods, shops and opinion" format="avif" quality={ 65 } widths={ [ 480, 800, 1280 ] } sizes="(min-width: 961px) 48rem, 100vw" />
+			<div class="page-shot" tabindex="0" role="region" aria-label="The front page of a soccer magazine">
+				<Image src={ front } alt="The whole front page of the demo called Gunnr: a lead story about the champions, the five latest, then news, a league table and the next matches, a long read, match reports, analysis, opinion and more stories" format="avif" quality={ 65 } widths={ [ 480, 800, 1280 ] } sizes="(min-width: 961px) 48rem, 100vw" />
 			</div>
 		</div>
 	</Section>
