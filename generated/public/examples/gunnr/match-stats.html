@@ -150,7 +150,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=global-styles-inline-css */
 </style>
 <style>:root {
-	color-scheme: var(--wp--custom--color-scheme);
+	color-scheme: var(--wp--custom--color--scheme, var(--wp--custom--color-scheme));
 	--gunnr-advance: var(--wp--custom--typography--wordmark-advance);
 	--gunnr-rule: var(--wp--custom--shape--rule);
 	--gunnr-edge: clamp(1rem, 3vw, 2rem);
@@ -368,6 +368,11 @@ textarea {
 .is-style-kicker a {
 	position: relative;
 	z-index: 1;
+}
+
+body .woocommerce span.onsale {
+	background-color: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--accent-ink);
 }
 
 .wp-block-avatar {
@@ -987,6 +992,11 @@ textarea {
 .gunnr-masthead,
 .gunnr-footer .wp-block-column:first-child {
 	container-type: inline-size;
+}
+
+.gunnr-masthead-title a:focus-visible {
+	display: block;
+	outline-offset: -3px;
 }
 
 .gunnr-masthead-title {
