@@ -29,6 +29,7 @@ export default defineSite( {
 		{ name: 'Away', blueprint: 'demo/away/blueprint.json' },
 		{ name: 'Third', blueprint: 'demo/third/blueprint.json' },
 	],
+	demoContent: true,
 	// The static copies of the demos were under /demo/, at first under other names.
 	moved: { '/demo': '/', '/demo/*': '/' },
 	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}' },
