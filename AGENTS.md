@@ -40,11 +40,10 @@ The scripts read the theme from `sources/`, at the version in `ref` in `site.con
 | `npm run generate` | Facts and design, into `generated/` | seconds |
 | `npm run docs` | The pages of the documentation, and what the search reads | seconds |
 | `npm run examples` | The live examples on Match day, rendered in WordPress | 1 minute |
-| `npm run demos` | The three magazines as static pages, into `generated/demo/`. Needs Python 3 | 5 minutes |
 | `npm run pictures` | Every picture. Takes the start of a name or two: `npm run pictures -- h- shot-away` | 10 minutes |
 | `npm run social` | The social image, from the home page of the last draft | seconds |
 
-In full: `npm run sources`, `npm run generate`, `npm run docs`, `npm run examples`, `npm run demos`, `npm run pictures`, `npm run social`.
+In full: `npm run sources`, `npm run generate`, `npm run docs`, `npm run examples`, `npm run pictures`, `npm run social`.
 
 - WordPress runs in throwaway sites that the scripts start and delete. They share a port, so run one at a time. The scripts that take pictures need a browser once: `npx playwright-core install chromium`.
 - A script checks what it needs before it changes anything, and replaces its old output only when the new one is complete.
@@ -79,7 +78,7 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
    ```
 
 3. Run `npm run live`. It fails on a cookie, a request to another server, a script of the host, missing security headers, a page that does not open, or a site that search engines are told to skip.
-4. Signed out, in a window of 390 pixels and in one of 1440, open the home page and a search, try a style, and open every demo with its menu. Press the download button.
+4. Signed out and on a phone, open the home page and a search, try a style, and press "Try it in WordPress" on each of the three magazines: WordPress has to open with its content. Press the download button.
 
 Spacefast adds nothing to the pages of this Space: `spaceBar` is `off`, and `superpowers` has `enabled` false and `disable_all_injection` true. Keep it that way. The footer says that the site does not track, and Stats sets cookies.
 
@@ -104,7 +103,7 @@ A change to a component, the layout or a check belongs in that package, because 
 - Every page reads without JavaScript.
 - No tracking, no cookies, no pop-ups. The footer says so.
 - Write in US English, in short, plain sentences. No hype, no em dashes, no invented numbers, no testimonials. No first person outside the About page.
-- Gunnr has five styles, named like the kits of a team: Home, Away, Third, Fourth and Goalkeeper. The site wears Home. The three demo sites are all called Gunnr, and go by the name of their style here.
+- Gunnr has five styles, named like the kits of a team: Home, Away, Third, Fourth and Goalkeeper. The site wears Home. The three demo magazines are all called Gunnr, and go by the name of their style here. They are not on the site: each opens in WordPress Playground, from its `demo/<style>/blueprint.json` on the main branch of the theme, which `demos` in `site.config.mjs` names.
 - `sources/gaffr` is there for the live examples and the band about Gaffr. Never suggest that one product needs the other: Gaffr works with any block theme, and Gunnr works alone.
 - Say soccer in stories, and both soccer and football in descriptions. Say field and kickoff in running text. Every club, player, match and publication is made up. Never name or hint at a real one.
 - `generated/data/heights.json` holds the first and the tallest height of each example. `npm run examples` writes it.

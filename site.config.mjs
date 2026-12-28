@@ -1,18 +1,4 @@
-import { existsSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
-import { defineSite, root } from 'documentation-site/config';
-
-// The names that the demos had before. Every page of today redirects from its old address, with and without the slash at the end.
-const renamed = { 'ellery-post': 'home', 'two-blocks-over': 'away', 'doors-at-eight': 'third' };
-const pagesOf = ( name ) => {
-	const folder = join( root, 'generated/demo', name );
-	return existsSync( folder ) ? readdirSync( folder, { recursive: true } ).map( String ).filter( ( file ) => /(^|\/)index\.html$/.test( file ) ).map( ( file ) => file.replace( /index\.html$/, '' ) ).sort() : [];
-};
-const moved = Object.fromEntries( Object.entries( renamed ).flatMap( ( [ from, to ] ) => pagesOf( to ).flatMap( ( page ) => {
-	const before = `/demo/${ from }/${ page }`;
-	const now = `/demo/${ to }/${ page }`;
-	return [ [ before, now ], [ before.slice( 0, -1 ), now ] ];
-} ) ) );
+import { defineSite } from 'documentation-site/config';
 
 // The name, the address, the tagline and the port are in family.json, which the other sites have too.
 export default defineSite( {
@@ -37,14 +23,15 @@ export default defineSite( {
 		// For the live examples on Match day.
 		gaffr: { repository: 'https://github.com/thomasguillot/gaffr.git', ref: '1.0.0', build: [ 'npm ci --no-audit --no-fund', 'npm run build' ] },
 	},
-	// The three magazines, named like the styles they wear. `seed` picks the content, and `search` is the word of the one page of results.
+	// The three magazines, named like the styles they wear. Each opens in WordPress Playground.
 	demos: [
-		{ href: '/demo/home/', name: 'Home', seed: 'home', search: 'goal', blueprint: 'demo/home/blueprint.json' },
-		{ href: '/demo/away/', name: 'Away', seed: 'away', search: 'soup', blueprint: 'demo/away/blueprint.json' },
-		{ href: '/demo/third/', name: 'Third', seed: 'third', search: 'record', blueprint: 'demo/third/blueprint.json' },
+		{ name: 'Home', blueprint: 'demo/home/blueprint.json' },
+		{ name: 'Away', blueprint: 'demo/away/blueprint.json' },
+		{ name: 'Third', blueprint: 'demo/third/blueprint.json' },
 	],
-	moved,
-	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: ':root{color-scheme:only light}.example>.wp-block-gaffr-lineup{max-width:30rem}' },
+	// The static copies of the demos were under /demo/, at first under other names.
+	moved: { '/demo': '/', '/demo/*': '/' },
+	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}' },
 	related: {
 		slug: 'gaffr',
 		relation: 'Gaffr is a plugin for live and match coverage.',

@@ -8,7 +8,7 @@ import Frame from 'documentation-site/components/Frame.astro';
 import HomeEnd from 'documentation-site/components/HomeEnd.astro';
 import Lead from 'documentation-site/components/Lead.astro';
 import Section from 'documentation-site/components/Section.astro';
-import { playground, product, site } from 'documentation-site/site';
+import { playground, product, site, tryIt, tryNote } from 'documentation-site/site';
 import front from '../../images/full-home.jpg';
 import essay from '../../images/p-photo-essay.jpg';
 import listings from '../../images/p-listings.jpg';
@@ -21,7 +21,7 @@ const about: Record< string, { subject: string; style: string } > = {
 	Away: { subject: 'Eating and walking in a city', style: 'Yellow and navy, with thick rules and stripes' },
 	Third: { subject: 'Records, films and small venues', style: 'Black and pink, with round corners and dots' },
 };
-const fronts = site.demos.map( ( { href, name, seed, blueprint } ) => ( { href, name: name!, ...about[ name! ], image: files[ `../../images/demo-${ seed }.jpg` ].default, inBrowser: playground( blueprint! ) } ) );
+const fronts = site.demos.map( ( { name, blueprint } ) => ( { name: name!, ...about[ name! ], image: files[ `../../images/demo-${ name!.toLowerCase() }.jpg` ].default, href: playground( blueprint ) } ) );
 const { styles, patterns, templates } = product;
 const figures = [
 	[ styles.length, 'styles' ],
@@ -37,20 +37,20 @@ const subjects = [
 
 <Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with five styles, named like the kits of a team. The front page fills itself from your stories.">
 	<Lead title="The front page that fills itself">
-		<ul class="fronts" slot="stage" aria-label="Three magazines made with Gunnr">
-			{ fronts.map( ( { name, subject, style, image, href, inBrowser }, index ) => (
-				<li>
-					<a href={ href }>
+		<Fragment slot="stage">
+			<ul class="fronts" aria-label="Three magazines made with Gunnr">
+				{ fronts.map( ( { name, subject, style, image, href }, index ) => (
+					<li>
 						<Image src={ image } alt={ `The front page of a magazine called Gunnr, in the style ${ name }` } widths={ [ 480, 800, 960, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 700px) 30vw, 82vw" loading={ index ? 'lazy' : 'eager' } />
 						<b>{ name }</b>
 						<span>{ subject }</span>
 						<span>{ style }</span>
-						<u>View the demo</u>
-					</a>
-					<a class="fronts__try" href={ inBrowser } aria-label={ `Try it in your browser: ${ name }` }>Try it in your browser</a>
-				</li>
-			) ) }
-		</ul>
+						<a href={ href } aria-label={ `${ tryIt }: ${ name }` }>{ tryIt }</a>
+					</li>
+				) ) }
+			</ul>
+			<p class="note try-note">{ tryNote }</p>
+		</Fragment>
 		<p class="lead__standfirst">Gunnr is a WordPress theme for magazines and blogs. Publish stories, pick the ones that matter, and it lays out the page. It suits any subject, from food to soccer, or football.</p>
 		<Buttons />
 		<Fragment slot="rail"><Figures title="In the theme" items={ figures } /></Fragment>
