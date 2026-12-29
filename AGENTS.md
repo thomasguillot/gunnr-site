@@ -79,7 +79,7 @@ Spacefast is the host. `sf` is its command line tool: `npx spacefast`, signed in
    ```
 
 3. Run `npm run live`. It fails on a cookie, a request to another server, a script of the host, missing security headers, a page that does not open, or a site that search engines are told to skip.
-4. Signed out and on a phone, open the home page and a search, try a style, and open every demo with its menu. Press the download button.
+4. Signed out, in a window of 390 pixels and in one of 1440, open the home page and a search, try a style, and open every demo with its menu. Press the download button.
 
 Spacefast adds nothing to the pages of this Space: `spaceBar` is `off`, and `superpowers` has `enabled` false and `disable_all_injection` true. Keep it that way. The footer says that the site does not track, and Stats sets cookies.
 
