@@ -42,6 +42,7 @@ export default defineSite( {
 			{ here: '/match-day/#standings', there: '/blocks/standings/' },
 			{ here: '/match-day/#form-guide', there: '/blocks/form-guide/' },
 			{ here: '/match-day/#player-card', there: '/blocks/player-card/' },
+			{ here: '/match-day/#live-scores', there: '/blocks/live-scores/' },
 			{ here: '/docs/', there: '/docs/' },
 			{ here: '/install/', there: '/install/' },
 			{ here: '/contribute/', there: '/contribute/' },
