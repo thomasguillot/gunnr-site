@@ -20,5 +20,5 @@ save( 'data/choices.json', { styles, palettes: [] } );
 save( 'data/duotones.json', duotonesOf( kits ) );
 save( 'data/product.json', { ...themeFacts( folder ), styles } );
 // The names of the blocks in the live examples.
-save( 'data/blocks.json', readdirSync( join( gaffr, 'src' ) ).filter( ( name ) => existsSync( join( gaffr, 'src', name, 'block.json' ) ) ).map( ( slug ) => ( { slug, title: json( gaffr, 'src', slug, 'block.json' ).title } ) ) );
+save( 'data/blocks.json', readdirSync( join( gaffr, 'src' ) ).filter( ( name ) => existsSync( join( gaffr, 'src', name, 'block.json' ) ) && json( gaffr, 'src', name, 'block.json' ).supports?.inserter !== false ).map( ( slug ) => ( { slug, title: json( gaffr, 'src', slug, 'block.json' ).title } ) ) );
 write( [ 'gunnr', 'gaffr' ] );

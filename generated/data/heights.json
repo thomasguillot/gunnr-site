@@ -7,6 +7,14 @@
 		"first": 868,
 		"tallest": 868
 	},
+	"live-scores-match": {
+		"first": 3140,
+		"tallest": 3140
+	},
+	"live-scores": {
+		"first": 325,
+		"tallest": 325
+	},
 	"liveblog-entries": {
 		"first": 1990,
 		"tallest": 1990
@@ -24,8 +32,8 @@
 		"tallest": 396
 	},
 	"scoreboard": {
-		"first": 315,
-		"tallest": 315
+		"first": 380,
+		"tallest": 380
 	},
 	"standings-short": {
 		"first": 506,

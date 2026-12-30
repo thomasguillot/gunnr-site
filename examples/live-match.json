@@ -15,7 +15,7 @@
         {
             "minute": "",
             "kind": "update",
-            "content": "Team news: Mateus Quill is back from suspension and goes straight in for Sandoval. <strong>Lakemont are unchanged.</strong>",
+            "content": "Team news: Mateus Quelm is back from suspension and goes straight in for Sandreck. <strong>Lakemont are unchanged.</strong>",
             "pinned": false,
             "team": "",
             "player": "",
@@ -35,7 +35,7 @@
         {
             "minute": "6'",
             "kind": "",
-            "content": "Garrity shoots from so far out that Wexley has time to change his mind about how to catch it.",
+            "content": "Galmorrow shoots from so far out that Wexley has time to change his mind about how to catch it.",
             "pinned": false,
             "team": "",
             "player": "",
@@ -65,7 +65,7 @@
         {
             "minute": "23'",
             "kind": "goal",
-            "content": "<strong>Lakemont Athletic 0–1 Port Ellery.</strong> Venn passes right! Marsh has been making that run since August, and his low cross goes in off Molina-Tate.",
+            "content": "<strong>Lakemont Athletic 0–1 Port Ellery.</strong> Venn passes right! Morvy has been making that run since August, and his low cross goes in off Molina-Tate.",
             "pinned": true,
             "team": "away",
             "player": "Molina-Tate (og)",
@@ -75,7 +75,7 @@
         {
             "minute": "29'",
             "kind": "",
-            "content": "Marsh is still pointing at Venn. Venn is still laughing. Molina-Tate is not.",
+            "content": "Morvy is still pointing at Venn. Venn is still laughing. Molina-Tate is not.",
             "pinned": false,
             "team": "",
             "player": "",
@@ -85,7 +85,7 @@
         {
             "minute": "35'",
             "kind": "",
-            "content": "Lakemont’s best spell. Pryor hits the side netting, and half the ground celebrates before the other half can explain.",
+            "content": "Lakemont’s best spell. Prindow hits the side netting, and half the ground celebrates before the other half can explain.",
             "pinned": false,
             "team": "",
             "player": "",
@@ -95,10 +95,10 @@
         {
             "minute": "41'",
             "kind": "goal",
-            "content": "<strong>1–1.</strong> Kerrigan, the captain, at the back post, from a corner. The question about the posts will be asked again.",
+            "content": "<strong>1–1.</strong> Kerrowby, the captain, at the back post, from a corner. The question about the posts will be asked again.",
             "pinned": true,
             "team": "home",
-            "player": "Kerrigan",
+            "player": "Kerrowby",
             "playerOff": "",
             "ago": 42
         },
@@ -158,34 +158,34 @@
             "content": "A defender for a midfielder, and Lakemont go to three at the back.",
             "pinned": false,
             "team": "home",
-            "player": "Solano",
-            "playerOff": "Fenn",
+            "player": "Solbrisk",
+            "playerOff": "Fenwold",
             "ago": 7
         },
         {
             "minute": "62'",
             "kind": "yellow-card",
-            "content": "Ahlgren stops a break near halfway and does not argue.",
+            "content": "Ahldane stops a break near halfway and does not argue.",
             "pinned": false,
             "team": "away",
-            "player": "Ahlgren",
+            "player": "Ahldane",
             "playerOff": "",
             "ago": 5
         },
         {
             "minute": "64'",
             "kind": "substitution",
-            "content": "Marsh gets a hand from Venn and a look that says dinner.",
+            "content": "Morvy gets a hand from Venn and a look that says dinner.",
             "pinned": false,
             "team": "away",
-            "player": "Hartigan",
-            "playerOff": "Marsh",
+            "player": "Hartmoss",
+            "playerOff": "Morvy",
             "ago": 3
         },
         {
             "minute": "65'",
             "kind": "review",
-            "content": "Kerrigan catches Venn late. The referee is asked to come and look at the screen. He looks for a long time.",
+            "content": "Kerrowby catches Venn late. The referee is asked to come and look at the screen. He looks for a long time.",
             "pinned": false,
             "team": "",
             "player": "",
@@ -195,10 +195,10 @@
         {
             "minute": "66'",
             "kind": "red-card",
-            "content": "Kerrigan, studs up on Venn, and it is a straight red. The equalizer and the early shower, 25 minutes apart. <strong>Lakemont are down to ten.</strong>",
+            "content": "Kerrowby, studs up on Venn, and it is a straight red. The equalizer and the early shower, 25 minutes apart. <strong>Lakemont are down to ten.</strong>",
             "pinned": true,
             "team": "home",
-            "player": "Kerrigan",
+            "player": "Kerrowby",
             "playerOff": "",
             "ago": 1
         },
