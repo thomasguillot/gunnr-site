@@ -525,7 +525,7 @@
 				},
 				{
 					"heading": "the-two-footers",
-					"content": "**Footer, Simple** is one line: the title, your pages and a credit."
+					"content": "**Footer, Simple** has the title, your pages and a credit. They share one line when your pages fit. With many pages, it takes more lines."
 				},
 				{
 					"heading": "the-two-footers",
@@ -625,6 +625,10 @@
 					"content": "How to use Live Blog on the Gaffr site"
 				},
 				{
+					"heading": "live-scores",
+					"content": "How to use Live Scores on the Gaffr site"
+				},
+				{
 					"heading": "match-stats",
 					"content": "How to use Match Stats on the Gaffr site"
 				},
@@ -665,6 +669,10 @@
 				{
 					"id": "live-blog",
 					"content": "Live blog"
+				},
+				{
+					"id": "live-scores",
+					"content": "Live Scores"
 				},
 				{
 					"id": "match-stats",
@@ -881,7 +889,7 @@
 				},
 				{
 					"heading": "use-a-pattern",
-					"content": "What you add is yours. Change the text where it stands. The texts are samples. Replace all of them before you publish, above all what is in brackets: those are terms and addresses that only you can give. To add, move or delete blocks, click in the pattern and choose **Edit pattern** in the sidebar. The **Settings** button at the top opens the sidebar. The patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look."
+					"content": "What you add is yours. Change the text where it stands. The texts are samples. Replace all of them before you publish, above all what is in brackets: those are terms and addresses that only you can give. To add, move or delete blocks, click in the pattern and choose **Edit pattern** in the sidebar. The **Settings** button at the top opens the sidebar. The patterns are made of WordPress’s own blocks, and those for a shop also of blocks of WooCommerce. They keep working if you change themes, those for a shop as long as WooCommerce is active, though they lose their look. Numbers that Gunnr fills in, such as the discount in **Sale**, then stop changing."
 				},
 				{
 					"heading": "for-pages",
@@ -2052,6 +2060,10 @@
 				{
 					"heading": "how-the-shop-works",
 					"content": "**Double classes and `:root` in selectors.** The stylesheets of WooCommerce are as specific, and some load later."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Full width in a Stack or a Row.** A block that measures its own width has none to give there, so a pattern with one gets the whole width, also inside a Group. So do the grids of Query Loops. What is in a menu is left out, because WordPress prints the menu for a small screen in the header while it is closed too, and the header would take the whole width."
 				},
 				{
 					"heading": "how-the-shop-works",

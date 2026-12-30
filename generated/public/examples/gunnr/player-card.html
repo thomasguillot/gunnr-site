@@ -1036,6 +1036,11 @@ textarea {
 	container-type: inline-size;
 }
 
+:root .is-layout-flex > :is(.gunnr-masthead, .gunnr-keys, .wp-block-post-template.is-layout-grid, :has(:is(.gunnr-masthead, .gunnr-keys, .wp-block-post-template.is-layout-grid):not(.wp-block-navigation *)):not(.wp-block-column)) {
+	box-sizing: border-box;
+	width: 100%;
+}
+
 .gunnr-masthead-title a {
 	display: inline-block;
 }

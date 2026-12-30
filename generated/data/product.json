@@ -29,7 +29,7 @@
 		{
 			"slug": "footer-simple",
 			"title": "Footer, Simple",
-			"description": "One line: the site title, the menu and the credit.",
+			"description": "The site title, the menu and the credit, on one line when they fit.",
 			"categories": [
 				"footer"
 			],
