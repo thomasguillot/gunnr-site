@@ -2,3 +2,15 @@
 .search [role="option"][aria-selected="true"] *::highlight(fd-search) {
 	color: var(--item-active-foreground);
 }
+
+:root[data-style="goalkeeper"] .spine {
+	border-inline-end: var(--header-line);
+}
+
+@media (max-width: 760px) {
+
+	:root[data-style="goalkeeper"] .spine {
+		border-block-start: var(--header-line);
+		border-inline-end: 0;
+	}
+}
