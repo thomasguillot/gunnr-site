@@ -6,9 +6,15 @@ import '../shots.css';
 
 const shots = import.meta.glob< { default: ImageMetadata } >( '../../images/p-*.jpg', { eager: true } );
 const isHomePage = ( { title }: { title: string } ) => Number( title.startsWith( 'Shop Home Page' ) );
-const patterns = product.patterns.filter( ( item ) => item.categories[ 0 ] === Astro.props.category ).sort( ( a, b ) => isHomePage( b ) - isHomePage( a ) );
-// The docs place the shop's home pages above the first heading of their page.
-const Heading = Astro.props.category === 'gunnr-shop' ? 'h2' : 'h3';
+const { category, part } = Astro.props;
+// The shop has two pages in the docs: one for its home pages, one for the other patterns.
+const parts = { home: 1, sections: 0 };
+if ( part !== undefined && ! ( category === 'gunnr-shop' && part in parts ) ) {
+	throw new Error( `PatternShots has no part "${ part }" in ${ category }` );
+}
+const patterns = product.patterns.filter( ( item ) => item.categories[ 0 ] === category && ( part === undefined || isHomePage( item ) === parts[ part as keyof typeof parts ] ) ).sort( ( a, b ) => isHomePage( b ) - isHomePage( a ) );
+// The docs place the shop's patterns above the first heading of their page.
+const Heading = category === 'gunnr-shop' ? 'h2' : 'h3';
 const shot = ( slug: string ) => {
 	const file = shots[ `../../images/p-${ slug }.jpg` ];
 	if ( ! file ) {
