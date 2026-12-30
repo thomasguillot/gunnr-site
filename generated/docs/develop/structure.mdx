@@ -14,7 +14,7 @@ There is no bundler. The folder is the theme, and you can edit the CSS and the P
 | Script | Writes |
 | --- | --- |
 | `bin/build-theme-json.py` | `theme.json` and everything in `styles/` |
-| `bin/build-patterns.py` | `patterns/`, `templates/` and `parts/` |
+| `bin/build-patterns.py` | `patterns/`, `templates/` and `parts/`. The full pages are in `bin/page_patterns.py` and the shop patterns in `bin/shop_patterns.py`, which it runs |
 
 Do not edit those files by hand. The next run overwrites them, and deletes files it did not write. Change the script, then run it from the theme folder:
 
@@ -31,6 +31,8 @@ They need Python 3.10 or later and nothing else. `npm run build` runs both.
 - **The blocks on a page:** the pattern behind its template. A template is one line that points to a pattern, and those patterns start with `hidden-`.
 - **Something `theme.json` cannot express:** `style.css`.
 - **Which stories a list shows:** `functions.php`.
+- **The full pages:** `bin/page_patterns.py` for the blocks, `assets/css/pages.css` for what `theme.json` cannot say, and `inc/pages.php`.
+- **The shop:** `inc/woocommerce.php`, `inc/shop-patterns.php` for its patterns, and the four stylesheets in `assets/css/` that start with `woocommerce`. See [below](#how-the-shop-works).
 - **The blocks of Gaffr:** `assets/css/gaffr.css`, which only loads with that plugin. Their type, and that of the results of Gaffr Racing, is in `gaffr()` in `bin/build-theme-json.py`.
 
 The [README](https://github.com/thomasguillot/gunnr/blob/main/README.md#structure) has the full list, with every function, the classes that `functions.php` reads and the places a story list can have.
@@ -41,14 +43,68 @@ Each color holds two values, the one of the page and its reverse, with the CSS f
 
 Shapes and type are custom properties too, such as `--wp--custom--shape--radius`. So a block never needs a rule for one style.
 
+## How the layout follows the text
+
+Breakpoints are in `em`, in the stylesheets and under `viewport` in `theme.json`, which WooCommerce uses for the filters. So they follow the size of text in the settings of the browser, and larger text gets the layout of a smaller window. 60em is 960 pixels with text of the usual size.
+
+WordPress stacks the Columns block at 781 pixels, whatever the size of the text. From there, `style.css` stacks it until the window is 48.875em wide. Below 18em, which is a phone with text of twice the size, pictures in lists go below the text.
+
 ## How the front page finds its stories
 
 A Query Loop block can say which place it has, in the `gunnr` key of its `query`: `lead`, `latest`, `fresh`, `picks` and so on. The theme then adds what WordPress cannot do itself: leave out stories that the page has already shown, and put sticky stories first without going over the number asked for. What an editor sets in the block still counts.
 
 A row that finds no story is left out, heading included.
 
+## How a full page works
+
+Every section of a full page has the class `gunnr-page-part`. When one is printed, `inc/pages.php` asks for `assets/css/pages.css`, so other pages do without it. The editors always load it.
+
+The first section also has `gunnr-opening`. While it is the first block of a page and holds a level 1 heading, `gunnr_leave_out_page_title()` puts the template Page, No Title ahead of Pages, so that the page has one main heading. A template picked for the page, or made for its address, comes first, and a page behind a password keeps its title. It looks for the class and not for any heading at the top, so pages from before these patterns stay as they are.
+
+In Event Page, Program the prices come before the program, because a phone shows them first. On wide screens the stylesheet puts them at the end of the line.
+
+## How the shop works
+
+`functions.php` loads one of two files at its end. With WooCommerce it is `inc/woocommerce.php`. Without it, `inc/no-woocommerce.php` takes the templates, parts and patterns of the shop out of the lists, so a page called Cart is an ordinary page.
+
+| Stylesheet | Loads on |
+| --- | --- |
+| `woocommerce.css` | Every page while WooCommerce is active, because the cart is in the header |
+| `woocommerce-checkout.css` | The cart, the checkout and the confirmation |
+| `woocommerce-account.css` | The account, and the three above |
+| `woocommerce-patterns.css` | Pages and stories with a shop pattern |
+
+They use the custom properties of the style, so none of them has a rule for one style.
+
+Some things are done in an unusual way, for a reason:
+
+- **Double classes and `:root` in selectors.** The stylesheets of WooCommerce are as specific, and some load later.
+- **Filters open with the Popover API.** The block style Key (`is-style-key`) of a filter prints a button and a popover, and the browser does the rest. The theme prints one line of JavaScript below a list with these buttons, which closes an open filter when the focus moves on. CSS places the popover below its button with anchor positioning. A browser without that shows it in the middle of the window. Up to 60em, which is 960 pixels with text of the usual size, WooCommerce lists the filters in a panel instead, so the buttons are hidden there.
+- **The name on a block of color** takes the place of the placeholder that WooCommerce shows. In a list it is in the link of the picture. On the page of a product it is the title itself.
+- **Long words** in the names of products and categories, and in the title of a search, get smaller before they break. PHP writes the letters of the longest word into `--gunnr-longest`, and the stylesheet compares them with the width of the box. A word of more than 16 letters does not count, because the whole name would be too small. In Product in a Story, the picture goes above the text before a word or the button breaks: the text starts as wide as its longest word, and the line wraps.
+- **The drawing in the cart** for a product without a picture is a mask in `woocommerce.css`, so that it takes the colors of the style.
+- **Prices and descriptions beside the choices** in Product, to Read are a list of their own, with the buttons of WooCommerce laid over it. WooCommerce draws those buttons again in the browser and keeps only their name.
+- **Cross-sells** are in the Cart template, so that they can be the full width of the page. The list that WooCommerce puts inside the Cart block is left out.
+
+Every section of a shop pattern has the class `gunnr-shop-part`. `inc/shop-patterns.php` asks for the stylesheet when one is printed, and `inc/no-woocommerce.php` takes the shop out of what somebody has saved, because WordPress prints what is inside a block that it does not know, with the page in the place of the product. When in doubt, a text stays: a sample that is left is a small mistake, and words of the owner that are gone are a large one.
+
+- In a list of products, only the blocks that show the product go, a text or picture bound to data of the post, the message for no results, and the boxes that are empty then. A box with a background picture, a label or a title is not empty, and one with only a color or a gradient is. A box of a plugin always stays, because the theme does not know what is in its attributes. When one of several columns is left, its blocks take the place of the columns. With a look of their own the boxes stay, and the column gets the whole width. It looks into the blocks of WooCommerce and into patterns too. A Query Loop of products and a list of product categories count as such lists.
+- Texts are compared with those of the theme, in `gunnr_shop_words()`, only in a section with the class. When nothing of somebody else is in it, it goes. When something is, its texts stay, and only the links to the shop go, whatever they lead to. The name of a category counts only beside its link **All in**, or as a link in Table. A block with bindings is never judged by its saved text.
+- A page has one main heading. With the template Page, No Title it is the title, at the first place where a product or the theme had one, and only when no level 1 heading is left in the content. Where the page shows its title or the name of the site, a level 1 heading that stays becomes level 2.
+- The filter does its work on the outer block, with all that is in it, so that a page with many blocks in each other takes no longer.
+
+The same file is in Plastc, with the names of that theme. When you correct one, look at the other.
+
+- **Which products.** A list can say which place it has, in the key `gunnrShop` of its `query`, as the lists of stories do with `gunnr`. The [README](https://github.com/thomasguillot/gunnr/blob/main/README.md#structure) has the places.
+- **Which categories.** The rows of a home page take theirs when somebody adds the pattern, and name the categories below them, because neither the editor nor WooCommerce looks for those. The blocks of color ask for them on every visit.
+- **The main heading.** Three home pages start with the name of a product as level 1 heading. A filter tells `inc/pages.php` so, as long as there is a product.
+- **One product.** It is chosen when somebody adds the pattern, because the Product block needs an ID.
+- **Rules with `div:has()` and `[style*="none"]`** are for the editor. It puts a product into two more elements, and a hidden copy of the first category into the list.
+
+In `bin/build-patterns.py`, `product_card()`, `products()` and `shelf()` write a card, a list and a row of products with its heading. Use them for any new pattern with products.
+
 ## Work on it
 
 While you work on patterns, set `WP_DEVELOPMENT_MODE` to `theme` in `wp-config.php`. Otherwise WordPress keeps the old ones in its cache.
 
-`demo/` holds a site to work on. [Contribute](/contribute/) says how to start it and which checks to run.
+`demo/` holds a site to work on. [Install, build and check](https://github.com/thomasguillot/gunnr/blob/main/AGENTS.md#install-build-and-check) says how to start it and which checks to run. [Add a pattern](/develop/add-a-pattern/) goes through all of it once.

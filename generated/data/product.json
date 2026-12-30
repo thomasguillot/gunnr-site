@@ -8,7 +8,7 @@
 		{
 			"slug": "author-card",
 			"title": "Author Card",
-			"description": "A writer: initials, name, a short biography and a link to their stories.",
+			"description": "A writer: initials, name, a short biography and a link to their stories. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr",
 				"team",
@@ -19,7 +19,7 @@
 		{
 			"slug": "fact-box",
 			"title": "Fact Box",
-			"description": "What a reader needs in a few lines: where, when, how much.",
+			"description": "What a reader needs in a few lines: where, when, how much. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr-story-parts",
 				"text"
@@ -65,7 +65,7 @@
 		{
 			"slug": "key-figures",
 			"title": "Key Figures",
-			"description": "Three large numbers, each with a line that says what it counts.",
+			"description": "Three large numbers, each with a line that says what it counts. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr-story-parts",
 				"text"
@@ -109,7 +109,7 @@
 		{
 			"slug": "listings",
 			"title": "Listings",
-			"description": "What is on and when, as a table with dates, events and places.",
+			"description": "What is on and when, as a table with dates, events and places. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr-story-parts",
 				"text"
@@ -151,7 +151,7 @@
 		{
 			"slug": "newsletter",
 			"title": "Newsletter Band",
-			"description": "A sign-up band in the main color of the style. The button is a link: put the sign-up form of your newsletter plugin in its place.",
+			"description": "A sign-up band in the main color of the style. The button is a link: put the sign-up form of your newsletter plugin in its place. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr",
 				"call-to-action",
@@ -171,9 +171,91 @@
 			"inserter": true
 		},
 		{
+			"slug": "page-about",
+			"title": "About Page",
+			"description": "A page about your magazine: the team as a list with the year each one came, what you stand for, and how you got here. The texts are samples: replace them with yours.",
+			"categories": [
+				"gunnr-pages",
+				"about",
+				"team"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-advertise",
+			"title": "Advertise Page",
+			"description": "A page for advertisers: how many people read you, the places with their sizes and prices, and what you say no to. The texts are samples: replace them with yours.",
+			"categories": [
+				"gunnr-pages",
+				"services"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-contact",
+			"title": "Contact Page",
+			"description": "A page with one address for each reason to write, then where you are and when the door is open. The texts are samples: replace them with yours, above all what is in brackets.",
+			"categories": [
+				"gunnr-pages",
+				"contact"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-event-poster",
+			"title": "Event Page, Poster",
+			"description": "A page for one event: the date as large as a poster, the facts, a ticket button, a picture and the program. The button is a link: point it at a page or a product. The texts are samples: replace them with yours, above all what is in brackets.",
+			"categories": [
+				"gunnr-pages",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-event-program",
+			"title": "Event Page, Program",
+			"description": "A page for an event with several parts: the name on a block of color across a picture, then the program with large times beside a box with prices. The button is a link: point it at a page or a product. The texts are samples: replace them with yours, above all what is in brackets.",
+			"categories": [
+				"gunnr-pages",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-newsletter",
+			"title": "Newsletter Page",
+			"description": "A page for your newsletter: a large promise, the way to sign up, a look inside the last one, what is in it and older ones. The button is a link: put the sign-up form of your newsletter plugin in its place. The texts are samples: replace them with yours.",
+			"categories": [
+				"gunnr-pages",
+				"call-to-action"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-subscribe-letter",
+			"title": "Subscribe Page, Letter",
+			"description": "A page that asks for support: a letter that says why, one price beside three covers, a table that compares, and three stories to read first. The button is a link: point it at a page or a product. The texts are samples: replace them with yours, above all what is in brackets.",
+			"categories": [
+				"gunnr-pages",
+				"call-to-action",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "page-subscribe-price",
+			"title": "Subscribe Page, One Price",
+			"description": "A page that sells a subscription: one offer with a very large price, two others beside it, then questions and a quote. The buttons are links: point them at a page or a product. A price of up to three characters looks best. The texts are samples: replace them with yours, above all what is in brackets.",
+			"categories": [
+				"gunnr-pages",
+				"call-to-action"
+			],
+			"inserter": true
+		},
+		{
 			"slug": "photo-essay",
 			"title": "Photo Essay",
-			"description": "A wide picture and two smaller ones, with a caption column that reads as a story.",
+			"description": "A wide picture and two smaller ones, with a caption column that reads as a story. The texts and pictures are samples: replace them with yours.",
 			"categories": [
 				"gunnr",
 				"gallery"
@@ -183,7 +265,7 @@
 		{
 			"slug": "pull-quote",
 			"title": "Pull Quote",
-			"description": "A loud quote between two rules, with its speaker.",
+			"description": "A loud quote between two rules, with its speaker. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr",
 				"testimonials",
@@ -194,7 +276,7 @@
 		{
 			"slug": "question-and-answer",
 			"title": "Questions and Answers",
-			"description": "An interview as questions and answers, with the questions in bold type.",
+			"description": "An interview as questions and answers, with the questions in bold type. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr-story-parts",
 				"text"
@@ -215,7 +297,7 @@
 		{
 			"slug": "review",
 			"title": "Review",
-			"description": "A verdict with a score, the case for and against, and the details of the thing reviewed.",
+			"description": "A verdict with a score, the case for and against, and the details of the thing reviewed. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr-story-parts",
 				"text"
@@ -266,6 +348,108 @@
 			"inserter": true
 		},
 		{
+			"slug": "shop-category-row",
+			"title": "Category Blocks",
+			"description": "Your four largest categories as blocks of color, each with its name and how many products it has.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-end-of-story",
+			"title": "Products at the End of a Story",
+			"description": "Three products under a rule, with small pictures.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-five-things",
+			"title": "Shop Home Page, Five Things",
+			"description": "No list: each product has a place of its own, with its price as large as the page allows and a button to buy it. For a shop with up to eight products, or for the five that matter.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-front",
+			"title": "Shop Home Page, Front Page",
+			"description": "A shop edited like a magazine: one product leads with its name on a block of color, the best sellers are numbered beside it, then come the newest products and rows for your two largest categories.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-newsstand",
+			"title": "Shop Home Page, Newsstand",
+			"description": "For a magazine that sells itself: the newest issue on the main color of the style, subscriptions with large prices, a rack of older issues, and rows for two other categories. The texts are samples: replace them with yours, above all what is in brackets.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-product-band",
+			"title": "One Product, Full Width",
+			"description": "A band across the page for one product: its picture, its name over the edge of it, and its price as a large numeral.",
+			"categories": [
+				"gunnr-shop",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-product-panel",
+			"title": "Product in a Story",
+			"description": "The product that a story is about, in a panel: a small picture, a few words, the price and a button.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-sale",
+			"title": "Sale",
+			"description": "Your largest discount as a numeral as large as the page allows, beside three products on sale. It hides while nothing is on sale.",
+			"categories": [
+				"gunnr-shop",
+				"banner"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-shipping",
+			"title": "Shipping and Returns",
+			"description": "Replace the zeros and the text in brackets before you publish. Three large numerals for what people ask before they buy: what shipping costs, when it leaves and how long they can change their mind.",
+			"categories": [
+				"gunnr-shop",
+				"text"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-stands",
+			"title": "Shop Home Page, Stands",
+			"description": "A wall of color blocks, one for each of your main categories, up to 24 and the largest first, with its name at poster size and how many products it has. The number of all products and a search field come first. It works without pictures.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
+			"slug": "shop-table",
+			"title": "Shop Home Page, Table",
+			"description": "The shop as a league table: the ten products that sell most with large numerals, their stock and price, then the first three of your largest categories and the newest products. It works without pictures.",
+			"categories": [
+				"gunnr-shop"
+			],
+			"inserter": true
+		},
+		{
 			"slug": "story-grid",
 			"title": "Story Grid",
 			"description": "Six stories as a grid of cards with excerpts.",
@@ -290,7 +474,7 @@
 		{
 			"slug": "timeline",
 			"title": "Timeline",
-			"description": "Moments in order, each with its time. Any unit works: years, hours, chapters.",
+			"description": "Moments in order, each with its time. Any unit works: years, hours, chapters. The texts are samples: replace them with yours.",
 			"categories": [
 				"gunnr-story-parts",
 				"text"
@@ -300,15 +484,28 @@
 	],
 	"templates": [
 		"404",
+		"archive-product",
 		"archive",
 		"author",
+		"coming-soon",
 		"front-page",
 		"index",
+		"order-confirmation",
+		"page-cart",
+		"page-checkout",
+		"page-my-account",
 		"page-no-title",
 		"page",
+		"product-search-results",
 		"search",
 		"single-long-read",
-		"single"
+		"single-product-to-read",
+		"single-product",
+		"single",
+		"taxonomy-product_attribute",
+		"taxonomy-product_brand",
+		"taxonomy-product_cat",
+		"taxonomy-product_tag"
 	],
 	"changelog": [
 		{
@@ -321,6 +518,7 @@
 				"Section styles for the Group block: Color, Deep, Ink and Paper.",
 				"Seventeen magazine patterns and six for use inside a story, two headers and two footers.",
 				"Templates for the front page, sections, authors, search, the not-found page, stories, Long Read, pages, and Page, No Title.",
+				"A shop, for sites with WooCommerce: two designs for lists of products, two templates for a product, five home pages for the shop, products for stories and pages, and the cart, checkout and account in the look of the style.",
 				"Right-to-left support, and an accessibility pass: accessibility.txt says what was tested."
 			]
 		}

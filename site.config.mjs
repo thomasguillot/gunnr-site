@@ -10,7 +10,7 @@ export default defineSite( {
 	icon: { color: '#cf0a1d', path: 'M9 6h14v5H14v10h4v-3h-2v-4h7v12H9z' },
 	social: 'Gunnr: The front page that fills itself, beside the front page of a soccer magazine',
 	readers: 'For the people who fill the pages, and for those who build on the theme.',
-	alone: 'It works without Gaffr, and without any other plugin.',
+	alone: 'It works without Gaffr and without WooCommerce. The shop needs WooCommerce 11.4 or later.',
 	license: 'GPL',
 	free: true,
 	avoid: [ '—' ],
@@ -23,16 +23,11 @@ export default defineSite( {
 		// For the live examples on Match day.
 		gaffr: { repository: 'https://github.com/thomasguillot/gaffr.git', ref: '1.0.0', build: [ 'npm ci --no-audit --no-fund', 'npm run build' ] },
 	},
-	// The three magazines, named like the styles they wear. Each opens in WordPress Playground.
-	demos: [
-		{ name: 'Home', blueprint: 'demo/home/blueprint.json' },
-		{ name: 'Away', blueprint: 'demo/away/blueprint.json' },
-		{ name: 'Third', blueprint: 'demo/third/blueprint.json' },
-	],
-	demoContent: true,
+	// The magazine Home with its shop, in WordPress Playground.
+	demos: [ { blueprint: 'demo/home/blueprint-shop.json' } ],
 	// The static copies of the demos were under /demo/, at first under other names.
 	moved: { '/demo': '/', '/demo/*': '/' },
-	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}' },
+	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}.example>*+*{margin-block-start:2.5rem!important}.example>.wp-block-columns{max-width:70rem}body::before{content:none!important}html{height:100%}body{display:flex;flex-direction:column;min-height:100%!important}body>.wp-site-blocks{margin-block:auto!important;width:100%}' },
 	related: {
 		slug: 'gaffr',
 		relation: 'Gaffr is a plugin for live and match coverage.',
@@ -77,13 +72,27 @@ export default defineSite( {
 			pages: [
 				{ text: 'Styles', href: '/styles/', doc: 'styles.md', keywords: 'color palette dark light kit variation home away third fourth goalkeeper' },
 				{ text: 'Patterns', href: '/patterns/', doc: 'patterns.md', keywords: 'review fact box timeline listings quote grid newsletter' },
+				{ text: 'Full pages', href: '/full-pages/', doc: 'full-pages.md', keywords: 'about subscribe event contact advertise newsletter page pattern' },
 				{ text: 'Templates', href: '/templates/', doc: 'templates.md', keywords: 'layout archive category author search 404' },
+			],
+		},
+		{
+			title: 'Shop',
+			pages: [
+				{ text: 'Set up the shop', href: '/shop/set-up/', doc: 'shop/set-up.md', keywords: 'woocommerce install products cart pictures prices' },
+				{ text: 'Lists of products', href: '/shop/lists-of-products/', doc: 'shop/lists-of-products.md', keywords: 'catalog filters categories attributes search filter rail' },
+				{ text: 'Product pages', href: '/shop/product-pages/', doc: 'shop/product-pages.md', keywords: 'gallery variations sale reviews issue book product to read' },
+				{ text: 'Shop home pages', href: '/shop/shop-home-pages/', doc: 'shop/shop-home-pages.md', keywords: 'front page table stands five things newsstand landing' },
+				{ text: 'Products in stories and pages', href: '/shop/shop-sections/', doc: 'shop/shop-sections.md', keywords: 'sale category blocks shipping returns panel' },
+				{ text: 'Cart, checkout and account', href: '/shop/cart-and-checkout/', doc: 'shop/cart-and-checkout.md', keywords: 'mini cart order confirmation payment my account' },
+				{ text: 'Open the shop', href: '/shop/open-the-shop/', doc: 'shop/open-the-shop.md', keywords: 'coming soon live visibility' },
 			],
 		},
 		{
 			title: 'Developers',
 			pages: [
 				{ text: 'How the theme is built', href: '/develop/structure/', doc: 'develop/structure.md', keywords: 'files scripts build python code' },
+				{ text: 'Add a pattern', href: '/develop/add-a-pattern/', doc: 'develop/add-a-pattern.md', keywords: 'python build inserter register slug' },
 				{ text: 'Add a style', href: '/develop/add-a-style/', doc: 'develop/add-a-style.md', keywords: 'colors contrast texture' },
 				{ text: 'Change a typeface', href: '/develop/change-a-typeface/', doc: 'develop/change-a-typeface.md', keywords: 'font family woff2' },
 				{ text: 'Make a child theme', href: '/develop/child-theme/', doc: 'develop/child-theme.md', keywords: 'css functions override' },

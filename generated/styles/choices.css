@@ -7,6 +7,13 @@
 	--wp--custom--color--deep-ink: #ffffff;
 	--wp--custom--color--band: light-dark(#17110f, #2c2325);
 	--wp--custom--color--field: light-dark(color-mix(in oklab, #17110f 62%, #ffffff), color-mix(in oklab, #f8f4f3 62%, #171213));
+	--wp--custom--motion--press: 160ms;
+	--wp--custom--motion--hover: 125ms;
+	--wp--custom--motion--small: 200ms;
+	--wp--custom--motion--large: 300ms;
+	--wp--custom--motion--leave: 150ms;
+	--wp--custom--motion--ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+	--wp--custom--motion--ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 	--wp--custom--shape--texture: none;
 	--wp--custom--shape--radius: 0px;
 	--wp--custom--shape--control: 0px;

@@ -1,0 +1,86 @@
+---
+title: "Add a pattern"
+description: "Add a piece to the inserter that every site with the theme gets."
+path: "develop/add-a-pattern"
+source: "docs/develop/add-a-pattern.md"
+---
+
+This page is for developers who work on the theme itself. For one site, a [child theme](/develop/child-theme/) is the better place. The example here adds a pattern called Bus Times.
+
+## 1. See whether there is one already
+
+Look through [Patterns](/patterns/), [Full pages](/full-pages/) and [Products in stories and pages](/shop/shop-sections/). When one is close, change it, or say in the pull request why it is not enough. A pattern that differs in its words only is not a new one.
+
+## 2. Pick the group
+
+<div class="scroll" role="region" aria-label="2. Pick the group" tabindex="0">
+
+| Group | For | Where to write it | How |
+| --- | --- | --- | --- |
+| Gunnr | Lists of stories and sections of a page | `bin/build-patterns.py` | `pattern()` with `MAG` |
+| Gunnr Story Parts | A panel in a story | `bin/build-patterns.py` | `pattern()` with `PARTS_OF`, and `width=720` when it is as wide as the text |
+| Gunnr Pages | A whole page | `bin/page_patterns.py` | `page()`, with `opening()` first and `part()` for the other sections |
+| Gunnr Shop | A shop home page, or products for stories and pages | `bin/shop_patterns.py` | `home()` or `piece()`, with `part()` for each section |
+
+</div>
+
+Ask where somebody will look for it: in a story, on a page, or for a whole page. After the group, you can add a category of WordPress, such as `text`, `banner` or `team`, so that it shows there too. Look at a similar pattern for the one to take. A pattern of the shop is in Gunnr Shop only, and in none of the other groups of Gunnr.
+
+## 3. Write it
+
+Copy the pattern that is most like yours. `key-figures` is a short one. Bus Times goes below it in `bin/build-patterns.py`:
+
+```python
+pattern("bus-times", "Bus Times", "When the last buses leave, as a table with the line, the time and the stop. The texts are samples: replace them with yours.",
+        PARTS_OF + ["text"], "bus, timetable, departures, way home",
+        group([head("The last bus home"), table(["Line", "Time", "Stop"], [["4", "10:52 PM", "Tallow Street"], ["11", "11:20 PM", "Pier 4"]], "is-style-listings")], align="wide", gap=sp("30")))
+```
+
+- **Slug.** It is saved in the posts of sites, so it never changes. `page()` puts `page-` in front of it, and `home()` and `piece()` put `shop-`.
+- **Title and description.** The title is in Title Case. The description is one or two sentences on what the pattern holds and what to replace.
+- **Keywords.** Words that somebody types in the inserter, with commas between them.
+- **Blocks.** `p()`, `h()`, `group()`, `columns()`, `table()`, `buttons()` and the others at the top of the script write them, and make every text translatable. For text with markup of its own, use `raw=True` and put `T()` around the words.
+- **Lists.** `query()` with `card()` lists stories, and `products()` with `product_card()` lists products. The [README](https://github.com/thomasguillot/gunnr/blob/main/README.md#structure) says what `key` and `gunnrShop` do.
+- **Color.** Use a section style, such as `is-style-section-deep`, and no color of your own.
+- **Heading.** `head()` writes a level 2 heading, and what is under it uses level 3. Only the first section of a whole page has a level 1 heading.
+- **Sample text.** Write it for any magazine, not for one about soccer. Invent every name, and search the web for a new one first. Make it good: people choose a pattern by its look, so headlines, numbers, prices and quotes read like real ones. The description ends with a few words that say to replace them. Put brackets only around words that would bind a site when somebody publishes them by accident, such as `Stop when you like` beside a price. [Decisions](https://github.com/thomasguillot/gunnr/blob/main/AGENTS.md#decisions) lists them. Never put brackets in a headline or a button.
+- **Texts of a shop pattern.** Add each to `gunnr_shop_words()` in `inc/no-woocommerce.php`, and keep the old one when you change it. Without WooCommerce, a text that is not in the list counts as the owner's, and the whole section stays on the page. `npm run test:php` finds what is missing.
+- **Version.** The build writes `@since Gunnr 1.0.0` into the file. Leave that, and say in the pull request that the pattern is new. A maintainer sets the version of the release, with `since="1.2.0"` in the call.
+
+Then write the files:
+
+```sh
+npm run build
+```
+
+This makes `patterns/bus-times.php`. What `theme.json` cannot say about its look goes into `style.css`, or into `assets/css/pages.css` or `woocommerce-patterns.css` for a page or a shop.
+
+## 4. Look at it
+
+Start the site of [Install, build and check](https://github.com/thomasguillot/gunnr/blob/main/AGENTS.md#install-build-and-check), and add the pattern to a new page or story. Look at it at 320, 390, 782 and 1280 pixels, in Home and in Third. To change the style, go to **Appearance**, **Editor**, **Styles**, **Browse styles**. [Install, build and check](https://github.com/thomasguillot/gunnr/blob/main/AGENTS.md#install-build-and-check) says how to look at it from right to left.
+
+WordPress caches the patterns of a theme. The cache is empty when the site starts, so start it again after a change. On a site of your own, set `WP_DEVELOPMENT_MODE` to `theme`.
+
+## 5. Check it
+
+The last two commands need the [test site](https://github.com/thomasguillot/gunnr/blob/main/AGENTS.md#install-build-and-check), which runs the copy of the theme in `release/`. So write that copy first:
+
+```sh
+npm run lint
+npm run test:generated
+npm run release:archive
+npm run test:blocks
+npm run test:axe -- bus-times
+```
+
+The name is that of the file in `patterns/` without `.php`, such as `page-about` or `shop-sale`. For a whole page, also run `npm run test:pages`, and for a pattern of the shop `npm run test:shop`. They find it by its group.
+
+`not decided` means that axe-core could not measure something, mostly text on a picture or a texture. Look at that yourself.
+
+## 6. Document it
+
+- Add it to the lists under Patterns in `README.md` and in `readme.txt`.
+- A pattern in **Gunnr** or **Gunnr Story Parts** shows on [Patterns](/patterns/) by itself, with its picture. A whole page also goes into [Full pages](/full-pages/), and one of the shop into [Shop home pages](/shop/shop-home-pages/) or [Products in stories and pages](/shop/shop-sections/).
+- For a pattern of the shop that is not a home page, that is the table in Products in stories and pages.
+- [Take its picture](https://github.com/thomasguillot/gunnr/blob/main/AGENTS.md#take-a-picture) for the website.
+- **`accessibility.txt`.** `npm run test:axe` without a name covers every pattern that the inserter offers, also yours, so a new one needs no line of its own. When your pattern has something to press or to type in, add a paragraph above **Not tested**: what you tested, by keyboard and with which tool, in which styles and at which widths. What fails and stays goes under **Known limits**, in one sentence that says what people notice.

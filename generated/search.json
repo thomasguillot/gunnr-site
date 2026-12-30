@@ -492,6 +492,10 @@
 					"content": "**Header, Masthead** sets the title across the page, like the cover of a magazine. Your tagline is above it, and the menu below."
 				},
 				{
+					"heading": "the-two-headers",
+					"content": "With a shop, both also have a link to the account and the cart. The cart does not show on the cart page. The checkout has a header of its own, **Header, Checkout**."
+				},
+				{
 					"heading": "change-the-header-everywhere",
 					"content": "Go to **Appearance**, **Editor**, **Patterns**, and choose **Header** under the template parts."
 				},
@@ -869,7 +873,7 @@
 				},
 				{
 					"heading": "use-a-pattern",
-					"content": "Choose **Patterns**, then **Gunnr** or **Gunnr Story Parts**."
+					"content": "Choose **Patterns**, then **Gunnr**, **Gunnr Pages**, **Gunnr Story Parts** or, with a shop, **Gunnr Shop**."
 				},
 				{
 					"heading": "use-a-pattern",
@@ -877,7 +881,7 @@
 				},
 				{
 					"heading": "use-a-pattern",
-					"content": "What you add is yours. Change the text where it stands. To add, move or delete blocks, click in the pattern and choose **Edit pattern** in the sidebar. The **Settings** button at the top opens the sidebar. The patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look."
+					"content": "What you add is yours. Change the text where it stands. The texts are samples. Replace all of them before you publish, above all what is in brackets: those are terms and addresses that only you can give. To add, move or delete blocks, click in the pattern and choose **Edit pattern** in the sidebar. The **Settings** button at the top opens the sidebar. The patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look."
 				},
 				{
 					"heading": "for-pages",
@@ -888,8 +892,20 @@
 					"content": "To choose the stories in a list, choose **Edit pattern**, select the Query Loop block and use its settings in the sidebar. **List View**, at the top, helps to find the block. When the list is the whole pattern, the block has the name of the pattern there."
 				},
 				{
+					"heading": "full-pages",
+					"content": "These are in the **Gunnr Pages** category: about, subscribe, event, contact, advertise and newsletter, each as a whole page. Full pages shows them, and says what to put where."
+				},
+				{
+					"heading": "for-a-shop",
+					"content": "These are in the **Gunnr Shop** category, while WooCommerce is active: five shop home pages, and products for stories and pages."
+				},
+				{
 					"heading": "for-use-in-a-story",
 					"content": "These are in the **Gunnr Story Parts** category. Replace the text with yours."
+				},
+				{
+					"heading": "for-use-in-a-story",
+					"content": "For the contents of an issue or a book, add a Table block with the page numbers in the first column, and pick **Contents** under **Styles** in the sidebar."
 				},
 				{
 					"heading": "for-use-in-a-story",
@@ -910,12 +926,181 @@
 					"content": "For pages"
 				},
 				{
+					"id": "full-pages",
+					"content": "Full pages"
+				},
+				{
+					"id": "for-a-shop",
+					"content": "For a shop"
+				},
+				{
 					"id": "for-use-in-a-story",
 					"content": "For use in a story"
 				},
 				{
 					"id": "color-a-pattern",
 					"content": "Color a pattern"
+				}
+			]
+		}
+	},
+	{
+		"title": "Full pages",
+		"description": "A whole page in one pattern: about, subscribe, events, contact, advertise and newsletter.",
+		"url": "/full-pages/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: about subscribe event contact advertise newsletter page pattern"
+				},
+				{
+					"content": "This page is for editors. After it, you can make one of these pages, name it, and put your own links and forms in."
+				},
+				{
+					"heading": "make-a-page",
+					"content": "Go to **Pages**, **Add Page**, and give the page a title. The menu shows it."
+				},
+				{
+					"heading": "make-a-page",
+					"content": "Open the block inserter, the plus button at the top of the editor."
+				},
+				{
+					"heading": "make-a-page",
+					"content": "Choose **Patterns**, then **Gunnr Pages**, and click a pattern."
+				},
+				{
+					"heading": "make-a-page",
+					"content": "Replace the text and the pictures with yours, and publish. All of the text is a sample, also names, numbers and prices. What is in brackets, such as **[Stop when you like.]**, would bind you: what people get for their money, how they can stop, and where they reach you."
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern    | What is on it                                                                            |\n| ---------- | ---------------------------------------------------------------------------------------- |\n| About Page | The team as a list with the year each one came, what you stand for, and how you got here |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern                   | What is on it                                                                  |\n| ------------------------- | ------------------------------------------------------------------------------ |\n| Subscribe Page, One Price | One offer with a very large price, two others beside it, questions and a quote |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern                | What is on it                                                                                   |\n| ---------------------- | ----------------------------------------------------------------------------------------------- |\n| Subscribe Page, Letter | A letter that says why, one price beside three covers, a table that compares, and three stories |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern            | What is on it                                                                        |\n| ------------------ | ------------------------------------------------------------------------------------ |\n| Event Page, Poster | The date as large as a poster, the facts, a ticket button, a picture and the program |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern             | What is on it                                                                         |\n| ------------------- | ------------------------------------------------------------------------------------- |\n| Event Page, Program | The name across a picture, then the program with large times beside a box with prices |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern      | What is on it                                            |\n| ------------ | -------------------------------------------------------- |\n| Contact Page | One address for each reason to write, then where you are |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern        | What is on it                                                                  |\n| -------------- | ------------------------------------------------------------------------------ |\n| Advertise Page | How many people read you, places with sizes and prices, and what you say no to |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-a-page",
+					"content": "| Pattern         | What is on it                                                                   |\n| --------------- | ------------------------------------------------------------------------------- |\n| Newsletter Page | A large promise, the way to sign up, a look inside the last one, and older ones |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "Each of these patterns starts with a large heading of its own. While the pattern is at the top of the page and has that heading, visitors do not see the title of the page above it. The page then uses the template **Page, No Title** without you picking it. The editor still shows the title, because that is where you name the page."
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "The shop home pages do the same."
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "When you put something above the pattern, the title of the page shows again. Then set the first heading of the pattern to level 2, so that the page has one main heading."
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "When you set that heading to another level, the title shows again too."
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "A template that you pick for the page yourself stays."
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "For any other page that brings its own heading, pick **Page, No Title**."
+				},
+				{
+					"heading": "the-title-of-the-page",
+					"content": "Do not make one of these your home page. The home page shows your stories, with the content of the page below the first row."
+				},
+				{
+					"heading": "links-to-a-page-a-product-or-a-form",
+					"content": "The buttons and the links in the text, such as **All stories**, lead nowhere until you give them an address. Click a button or a link, then the link in the toolbar."
+				},
+				{
+					"heading": "links-to-a-page-a-product-or-a-form",
+					"content": "**Subscribe and tickets.** Link to a page that says how to pay, or to a product of your shop. The theme needs no shop."
+				},
+				{
+					"heading": "links-to-a-page-a-product-or-a-form",
+					"content": "**Newsletter.** Put the sign-up form of your newsletter plugin in place of the button, and delete the line below it that says so."
+				},
+				{
+					"heading": "links-to-a-page-a-product-or-a-form",
+					"content": "**Tickets with a plugin.** Put its block in place of the button in **Event Page, Program**, and delete the line in the box that says so."
+				},
+				{
+					"heading": "links-to-a-page-a-product-or-a-form",
+					"content": "**Contact.** The addresses open an email. To have a form as well, add the block of your form plugin between the two sections."
+				},
+				{
+					"heading": "links-to-a-page-a-product-or-a-form",
+					"content": "**Read one first** in **Subscribe Page, Letter** shows your three newest stories. To choose others, choose **Edit pattern**, select the Query Loop block and use its settings."
+				},
+				{
+					"heading": "change-what-is-there",
+					"content": "**A portrait in place of initials.** In **About Page**, delete the initials and put an Image block in their place, between the year and the name. It becomes square. In the program of an event, set the width of the image to 44 pixels."
+				},
+				{
+					"heading": "change-what-is-there",
+					"content": "**Another person, date or line in the program.** Choose **Edit pattern**, open **List View**, select the group and choose **Duplicate** in its **Options** menu."
+				},
+				{
+					"heading": "change-what-is-there",
+					"content": "**A price.** The very large one looks best with up to three characters, such as $5 or $12."
+				},
+				{
+					"heading": "change-what-is-there",
+					"content": "**The covers** are Cover blocks with the title of your site and a number. Replace the picture of each."
+				},
+				{
+					"heading": "change-what-is-there",
+					"content": "**The color of a section.** See Color a pattern."
+				}
+			],
+			"headings": [
+				{
+					"id": "make-a-page",
+					"content": "Make a page"
+				},
+				{
+					"id": "the-title-of-the-page",
+					"content": "The title of the page"
+				},
+				{
+					"id": "links-to-a-page-a-product-or-a-form",
+					"content": "Links to a page, a product or a form"
+				},
+				{
+					"id": "change-what-is-there",
+					"content": "Change what is there"
 				}
 			]
 		}
@@ -991,6 +1176,49 @@
 					"content": "Open the post or page, choose **Template** in the sidebar and pick one."
 				},
 				{
+					"heading": "the-ones-you-pick",
+					"content": "A page that starts with one of the full pages uses **Page, No Title** by itself."
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "They are there while WooCommerce is active."
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template        | Where it shows                       |\n| --------------- | ------------------------------------ |\n| Product Catalog | The shop page. See Lists of products |",
+					"table": "table-2"
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template                                             | Where it shows              |\n| ---------------------------------------------------- | --------------------------- |\n| Products by Category, by Tag, by Brand, by Attribute | The products of one of them |",
+					"table": "table-2"
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template               | Where it shows                   |\n| ---------------------- | -------------------------------- |\n| Product Search Results | What a search for products found |",
+					"table": "table-2"
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template       | Where it shows               |\n| -------------- | ---------------------------- |\n| Single Product | A product. See Product pages |",
+					"table": "table-2"
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template         | Where it shows                                              |\n| ---------------- | ----------------------------------------------------------- |\n| Product, to Read | A product for which you pick it, such as an issue or a book |",
+					"table": "table-2"
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template                                                        | Where it shows                 |\n| --------------------------------------------------------------- | ------------------------------ |\n| Page: Cart, Page: Checkout, Order Confirmation, Page My Account | See Cart, checkout and account |",
+					"table": "table-2"
+				},
+				{
+					"heading": "the-ones-of-the-shop",
+					"content": "| Template          | Where it shows                          |\n| ----------------- | --------------------------------------- |\n| Page: Coming soon | In place of a shop that is not open yet |",
+					"table": "table-2"
+				},
+				{
 					"heading": "change-a-template",
 					"content": "Go to **Appearance**, **Editor**, **Templates** and open the template. Click the page to edit it."
 				},
@@ -1025,12 +1253,664 @@
 					"content": "The ones you pick"
 				},
 				{
+					"id": "the-ones-of-the-shop",
+					"content": "The ones of the shop"
+				},
+				{
 					"id": "change-a-template",
 					"content": "Change a template"
 				},
 				{
 					"id": "a-section-of-its-own",
 					"content": "A section of its own"
+				}
+			]
+		}
+	},
+	{
+		"title": "Set up the shop",
+		"description": "Sell issues, shirts or tickets on the same site as your stories.",
+		"url": "/shop/set-up/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: woocommerce install products cart pictures prices"
+				},
+				{
+					"content": "This page is for site owners. After it, your site has a shop in the style of your magazine, with a cart in the header."
+				},
+				{
+					"content": "The shop needs WooCommerce, a free plugin. Use version 11.4 or later. Gunnr has nothing for older versions, and is tested with 11.4.1. Without it, none of this loads, and your magazine is the same as before."
+				},
+				{
+					"content": "Buying needs JavaScript in the browser, because the cart and the checkout of WooCommerce do. The lists and the pages of products can be read without it."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **Plugins**, **Add Plugin**, search for WooCommerce, choose **Install Now**, then **Activate**."
+				},
+				{
+					"heading": "steps",
+					"content": "Follow or skip WooCommerce’s own setup, and add your products."
+				},
+				{
+					"heading": "steps",
+					"content": "Open your site. The header now has an account link and the cart."
+				},
+				{
+					"heading": "steps",
+					"content": "Add the shop to your menu, as in Edit the menu. Without a menu, the header lists your pages, and the shop is one of them."
+				},
+				{
+					"heading": "steps",
+					"content": "The theme has no settings for the shop. The cart, the checkout and the account stay out of a list of your pages, because the header leads to them. With a header that has no cart or no account link, they are in the list. In the editor you still see them there."
+				},
+				{
+					"heading": "steps",
+					"content": "WooCommerce hides a new shop from visitors until you say so. See Open the shop."
+				},
+				{
+					"heading": "pictures",
+					"content": "Cards are upright, 4 wide by 5 high, and the first two on a page lie flat, 3 by 2. Keep what matters in the middle. A picture 1500 pixels wide or more stays sharp on a product page."
+				},
+				{
+					"heading": "pictures",
+					"content": "A picture much taller than wide, such as a cover, shows whole where its frame is flat or square, with a plain color beside it."
+				},
+				{
+					"heading": "pictures",
+					"content": "A product without a picture shows its name on a block of color. The name stops at its first comma, colon or dash, so “Forty cones, stacked” becomes “Forty cones” there."
+				},
+				{
+					"heading": "if-your-shop-already-had-products",
+					"content": "Gunnr uses larger thumbnails than most themes: 760 pixels wide in lists, and 1500 on the page of a product. When you activate Gunnr, WooCommerce makes yours again by itself, in the background. In a large shop that takes a while and slows the site down, so activate the theme at a quiet hour. Pictures can look soft until it is done."
+				},
+				{
+					"heading": "if-your-shop-already-had-products",
+					"content": "In two cases WooCommerce does not start by itself:"
+				},
+				{
+					"heading": "if-your-shop-already-had-products",
+					"content": "**In a multisite network.** On the site of the shop, go to **WooCommerce**, **Status**, and open **Tools**. At **Regenerate shop thumbnails**, click **Regenerate**. You can leave the page."
+				},
+				{
+					"heading": "if-your-shop-already-had-products",
+					"content": "**When Jetpack serves your pictures.** Jetpack makes each size when it is needed, so there is nothing to do, and the tool is not in the list."
+				},
+				{
+					"heading": "prices",
+					"content": "Round prices show without decimals: $48, not $48.00. The cart and the checkout always show both."
+				},
+				{
+					"heading": "next",
+					"content": "Shop home pages"
+				},
+				{
+					"heading": "next",
+					"content": "Lists of products"
+				},
+				{
+					"heading": "next",
+					"content": "Product pages"
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "pictures",
+					"content": "Pictures"
+				},
+				{
+					"id": "if-your-shop-already-had-products",
+					"content": "If your shop already had products"
+				},
+				{
+					"id": "prices",
+					"content": "Prices"
+				},
+				{
+					"id": "next",
+					"content": "Next"
+				}
+			]
+		}
+	},
+	{
+		"title": "Lists of products",
+		"description": "Pick one of two designs, and choose what people can filter by.",
+		"url": "/shop/lists-of-products/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: catalog filters categories attributes search filter rail"
+				},
+				{
+					"content": "This page is for shop owners. After it, your categories, filters and lists fit the number of products you have."
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "| Design              | Good for                       | What it shows                                                                                                                                    |\n| ------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |\n| **Product Catalog** | Up to about a hundred products | The name of the category on a band of color, the categories below it, and the products with the first two large. Each filter opens from a button |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "| Design                                | Good for             | What it shows                                           |\n| ------------------------------------- | -------------------- | ------------------------------------------------------- |\n| **Product Catalog, with Filter Rail** | Hundreds of products | All filters beside the list, and four products in a row |",
+					"table": "table-0"
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "Every list starts with the first one. To pick the other:"
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "Go to **Appearance**, **Editor**, **Templates** and open **Product Catalog**, which is the shop page."
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "In the sidebar, under **Design**, click **Product Catalog, with Filter Rail**."
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "Save."
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "**Products by Category**, **Products by Tag**, **Products by Brand** and **Products by Attribute** are templates of their own, so pick the design in each one you want to change."
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "To give one category a design of its own, go to **Templates**, choose **Add Template**, then the kind of page and the category."
+				},
+				{
+					"heading": "the-two-designs",
+					"content": "The editor shows the filters open and one below the other. On your site they are buttons."
+				},
+				{
+					"heading": "filters",
+					"content": "There are filters for the price, the rating, the stock and your first six product attributes, and in the rail also for the category. An attribute has buttons when all its values are short, like sizes, and a list when they are not. A filter that has nothing to offer on a page does not show there."
+				},
+				{
+					"heading": "filters",
+					"content": "Make your attributes under **Products**, **Attributes**. An attribute that you type into one product is a fact about that product, and gets no filter."
+				},
+				{
+					"heading": "filters",
+					"content": "On a small screen, one button opens all filters."
+				},
+				{
+					"heading": "categories",
+					"content": "The band shows the categories below the one on the page, so the page **Shirts** leads to **This season** and **For children**. Those in turn show each other. Give a category a description, and it stands below the name."
+				},
+				{
+					"heading": "categories",
+					"content": "The category of products without one, Uncategorized, does not show in the band until you rename it."
+				},
+				{
+					"heading": "number-and-order",
+					"content": "A page has 20 products. To change the number, open the template, select **Product Collection** and use its settings. People sort the list themselves. To set the order it starts with, go to **Products**, **All Products**, choose **Sorting** and drag the products into place."
+				},
+				{
+					"heading": "search",
+					"content": "A search for products shows products only. The search in the header looks through your whole site."
+				}
+			],
+			"headings": [
+				{
+					"id": "the-two-designs",
+					"content": "The two designs"
+				},
+				{
+					"id": "filters",
+					"content": "Filters"
+				},
+				{
+					"id": "categories",
+					"content": "Categories"
+				},
+				{
+					"id": "number-and-order",
+					"content": "Number and order"
+				},
+				{
+					"id": "search",
+					"content": "Search"
+				}
+			]
+		}
+	},
+	{
+		"title": "Product pages",
+		"description": "Fill a product so that its page works, and give things to read a page of their own.",
+		"url": "/shop/product-pages/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: gallery variations sale reviews issue book product to read"
+				},
+				{
+					"content": "This page is for shop owners. After it, you know what each field of a product does on its page, and when to pick the second template."
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product            | On its page                                                                                                                                       |\n| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Product image and gallery | The large picture and the small ones below it. Pictures of variations and videos show there too. Without any, the name stands on a block of color |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product    | On its page                    |\n| ----------------- | ------------------------------ |\n| Short description | The opening below the pictures |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product | On its page         |\n| -------------- | ------------------- |\n| Description    | The text below that |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product | On its page                                                                            |\n| -------------- | -------------------------------------------------------------------------------------- |\n| Variations     | A row of buttons for each attribute, such as Size. A choice out of stock is struck out |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product | On its page                                                                         |\n| -------------- | ----------------------------------------------------------------------------------- |\n| Attributes     | A table of facts below the button. Turn on **Visible on the product page** for each |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product         | On its page                                      |\n| ---------------------- | ------------------------------------------------ |\n| Sale price, with dates | The old price beside the new one, and until when |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product                     | On its page                   |\n| ---------------------------------- | ----------------------------- |\n| Upsells, under **Linked Products** | A row called **Goes with it** |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "| In the product | On its page                          |\n| -------------- | ------------------------------------ |\n| Reviews        | Their average and the latest of them |",
+					"table": "table-0"
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "Without upsells, the row is called **More like this** and WooCommerce chooses the products. Cross-sells show below the cart, as **Goes with it**."
+				},
+				{
+					"heading": "what-goes-where",
+					"content": "Without reviews there is only the link to write one. To switch them off, go to **WooCommerce**, **Settings**, **Products**."
+				},
+				{
+					"heading": "shipping-and-returns",
+					"content": "A line at the end of the page shows the start of your page about returns, and links to it. WooCommerce makes that page as a draft, **Refund and Returns Policy**. Write your own terms in it and publish it. Until then the line does not show."
+				},
+				{
+					"heading": "things-to-read",
+					"content": "For an issue, a book or a map, pick the template **Product, to Read**. It opens with the cover on a band of color, and gives the text more room."
+				},
+				{
+					"heading": "things-to-read",
+					"content": "Edit the product. In the box **Post Attributes**, under **Template**, pick **Product, to Read**."
+				},
+				{
+					"heading": "things-to-read",
+					"content": "For the large number of an issue, add an attribute with the name **Issue** and the number as its value. Without it there is no number."
+				},
+				{
+					"heading": "things-to-read",
+					"content": "When a product comes in several ways, such as print and digital, make them variations of one attribute. Each shows on a line of its own, with its price and its description."
+				},
+				{
+					"heading": "things-to-read",
+					"content": "In the description, add a table of what is inside, with the page number in the first column. In the sidebar, under **Styles**, pick **Contents**."
+				},
+				{
+					"heading": "things-to-read",
+					"content": "Update the product."
+				}
+			],
+			"headings": [
+				{
+					"id": "what-goes-where",
+					"content": "What goes where"
+				},
+				{
+					"id": "shipping-and-returns",
+					"content": "Shipping and returns"
+				},
+				{
+					"id": "things-to-read",
+					"content": "Things to read"
+				}
+			]
+		}
+	},
+	{
+		"title": "Shop home pages",
+		"description": "Give your shop a front of its own: five pages in one pattern each, for small shops and for large ones.",
+		"url": "/shop/shop-home-pages/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: front page table stands five things newsstand landing"
+				},
+				{
+					"content": "This page is for shop owners. After it, you have picked one, made a page from it and put it in your menu."
+				},
+				{
+					"content": "| Pattern                    | What it shows                                                                                                                                     | Good for                                |\n| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |\n| Shop Home Page, Front Page | One product with its name on a block of color, the best sellers beside it, the newest products, and a row for each of your two largest categories | Any shop that has something new to show |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern               | What it shows                                                                                     | Good for                                                                |\n| --------------------- | ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |\n| Shop Home Page, Table | The ten products that sell most, as a table with large numerals, then the top of three categories | Shops without good pictures, and shops where people buy what others buy |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern                | What it shows                                                                                               | Good for                                                |\n| ---------------------- | ----------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |\n| Shop Home Page, Stands | How many products you have, a search field, and a block of color for each of your main categories, up to 24 | Large shops with clear categories. It needs no pictures |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern                     | What it shows                                                      | Good for                         |\n| --------------------------- | ------------------------------------------------------------------ | -------------------------------- |\n| Shop Home Page, Five Things | Five products, each with a place of its own and a very large price | Shops with one to eight products |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern                   | What it shows                                                                     | Good for                                            |\n| ------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------- |\n| Shop Home Page, Newsstand | The newest issue, subscriptions, a rack of older issues, and two other categories | Magazines that sell issues, subscriptions and books |",
+					"table": "table-0"
+				},
+				{
+					"heading": "make-the-page",
+					"content": "Go to **Pages**, **Add Page**, and give the page a title, such as Shop."
+				},
+				{
+					"heading": "make-the-page",
+					"content": "Open the block inserter, choose **Patterns**, then **Gunnr Shop**, and click a pattern."
+				},
+				{
+					"heading": "make-the-page",
+					"content": "Change the words, and publish."
+				},
+				{
+					"heading": "make-the-page",
+					"content": "Put the page in your menu."
+				},
+				{
+					"heading": "make-the-page",
+					"content": "The pattern brings the main heading of the page, so visitors do not see the title of the page above it. Full pages says when it shows again. In Front Page, Five Things and Newsstand that heading is the name of the first product."
+				},
+				{
+					"heading": "make-the-page",
+					"content": "WooCommerce already has a page called Shop, with all your products. Keep it, because the links **Everything in the shop** lead there. To tell the two apart, give it another title, such as Everything, and change its address with **Slug** in the sidebar."
+				},
+				{
+					"heading": "make-the-page",
+					"content": "Do not make it the home page of your site. The home page shows your stories, with the content of the page below the first row."
+				},
+				{
+					"heading": "what-fills-itself",
+					"content": "These parts change with your shop. You do not have to touch them."
+				},
+				{
+					"heading": "what-fills-itself",
+					"content": "**The product at the top of Front Page** is the newest one with a star in **Products**, **All Products**. Without a star it is the newest of all."
+				},
+				{
+					"heading": "what-fills-itself",
+					"content": "**Best sellers** are in the order of everything ever sold. They show once three different products have been sold. Until then the list is called **Also in the shop**, with the newest ones."
+				},
+				{
+					"heading": "what-fills-itself",
+					"content": "**The number and the blocks in Stands** come from your main categories, up to 24, the largest first. Main categories are those without one above them. Each counts what is in the ones below it. A new one shows by itself."
+				},
+				{
+					"heading": "what-fills-itself",
+					"content": "**New in the shop** and **Just in** are the newest products."
+				},
+				{
+					"heading": "what-fills-itself",
+					"content": "A product that the page has already shown does not come again further down, but for the tables, where the order counts. Products out of stock are left out, but for the table of ten and the rack of issues, which say so. Products with a password never show."
+				},
+				{
+					"heading": "what-stays-as-you-added-it",
+					"content": "**The categories of the rows** in Front Page, Table and Newsstand. They are the largest at the moment when you add the pattern. To change one, select its list of products, change the category in its settings, and type the new heading and link."
+				},
+				{
+					"heading": "what-stays-as-you-added-it",
+					"content": "**The products in Five Things and the issue in Newsstand.** To show another, open **List View**, select **Product** and choose **Edit selected product** in the toolbar."
+				},
+				{
+					"heading": "what-stays-as-you-added-it",
+					"content": "**The contents of the issue and the subscriptions in Newsstand** are samples. Type yours before you publish, above all what is in brackets, and link each **Sign up** button to a product or a page."
+				},
+				{
+					"heading": "small-shops-and-large-ones",
+					"content": "A section with nothing to show stays hidden, with its heading. So a shop with five products has a short page."
+				},
+				{
+					"heading": "small-shops-and-large-ones",
+					"content": "**Departments** in Front Page lists your main categories, up to 24, once there are more than 100 products. The parts below the table in Table show from the eleventh product on."
+				},
+				{
+					"heading": "small-shops-and-large-ones",
+					"content": "In the editor you see all of them, and some lists show other products than your site does."
+				}
+			],
+			"headings": [
+				{
+					"id": "make-the-page",
+					"content": "Make the page"
+				},
+				{
+					"id": "what-fills-itself",
+					"content": "What fills itself"
+				},
+				{
+					"id": "what-stays-as-you-added-it",
+					"content": "What stays as you added it"
+				},
+				{
+					"id": "small-shops-and-large-ones",
+					"content": "Small shops and large ones"
+				}
+			]
+		}
+	},
+	{
+		"title": "Products in stories and pages",
+		"description": "Show a product where people read about it, and a sale where people see it.",
+		"url": "/shop/shop-sections/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: sale category blocks shipping returns panel"
+				},
+				{
+					"content": "This page is for editors. After it, you know which pattern to use where, and when it hides."
+				},
+				{
+					"content": "The patterns are in the block inserter under **Patterns**, **Gunnr Shop**."
+				},
+				{
+					"content": "| Pattern                 | Where                                                | What it shows                       |\n| ----------------------- | ---------------------------------------------------- | ----------------------------------- |\n| One Product, Full Width | Between two sections of the front page, or on a page | One product with a very large price |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern            | Where                  | What it shows                                   |\n| ------------------ | ---------------------- | ----------------------------------------------- |\n| Product in a Story | In the text of a story | The product that the story is about, in a panel |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern                        | Where                   | What it shows                      |\n| ------------------------------ | ----------------------- | ---------------------------------- |\n| Products at the End of a Story | Below the last sentence | Three products with small pictures |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern         | Where     | What it shows                                             |\n| --------------- | --------- | --------------------------------------------------------- |\n| Category Blocks | On a page | Your four largest categories, with the number of products |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern | Where                       | What it shows                                     |\n| ------- | --------------------------- | ------------------------------------------------- |\n| Sale    | On a page or the front page | Your largest discount, and three products on sale |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Pattern              | Where     | What it shows                                                                                                           |\n| -------------------- | --------- | ----------------------------------------------------------------------------------------------------------------------- |\n| Shipping and Returns | On a page | Three large numerals for you to fill in: what shipping costs, when it leaves, and how long people can change their mind |",
+					"table": "table-0"
+				},
+				{
+					"heading": "choose-the-products",
+					"content": "**One Product, Full Width** and **Product in a Story** start with your newest product with a star. Select **Product** in **List View**, choose **Edit selected product** in the toolbar and pick another."
+				},
+				{
+					"heading": "choose-the-products",
+					"content": "**Products at the End of a Story** shows the newest ones. To choose them yourself, select **Product Collection** and use **Hand-picked** in its settings."
+				},
+				{
+					"heading": "choose-the-products",
+					"content": "**Sale** needs nothing. It finds the products and the discount by itself, among those that everybody can see and buy."
+				},
+				{
+					"heading": "choose-the-products",
+					"content": "**Shipping and Returns** has zeros and text in brackets. Replace all of them with your terms before you publish."
+				},
+				{
+					"heading": "on-the-front-page",
+					"content": "The front page shows the content of your home page below its first row. So add the pattern to the page that is your home page. The front page says more."
+				},
+				{
+					"heading": "when-they-hide",
+					"content": "A product that you delete, make private or protect with a password takes its panel along. **Sale** hides while nothing is on sale, and **Category Blocks** while no category has a product."
+				},
+				{
+					"heading": "when-they-hide",
+					"content": "While WooCommerce is turned off, products, prices and categories do not show on your pages, and neither does the message for a list without products. What you put there yourself stays, in every block and on every page: words, pictures, buttons."
+				},
+				{
+					"heading": "when-they-hide",
+					"content": "A section of the theme goes whole when it has only the texts it came with. When something of your own is in it, its texts stay with it, because the theme never guesses which of them you want to keep. Only the links to the shop go: **Everything in the shop**, **Go to the shop**, **See everything** and those that start with **All in**. So replace the samples in a section that you use."
+				},
+				{
+					"heading": "when-they-hide",
+					"content": "A page with the template **Page, No Title** shows its title in the place of the product that was its heading, unless you have typed a main heading yourself. When WooCommerce is back, everything shows as before."
+				}
+			],
+			"headings": [
+				{
+					"id": "choose-the-products",
+					"content": "Choose the products"
+				},
+				{
+					"id": "on-the-front-page",
+					"content": "On the front page"
+				},
+				{
+					"id": "when-they-hide",
+					"content": "When they hide"
+				}
+			]
+		}
+	},
+	{
+		"title": "Cart, checkout and account",
+		"description": "What people see from the cart to the receipt, and what you can change.",
+		"url": "/shop/cart-and-checkout/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: mini cart order confirmation payment my account"
+				},
+				{
+					"content": "This page is for shop owners. After it, you can change these pages without breaking an order."
+				},
+				{
+					"content": "| Page                   | What is special about it                                                      |\n| ---------------------- | ----------------------------------------------------------------------------- |\n| The cart in the header | Opens beside the page. **Checkout** goes straight on, **Cart** opens the page |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Page     | What is special about it                           |\n| -------- | -------------------------------------------------- |\n| **Cart** | What is in it, the total, and a row of cross-sells |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Page         | What is special about it                                                                                                       |\n| ------------ | ------------------------------------------------------------------------------------------------------------------------------ |\n| **Checkout** | A header of its own, with your name and a way back to the cart. No menu, no search. Below it only the pages that a buyer needs |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Page                   | What is special about it                                       |\n| ---------------------- | -------------------------------------------------------------- |\n| **Order Confirmation** | What was ordered, where it goes, and your newest story to read |",
+					"table": "table-0"
+				},
+				{
+					"content": "| Page           | What is special about it                         |\n| -------------- | ------------------------------------------------ |\n| **My Account** | The menu beside the page, or above it on a phone |",
+					"table": "table-0"
+				},
+				{
+					"content": "A product without a picture has a drawing of a box in its place. Buying needs JavaScript, because the cart and the checkout of WooCommerce do."
+				},
+				{
+					"heading": "change-them",
+					"content": "The design is in the templates **Page: Cart**, **Page: Checkout**, **Order Confirmation** and **Page My Account**, under **Appearance**, **Editor**, **Templates**. The steps of the checkout and the fields in it are on the page itself: go to **Pages** and edit **Checkout**. Select a block to see its settings."
+				},
+				{
+					"heading": "change-them",
+					"content": "The header of the checkout is the template part **Header, Checkout**, and the panel of the cart is **Mini-Cart**."
+				},
+				{
+					"heading": "change-them",
+					"content": "The line at the bottom of the checkout lists your pages for returns, terms and privacy, as you have picked them in the settings of WooCommerce and WordPress, and the page with the address `contact`."
+				},
+				{
+					"heading": "change-them",
+					"content": "The checkout shows the ways to pay and to ship that you turn on under **WooCommerce**, **Settings**. Buy something yourself before you open the shop."
+				}
+			],
+			"headings": [
+				{
+					"id": "change-them",
+					"content": "Change them"
+				}
+			]
+		}
+	},
+	{
+		"title": "Open the shop",
+		"description": "WooCommerce hides a new shop behind a page that says Coming soon.",
+		"url": "/shop/open-the-shop/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: coming soon live visibility"
+				},
+				{
+					"content": "This page is for shop owners. After it, visitors can buy."
+				},
+				{
+					"content": "You see the shop as usual while you are logged in. Visitors do not."
+				},
+				{
+					"heading": "steps",
+					"content": "Go to **WooCommerce**, **Settings**, **Site visibility**."
+				},
+				{
+					"heading": "steps",
+					"content": "Choose **Live**, then **Save changes**."
+				},
+				{
+					"heading": "steps",
+					"content": "To close it again, choose **Coming soon** and save."
+				},
+				{
+					"heading": "hide-the-shop-only",
+					"content": "**Apply to store pages only** decides what is hidden. When it is on, people still read your stories, and find “The shop opens soon” in place of the shop. When it is off, they see your name and **Coming soon** everywhere."
+				},
+				{
+					"heading": "hide-the-shop-only",
+					"content": "To change the words, go to **Appearance**, **Editor**, **Templates** and open **Page: Coming soon**."
+				}
+			],
+			"headings": [
+				{
+					"id": "steps",
+					"content": "Steps"
+				},
+				{
+					"id": "hide-the-shop-only",
+					"content": "Hide the shop only"
 				}
 			]
 		}
@@ -1058,7 +1938,7 @@
 				},
 				{
 					"heading": "two-scripts-write-most-of-it",
-					"content": "| Script                  | Writes                                 |\n| ----------------------- | -------------------------------------- |\n| `bin/build-patterns.py` | `patterns/`, `templates/` and `parts/` |",
+					"content": "| Script                  | Writes                                                                                                                                              |\n| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |\n| `bin/build-patterns.py` | `patterns/`, `templates/` and `parts/`. The full pages are in `bin/page_patterns.py` and the shop patterns in `bin/shop_patterns.py`, which it runs |",
 					"table": "table-0"
 				},
 				{
@@ -1087,6 +1967,14 @@
 				},
 				{
 					"heading": "where-to-look",
+					"content": "**The full pages:** `bin/page_patterns.py` for the blocks, `assets/css/pages.css` for what `theme.json` cannot say, and `inc/pages.php`."
+				},
+				{
+					"heading": "where-to-look",
+					"content": "**The shop:** `inc/woocommerce.php`, `inc/shop-patterns.php` for its patterns, and the four stylesheets in `assets/css/` that start with `woocommerce`. See below."
+				},
+				{
+					"heading": "where-to-look",
 					"content": "**The blocks of Gaffr:** `assets/css/gaffr.css`, which only loads with that plugin. Their type, and that of the results of Gaffr Racing, is in `gaffr()` in `bin/build-theme-json.py`."
 				},
 				{
@@ -1102,6 +1990,14 @@
 					"content": "Shapes and type are custom properties too, such as `--wp--custom--shape--radius`. So a block never needs a rule for one style."
 				},
 				{
+					"heading": "how-the-layout-follows-the-text",
+					"content": "Breakpoints are in `em`, in the stylesheets and under `viewport` in `theme.json`, which WooCommerce uses for the filters. So they follow the size of text in the settings of the browser, and larger text gets the layout of a smaller window. 60em is 960 pixels with text of the usual size."
+				},
+				{
+					"heading": "how-the-layout-follows-the-text",
+					"content": "WordPress stacks the Columns block at 781 pixels, whatever the size of the text. From there, `style.css` stacks it until the window is 48.875em wide. Below 18em, which is a phone with text of twice the size, pictures in lists go below the text."
+				},
+				{
 					"heading": "how-the-front-page-finds-its-stories",
 					"content": "A Query Loop block can say which place it has, in the `gunnr` key of its `query`: `lead`, `latest`, `fresh`, `picks` and so on. The theme then adds what WordPress cannot do itself: leave out stories that the page has already shown, and put sticky stories first without going over the number asked for. What an editor sets in the block still counts."
 				},
@@ -1110,12 +2006,132 @@
 					"content": "A row that finds no story is left out, heading included."
 				},
 				{
+					"heading": "how-a-full-page-works",
+					"content": "Every section of a full page has the class `gunnr-page-part`. When one is printed, `inc/pages.php` asks for `assets/css/pages.css`, so other pages do without it. The editors always load it."
+				},
+				{
+					"heading": "how-a-full-page-works",
+					"content": "The first section also has `gunnr-opening`. While it is the first block of a page and holds a level 1 heading, `gunnr_leave_out_page_title()` puts the template Page, No Title ahead of Pages, so that the page has one main heading. A template picked for the page, or made for its address, comes first, and a page behind a password keeps its title. It looks for the class and not for any heading at the top, so pages from before these patterns stay as they are."
+				},
+				{
+					"heading": "how-a-full-page-works",
+					"content": "In Event Page, Program the prices come before the program, because a phone shows them first. On wide screens the stylesheet puts them at the end of the line."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "`functions.php` loads one of two files at its end. With WooCommerce it is `inc/woocommerce.php`. Without it, `inc/no-woocommerce.php` takes the templates, parts and patterns of the shop out of the lists, so a page called Cart is an ordinary page."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "| Stylesheet        | Loads on                                                                  |\n| ----------------- | ------------------------------------------------------------------------- |\n| `woocommerce.css` | Every page while WooCommerce is active, because the cart is in the header |",
+					"table": "table-1"
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "| Stylesheet                 | Loads on                                    |\n| -------------------------- | ------------------------------------------- |\n| `woocommerce-checkout.css` | The cart, the checkout and the confirmation |",
+					"table": "table-1"
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "| Stylesheet                | Loads on                         |\n| ------------------------- | -------------------------------- |\n| `woocommerce-account.css` | The account, and the three above |",
+					"table": "table-1"
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "| Stylesheet                 | Loads on                              |\n| -------------------------- | ------------------------------------- |\n| `woocommerce-patterns.css` | Pages and stories with a shop pattern |",
+					"table": "table-1"
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "They use the custom properties of the style, so none of them has a rule for one style."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "Some things are done in an unusual way, for a reason:"
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Double classes and `:root` in selectors.** The stylesheets of WooCommerce are as specific, and some load later."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Filters open with the Popover API.** The block style Key (`is-style-key`) of a filter prints a button and a popover, and the browser does the rest. The theme prints one line of JavaScript below a list with these buttons, which closes an open filter when the focus moves on. CSS places the popover below its button with anchor positioning. A browser without that shows it in the middle of the window. Up to 60em, which is 960 pixels with text of the usual size, WooCommerce lists the filters in a panel instead, so the buttons are hidden there."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**The name on a block of color** takes the place of the placeholder that WooCommerce shows. In a list it is in the link of the picture. On the page of a product it is the title itself."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Long words** in the names of products and categories, and in the title of a search, get smaller before they break. PHP writes the letters of the longest word into `--gunnr-longest`, and the stylesheet compares them with the width of the box. A word of more than 16 letters does not count, because the whole name would be too small. In Product in a Story, the picture goes above the text before a word or the button breaks: the text starts as wide as its longest word, and the line wraps."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**The drawing in the cart** for a product without a picture is a mask in `woocommerce.css`, so that it takes the colors of the style."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Prices and descriptions beside the choices** in Product, to Read are a list of their own, with the buttons of WooCommerce laid over it. WooCommerce draws those buttons again in the browser and keeps only their name."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Cross-sells** are in the Cart template, so that they can be the full width of the page. The list that WooCommerce puts inside the Cart block is left out."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "Every section of a shop pattern has the class `gunnr-shop-part`. `inc/shop-patterns.php` asks for the stylesheet when one is printed, and `inc/no-woocommerce.php` takes the shop out of what somebody has saved, because WordPress prints what is inside a block that it does not know, with the page in the place of the product. When in doubt, a text stays: a sample that is left is a small mistake, and words of the owner that are gone are a large one."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "In a list of products, only the blocks that show the product go, a text or picture bound to data of the post, the message for no results, and the boxes that are empty then. A box with a background picture, a label or a title is not empty, and one with only a color or a gradient is. A box of a plugin always stays, because the theme does not know what is in its attributes. When one of several columns is left, its blocks take the place of the columns. With a look of their own the boxes stay, and the column gets the whole width. It looks into the blocks of WooCommerce and into patterns too. A Query Loop of products and a list of product categories count as such lists."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "Texts are compared with those of the theme, in `gunnr_shop_words()`, only in a section with the class. When nothing of somebody else is in it, it goes. When something is, its texts stay, and only the links to the shop go, whatever they lead to. The name of a category counts only beside its link **All in**, or as a link in Table. A block with bindings is never judged by its saved text."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "A page has one main heading. With the template Page, No Title it is the title, at the first place where a product or the theme had one, and only when no level 1 heading is left in the content. Where the page shows its title or the name of the site, a level 1 heading that stays becomes level 2."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "The filter does its work on the outer block, with all that is in it, so that a page with many blocks in each other takes no longer."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "The same file is in Plastc, with the names of that theme. When you correct one, look at the other."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Which products.** A list can say which place it has, in the key `gunnrShop` of its `query`, as the lists of stories do with `gunnr`. The README has the places."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Which categories.** The rows of a home page take theirs when somebody adds the pattern, and name the categories below them, because neither the editor nor WooCommerce looks for those. The blocks of color ask for them on every visit."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**The main heading.** Three home pages start with the name of a product as level 1 heading. A filter tells `inc/pages.php` so, as long as there is a product."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**One product.** It is chosen when somebody adds the pattern, because the Product block needs an ID."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "**Rules with `div:has()` and `[style*=\"none\"]`** are for the editor. It puts a product into two more elements, and a hidden copy of the first category into the list."
+				},
+				{
+					"heading": "how-the-shop-works",
+					"content": "In `bin/build-patterns.py`, `product_card()`, `products()` and `shelf()` write a card, a list and a row of products with its heading. Use them for any new pattern with products."
+				},
+				{
 					"heading": "work-on-it",
 					"content": "While you work on patterns, set `WP_DEVELOPMENT_MODE` to `theme` in `wp-config.php`. Otherwise WordPress keeps the old ones in its cache."
 				},
 				{
 					"heading": "work-on-it",
-					"content": "`demo/` holds a site to work on. Contribute says how to start it and which checks to run."
+					"content": "`demo/` holds a site to work on. Install, build and check says how to start it and which checks to run. Add a pattern goes through all of it once."
 				}
 			],
 			"headings": [
@@ -1132,12 +2148,185 @@
 					"content": "How a style works"
 				},
 				{
+					"id": "how-the-layout-follows-the-text",
+					"content": "How the layout follows the text"
+				},
+				{
 					"id": "how-the-front-page-finds-its-stories",
 					"content": "How the front page finds its stories"
 				},
 				{
+					"id": "how-a-full-page-works",
+					"content": "How a full page works"
+				},
+				{
+					"id": "how-the-shop-works",
+					"content": "How the shop works"
+				},
+				{
 					"id": "work-on-it",
 					"content": "Work on it"
+				}
+			]
+		}
+	},
+	{
+		"title": "Add a pattern",
+		"description": "Add a piece to the inserter that every site with the theme gets.",
+		"url": "/develop/add-a-pattern/",
+		"structuredData": {
+			"contents": [
+				{
+					"content": "Keywords: python build inserter register slug"
+				},
+				{
+					"content": "This page is for developers who work on the theme itself. For one site, a child theme is the better place. The example here adds a pattern called Bus Times."
+				},
+				{
+					"heading": "1-see-whether-there-is-one-already",
+					"content": "Look through Patterns, Full pages and Products in stories and pages. When one is close, change it, or say in the pull request why it is not enough. A pattern that differs in its words only is not a new one."
+				},
+				{
+					"heading": "2-pick-the-group",
+					"content": "| Group | For                                     | Where to write it       | How                    |\n| ----- | --------------------------------------- | ----------------------- | ---------------------- |\n| Gunnr | Lists of stories and sections of a page | `bin/build-patterns.py` | `pattern()` with `MAG` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "2-pick-the-group",
+					"content": "| Group             | For                | Where to write it       | How                                                                         |\n| ----------------- | ------------------ | ----------------------- | --------------------------------------------------------------------------- |\n| Gunnr Story Parts | A panel in a story | `bin/build-patterns.py` | `pattern()` with `PARTS_OF`, and `width=720` when it is as wide as the text |",
+					"table": "table-0"
+				},
+				{
+					"heading": "2-pick-the-group",
+					"content": "| Group       | For          | Where to write it      | How                                                                  |\n| ----------- | ------------ | ---------------------- | -------------------------------------------------------------------- |\n| Gunnr Pages | A whole page | `bin/page_patterns.py` | `page()`, with `opening()` first and `part()` for the other sections |",
+					"table": "table-0"
+				},
+				{
+					"heading": "2-pick-the-group",
+					"content": "| Group      | For                                                 | Where to write it      | How                                                   |\n| ---------- | --------------------------------------------------- | ---------------------- | ----------------------------------------------------- |\n| Gunnr Shop | A shop home page, or products for stories and pages | `bin/shop_patterns.py` | `home()` or `piece()`, with `part()` for each section |",
+					"table": "table-0"
+				},
+				{
+					"heading": "2-pick-the-group",
+					"content": "Ask where somebody will look for it: in a story, on a page, or for a whole page. After the group, you can add a category of WordPress, such as `text`, `banner` or `team`, so that it shows there too. Look at a similar pattern for the one to take. A pattern of the shop is in Gunnr Shop only, and in none of the other groups of Gunnr."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "Copy the pattern that is most like yours. `key-figures` is a short one. Bus Times goes below it in `bin/build-patterns.py`:"
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Slug.** It is saved in the posts of sites, so it never changes. `page()` puts `page-` in front of it, and `home()` and `piece()` put `shop-`."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Title and description.** The title is in Title Case. The description is one or two sentences on what the pattern holds and what to replace."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Keywords.** Words that somebody types in the inserter, with commas between them."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Blocks.** `p()`, `h()`, `group()`, `columns()`, `table()`, `buttons()` and the others at the top of the script write them, and make every text translatable. For text with markup of its own, use `raw=True` and put `T()` around the words."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Lists.** `query()` with `card()` lists stories, and `products()` with `product_card()` lists products. The README says what `key` and `gunnrShop` do."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Color.** Use a section style, such as `is-style-section-deep`, and no color of your own."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Heading.** `head()` writes a level 2 heading, and what is under it uses level 3. Only the first section of a whole page has a level 1 heading."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Sample text.** Write it for any magazine, not for one about soccer. Invent every name, and search the web for a new one first. Make it good: people choose a pattern by its look, so headlines, numbers, prices and quotes read like real ones. The description ends with a few words that say to replace them. Put brackets only around words that would bind a site when somebody publishes them by accident, such as `Stop when you like` beside a price. Decisions lists them. Never put brackets in a headline or a button."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Texts of a shop pattern.** Add each to `gunnr_shop_words()` in `inc/no-woocommerce.php`, and keep the old one when you change it. Without WooCommerce, a text that is not in the list counts as the owner's, and the whole section stays on the page. `npm run test:php` finds what is missing."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "**Version.** The build writes `@since Gunnr 1.0.0` into the file. Leave that, and say in the pull request that the pattern is new. A maintainer sets the version of the release, with `since=\"1.2.0\"` in the call."
+				},
+				{
+					"heading": "3-write-it",
+					"content": "Then write the files:"
+				},
+				{
+					"heading": "3-write-it",
+					"content": "This makes `patterns/bus-times.php`. What `theme.json` cannot say about its look goes into `style.css`, or into `assets/css/pages.css` or `woocommerce-patterns.css` for a page or a shop."
+				},
+				{
+					"heading": "4-look-at-it",
+					"content": "Start the site of Install, build and check, and add the pattern to a new page or story. Look at it at 320, 390, 782 and 1280 pixels, in Home and in Third. To change the style, go to **Appearance**, **Editor**, **Styles**, **Browse styles**. Install, build and check says how to look at it from right to left."
+				},
+				{
+					"heading": "4-look-at-it",
+					"content": "WordPress caches the patterns of a theme. The cache is empty when the site starts, so start it again after a change. On a site of your own, set `WP_DEVELOPMENT_MODE` to `theme`."
+				},
+				{
+					"heading": "5-check-it",
+					"content": "The last two commands need the test site, which runs the copy of the theme in `release/`. So write that copy first:"
+				},
+				{
+					"heading": "5-check-it",
+					"content": "The name is that of the file in `patterns/` without `.php`, such as `page-about` or `shop-sale`. For a whole page, also run `npm run test:pages`, and for a pattern of the shop `npm run test:shop`. They find it by its group."
+				},
+				{
+					"heading": "5-check-it",
+					"content": "`not decided` means that axe-core could not measure something, mostly text on a picture or a texture. Look at that yourself."
+				},
+				{
+					"heading": "6-document-it",
+					"content": "Add it to the lists under Patterns in `README.md` and in `readme.txt`."
+				},
+				{
+					"heading": "6-document-it",
+					"content": "A pattern in **Gunnr** or **Gunnr Story Parts** shows on Patterns by itself, with its picture. A whole page also goes into Full pages, and one of the shop into Shop home pages or Products in stories and pages."
+				},
+				{
+					"heading": "6-document-it",
+					"content": "For a pattern of the shop that is not a home page, that is the table in Products in stories and pages."
+				},
+				{
+					"heading": "6-document-it",
+					"content": "Take its picture for the website."
+				},
+				{
+					"heading": "6-document-it",
+					"content": "**`accessibility.txt`.** `npm run test:axe` without a name covers every pattern that the inserter offers, also yours, so a new one needs no line of its own. When your pattern has something to press or to type in, add a paragraph above **Not tested**: what you tested, by keyboard and with which tool, in which styles and at which widths. What fails and stays goes under **Known limits**, in one sentence that says what people notice."
+				}
+			],
+			"headings": [
+				{
+					"id": "1-see-whether-there-is-one-already",
+					"content": "1. See whether there is one already"
+				},
+				{
+					"id": "2-pick-the-group",
+					"content": "2. Pick the group"
+				},
+				{
+					"id": "3-write-it",
+					"content": "3. Write it"
+				},
+				{
+					"id": "4-look-at-it",
+					"content": "4. Look at it"
+				},
+				{
+					"id": "5-check-it",
+					"content": "5. Check it"
+				},
+				{
+					"id": "6-document-it",
+					"content": "6. Document it"
 				}
 			]
 		}
@@ -1183,7 +2372,7 @@
 				},
 				{
 					"heading": "5-build-and-check",
-					"content": "The checks need the tools from Change the theme, step 4."
+					"content": "The checks need the tools from Install, build and check."
 				},
 				{
 					"heading": "5-build-and-check",
@@ -1417,7 +2606,7 @@
 				},
 				{
 					"heading": "5-php",
-					"content": "Each function in Gunnr’s `functions.php` is only defined if it does not exist yet, and a child theme loads first. So you can write your own version under the same name. `gunnr_front_section()` is one that a site may want: it chooses the categories of the front page."
+					"content": "Each function in Gunnr’s `functions.php` and `inc/` is only defined if it does not exist yet, and a child theme loads first. So you can write your own version under the same name. `gunnr_front_section()` is one that a site may want: it chooses the categories of the front page."
 				},
 				{
 					"heading": "5-php",
@@ -1489,8 +2678,12 @@
 					"content": "The menu on small screens keeps the focus inside, and closes with Escape."
 				},
 				{
+					"heading": "what-the-theme-does",
+					"content": "In the shop, filters open and close with the keyboard, and a choice that is out of stock says so to screen readers too."
+				},
+				{
 					"heading": "what-was-tested",
-					"content": "With axe-core on the front page, stories, sections, search and pages. By keyboard on the front page, a section, the list of stories and a long read. Contrast on the same pages, in every style. Page widths from 320 to 1440 pixels."
+					"content": "With axe-core on the front page, stories, sections, search and pages. By keyboard on the front page, a section, the list of stories and a long read. Contrast on the same pages, in every style. Page widths from 320 to 1440 pixels. The shop, from a list of products to the checkout, with axe-core and by keyboard."
 				},
 				{
 					"heading": "what-was-not-tested",
@@ -1511,6 +2704,14 @@
 				{
 					"heading": "what-was-not-tested",
 					"content": "If you can test one of these, your report helps."
+				},
+				{
+					"heading": "known-limits",
+					"content": "On the page of a product, the strip of small pictures scrolls smoothly when somebody picks one, also for visitors who ask for less motion. A script of WooCommerce does that, and the theme cannot stop it."
+				},
+				{
+					"heading": "known-limits",
+					"content": "accessibility.txt lists the others."
 				},
 				{
 					"heading": "what-is-up-to-you",
@@ -1553,6 +2754,10 @@
 				{
 					"id": "what-was-not-tested",
 					"content": "What was not tested"
+				},
+				{
+					"id": "known-limits",
+					"content": "Known limits"
 				},
 				{
 					"id": "what-is-up-to-you",
@@ -1607,35 +2812,11 @@
 				},
 				{
 					"heading": "change-the-theme",
-					"content": "Copy the repository and link the folder into `wp-content/themes/gunnr`."
+					"content": "AGENTS.md has everything in one place, for people and for coding agents: how to install, build and check the theme and how to start a site with the demo, which files are written by scripts, what changes together, how to take a picture, and how to write a commit and open a pull request."
 				},
 				{
 					"heading": "change-the-theme",
-					"content": "Start a site with the demo. This needs only Node:"
-				},
-				{
-					"heading": "change-the-theme",
-					"content": "Make your change. `theme.json`, the styles, patterns and templates are written by scripts, so change those: see How the theme is built."
-				},
-				{
-					"heading": "change-the-theme",
-					"content": "Run the checks that need no WordPress:"
-				},
-				{
-					"heading": "change-the-theme",
-					"content": "Open a pull request against `main`. Say what changes for people who use the theme, and add pictures from before and after if they can see it."
-				},
-				{
-					"heading": "change-the-theme",
-					"content": "The same checks run on every pull request, with more that need WordPress. The README lists the tools and explains the rest, releases included."
-				},
-				{
-					"heading": "change-the-theme",
-					"content": "A change to what people see changes its page in `docs/` too, in the same pull request."
-				},
-				{
-					"heading": "commit-messages",
-					"content": "They follow Conventional Commits, because the version number and the changelog come from them: `fix:` for a fix, `feat:` for something new, `docs:` for documentation."
+					"content": "Three pages here help with larger changes: How the theme is built, Add a pattern and Add a style."
 				},
 				{
 					"heading": "license",
@@ -1654,10 +2835,6 @@
 				{
 					"id": "change-the-theme",
 					"content": "Change the theme"
-				},
-				{
-					"id": "commit-messages",
-					"content": "Commit messages"
 				},
 				{
 					"id": "license",
