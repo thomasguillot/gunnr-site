@@ -38,7 +38,7 @@ function example_live_blog( $markup ) {
 	);
 	wp_set_current_user( 1 );
 	// The scores of a competition depend on the time of the matches, so its live blog is from now.
-	$now = str_contains( $markup, '"homeTeam"' ) ? time() : strtotime( '2026-12-20 15:07:00' );
+	$now = str_contains( $markup, '"homeTeam"' ) ? time() : strtotime( '2026-12-27 16:22:00' );
 	$GLOBALS['example_now'] = $now;
 	// The block prints the latest change as "Updated", which would be the time of this run.
 	add_filter(
@@ -69,7 +69,7 @@ add_filter(
 			static function ( $parts ) {
 				$time = strtotime( $parts[2] );
 				if ( abs( time() - $time ) < 3 * HOUR_IN_SECONDS ) {
-					$time    += strtotime( '2026-12-20 15:07:00' ) - $GLOBALS['example_now'];
+					$time    += strtotime( '2026-12-27 16:22:00' ) - $GLOBALS['example_now'];
 					$text     = str_contains( $parts[4], ',' ) ? 'F j, Y, g:i a' : 'g:i a';
 					$parts[4] = str_ends_with( $parts[4], 'm' ) ? gmdate( $text, $time ) : $parts[4];
 				}
