@@ -50,7 +50,7 @@ export default defineSite( {
 		],
 	},
 	// The site of the other product has the same files: "npm run family" says when they differ.
-	alike: [ 'look.mjs', 'scripts/design.mjs', 'examples' ],
+	alike: [ 'look.mjs', 'look.css', 'scripts/design.mjs', 'examples' ],
 	docs: [
 		{
 			title: 'Getting started',

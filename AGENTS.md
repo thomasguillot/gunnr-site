@@ -18,6 +18,7 @@ A draft lands in `dist-draft/` and has a page with every component at `/draft/co
 | `site.config.mjs` | The facts about the site: address, sidebar, sources, texts for search engines |
 | `family.json` | The sites that this one knows, and which are out. The same file in each of them |
 | `look.mjs` | The design: tokens that point to values of the theme |
+| `look.css` | CSS on every page: what the package does not do yet. The same file on both sites |
 | `src/pages/index.astro` | The home page |
 | `images/` | The pictures of the documentation, and the social image |
 | `social.mjs` | What the social image shows |

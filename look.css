@@ -1,0 +1,4 @@
+.search [role="option"][aria-selected="true"]::highlight(fd-search),
+.search [role="option"][aria-selected="true"] *::highlight(fd-search) {
+	color: var(--item-active-foreground);
+}
