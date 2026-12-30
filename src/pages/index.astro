@@ -8,25 +8,40 @@ import Frame from 'documentation-site/components/Frame.astro';
 import HomeEnd from 'documentation-site/components/HomeEnd.astro';
 import Lead from 'documentation-site/components/Lead.astro';
 import Section from 'documentation-site/components/Section.astro';
-import { playground, product, site, tryIt, tryNote } from 'documentation-site/site';
+import { product } from 'documentation-site/site';
 import front from '../../images/full-home.jpg';
 import essay from '../../images/p-photo-essay.jpg';
 import listings from '../../images/p-listings.jpg';
+import aboutPage from '../../images/p-page-about.jpg';
+import eventPage from '../../images/p-page-event-poster.jpg';
+import subscribePage from '../../images/p-page-subscribe-price.jpg';
 import review from '../../images/p-review.jpg';
+import shopFront from '../../images/p-shop-front.jpg';
+import shopStands from '../../images/p-shop-stands.jpg';
+import shopTable from '../../images/p-shop-table.jpg';
 import '../home.css';
 
 const files = import.meta.glob< { default: ImageMetadata } >( '../../images/demo-*.jpg', { eager: true } );
-const about: Record< string, { subject: string; style: string } > = {
-	Home: { subject: 'Soccer', style: 'White and red, with bold capitals' },
-	Away: { subject: 'Eating and walking in a city', style: 'Yellow and navy, with thick rules and stripes' },
-	Third: { subject: 'Records, films and small venues', style: 'Black and pink, with round corners and dots' },
-};
-const fronts = site.demos.map( ( { name, blueprint } ) => ( { name: name!, ...about[ name! ], image: files[ `../../images/demo-${ name!.toLowerCase() }.jpg` ].default, href: playground( blueprint ) } ) );
+const fronts = [
+	{ name: 'Home', subject: 'Soccer', style: 'White and red, with bold capitals', image: files[ '../../images/demo-home.jpg' ].default },
+	{ name: 'Away', subject: 'Eating and walking in a city', style: 'Yellow and navy, with thick rules and stripes', image: files[ '../../images/demo-away.jpg' ].default },
+	{ name: 'Third', subject: 'Records, films and small venues', style: 'Black and pink, with round corners and dots', image: files[ '../../images/demo-third.jpg' ].default },
+];
 const { styles, patterns, templates } = product;
 const figures = [
 	[ styles.length, 'styles' ],
-	[ patterns.filter( ( item ) => item.categories[ 0 ].startsWith( 'gunnr' ) ).length, 'patterns for pages and stories' ],
+	[ patterns.filter( ( item ) => item.categories[ 0 ].startsWith( 'gunnr' ) ).length, 'patterns for pages, stories and shops' ],
 	[ templates.length, 'templates' ],
+];
+const shop = [
+	{ title: 'A front for the shop', text: 'One product large, the best sellers and the newest ones.', image: shopFront, alt: 'A shop home page with one product and its name large on red, beside the best sellers' },
+	{ title: 'A table of best sellers', text: 'Ten products with large numerals. It needs no good pictures.', image: shopTable, alt: 'A shop home page that lists products in a table with large numerals' },
+	{ title: 'Stands for a large shop', text: 'A search field and a block of color for each category.', image: shopStands, alt: 'A shop home page with a search field and a block of color for each category' },
+];
+const wholePages = [
+	{ title: 'Subscribe', text: 'One offer with a very large price, or a letter that says why.', image: subscribePage, alt: 'A subscribe page with one offer and a very large price' },
+	{ title: 'An event', text: 'The date as large as a poster, or a program with large times.', image: eventPage, alt: 'An event page with a very large date and a ticket button' },
+	{ title: 'About', text: 'Your team, what you stand for and how you got here.', image: aboutPage, alt: 'An about page with a large heading and the team as a list' },
 ];
 const subjects = [
 	{ title: 'Food and film', text: 'Reviews with a score, a verdict and a fact box.', href: '/patterns/#review', image: review, position: 'center top', alt: 'A review of a film with a score of four, a verdict, and what is for and against it' },
@@ -35,22 +50,19 @@ const subjects = [
 ];
 ---
 
-<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with five styles, named like the kits of a team. The front page fills itself from your stories.">
-	<Lead title="The front page that fills itself">
-		<Fragment slot="stage">
-			<ul class="fronts" aria-label="Three magazines made with Gunnr">
-				{ fronts.map( ( { name, subject, style, image, href }, index ) => (
-					<li>
-						<Image src={ image } alt={ `The front page of a magazine called Gunnr, in the style ${ name }` } widths={ [ 480, 800, 960, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 700px) 30vw, 82vw" loading={ index ? 'lazy' : 'eager' } />
-						<b>{ name }</b>
-						<span>{ subject }</span>
-						<span>{ style }</span>
-						<a href={ href } aria-label={ `${ tryIt }: ${ name }` }>{ tryIt }</a>
-					</li>
-				) ) }
-			</ul>
-			<p class="note try-note">{ tryNote }</p>
-		</Fragment>
+<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with five styles, named like the kits of a team, and a shop when you add WooCommerce.">
+	<Lead title="The front page that fills itself" headlineFirst>
+		<ul class="fronts" slot="stage" aria-label="Three magazines made with Gunnr">
+			{ fronts.map( ( { name, subject, style, image }, index ) => (
+				<li>
+					<Image src={ image } alt={ `The front page of a magazine called Gunnr, in the style ${ name }` } widths={ [ 480, 800, 960, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 700px) 30vw, 82vw" loading={ index ? 'lazy' : 'eager' } />
+					<b>{ name }</b>
+					<span>{ subject }</span>
+					<span>{ style }</span>
+					<a href={ `/styles/#${ name.toLowerCase() }` }>The { name } style</a>
+				</li>
+			) ) }
+		</ul>
 		<p class="lead__standfirst">Gunnr is a WordPress theme for magazines and blogs. Publish stories, pick the ones that matter, and it lays out the page. It suits any subject, from food to soccer, or football.</p>
 		<Buttons />
 		<Fragment slot="rail"><Figures title="In the theme" items={ figures } /></Fragment>
@@ -88,6 +100,20 @@ const subjects = [
 	<Section title="Any subject" id="subjects" more={ { href: '/patterns/', text: 'All patterns' } }>
 		<ul class="cards">
 			{ subjects.map( ( item ) => <li><Image src={ item.image } alt={ item.alt } widths={ [ 400, 800, 1280 ] } sizes="(min-width: 961px) 26rem, 100vw" style={ item.position && `object-position: ${ item.position }` } /><h3><a href={ item.href }>{ item.title }</a></h3><p>{ item.text }</p></li> ) }
+		</ul>
+	</Section>
+
+	<Section title="A shop, when you want one" id="shop" more={ { href: '/shop/set-up/', text: 'Set up the shop' } }>
+		<p class="intro">Add WooCommerce and sell issues, shirts or tickets beside your stories. The shop takes your style, with the cart in the header. The magazine never needs it.</p>
+		<ul class="cards cards--patterns cards--tops">
+			{ shop.map( ( item ) => <li><Image src={ item.image } alt={ item.alt } widths={ [ 400, 800, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 961px) 26rem, (min-width: 700px) 45vw, 100vw" /><h3><a href="/shop/shop-home-pages/">{ item.title }</a></h3><p>{ item.text }</p></li> ) }
+		</ul>
+	</Section>
+
+	<Section title="Whole pages in one step" id="pages" more={ { href: '/full-pages/', text: 'All full pages' } }>
+		<p class="intro">About, subscribe, events, contact, advertise and newsletter. Add one, then put your words in.</p>
+		<ul class="cards cards--patterns cards--tops">
+			{ wholePages.map( ( item ) => <li><Image src={ item.image } alt={ item.alt } widths={ [ 400, 800, 1280 ] } format="avif" quality={ 65 } sizes="(min-width: 961px) 26rem, (min-width: 700px) 45vw, 100vw" /><h3><a href="/full-pages/">{ item.title }</a></h3><p>{ item.text }</p></li> ) }
 		</ul>
 	</Section>
 
