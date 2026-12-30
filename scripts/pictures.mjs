@@ -79,7 +79,7 @@ const select = ( page, name, key ) => page.evaluate( ( [ type, value ] ) => {
 }, [ name, key ] );
 
 /** A pattern on an empty page, as a visitor sees it. */
-const pattern = ( name, slug ) => picture( `${ name }.jpg`, ( file ) => visit( 1280, 900, 2, async ( page, context ) => {
+const pattern = ( name, slug, { width = 1280, shoot = ( page, file ) => page.locator( '#shot' ).screenshot( file ) } = {} ) => picture( `${ name }.jpg`, ( file ) => visit( width, 900, 2, async ( page, context ) => {
 	await editor( page, '/wp-admin/post-new.php' );
 	const content = `<!-- wp:group {"anchor":"shot","align":"full","layout":{"type":"constrained"}} --><div class="wp-block-group alignfull" id="shot"><!-- wp:pattern {"slug":"gunnr/${ slug }"} /--></div><!-- /wp:group -->`;
 	// A footer lists every published page, also the one that it is on.
@@ -90,13 +90,20 @@ const pattern = ( name, slug ) => picture( `${ name }.jpg`, ( file ) => visit( 1
 		await signOut( context );
 	}
 	await show( page, new URL( link ).pathname );
-	await page.locator( '#shot' ).screenshot( file );
+	await shoot( page, file );
 	// The next pictures show the pages of the site, so this one goes.
 	await context.clearCookies();
 	await context.addCookies( signedIn );
 	await editor( page, '/wp-admin/post-new.php' );
 	await api( page, `/wp/v2/pages/${ id }?force=true`, 'DELETE' );
 } ) );
+
+/** The top of a pattern in the shape of a card on the home page, which would cut a wider picture through its words. */
+const card = ( width, height, end ) => async ( page, file ) => {
+	const { y } = await page.locator( '#shot' ).boundingBox();
+	const limit = end ? ( await end( page ).boundingBox() ).y - y : Infinity;
+	await page.screenshot( { ...file, fullPage: true, clip: { x: 0, y, width, height: Math.floor( Math.min( height, limit ) ) } } );
+};
 
 async function documentation() {
 	const story = '/champions-three-points-clear/';
@@ -139,6 +146,12 @@ async function documentation() {
 		}
 		await pattern( name, slug );
 	}
+	// The card trims a little at its foot, so the list ends early and leaves room below.
+	const three = async ( page, file ) => {
+		await page.addStyleTag( { content: '#shot tbody tr:nth-child(n+4){display:none}#shot{padding-bottom:10rem!important}' } );
+		await card( 460, 307 )( page, file );
+	};
+	await pattern( 'p-listings-narrow', 'listings', { width: 460, shoot: three } );
 
 	const edit = `/wp-admin/post.php?post=${ facts.post }&action=edit`;
 	await picture( 'e-styles.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
@@ -222,11 +235,13 @@ for ( const [ slug, names, rest ] of magazines ) {
 	await close();
 }
 const sold = patterns.filter( ( { categories: [ first ] } ) => first === 'gunnr-shop' ).map( ( { slug } ) => slug );
-if ( sold.some( ( slug ) => wanted( `p-${ slug }.jpg` ) ) ) {
+if ( [ ...sold, 'shop-front-card' ].some( ( slug ) => wanted( `p-${ slug }.jpg` ) ) ) {
 	await seed( 'home', [ install( 'woocommerce' ), run( 'seed-shop.php' ) ] );
 	for ( const slug of sold ) {
 		await pattern( 'p-' + slug, slug );
 	}
+	const newest = ( page ) => page.locator( '#shot .is-style-section-color', { hasText: 'New in the shop' } );
+	await pattern( 'p-shop-front-card', 'shop-front', { width: 880, shoot: card( 880, 660, newest ) } );
 	await close();
 }
 finish( failed );
