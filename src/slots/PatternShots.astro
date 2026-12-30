@@ -5,7 +5,10 @@ import { product } from 'documentation-site/site';
 import '../shots.css';
 
 const shots = import.meta.glob< { default: ImageMetadata } >( '../../images/p-*.jpg', { eager: true } );
-const patterns = product.patterns.filter( ( item ) => item.categories[ 0 ] === Astro.props.category );
+const isHomePage = ( { title }: { title: string } ) => Number( title.startsWith( 'Shop Home Page' ) );
+const patterns = product.patterns.filter( ( item ) => item.categories[ 0 ] === Astro.props.category ).sort( ( a, b ) => isHomePage( b ) - isHomePage( a ) );
+// The docs place the shop's home pages above the first heading of their page.
+const Heading = Astro.props.category === 'gunnr-shop' ? 'h2' : 'h3';
 const shot = ( slug: string ) => {
 	const file = shots[ `../../images/p-${ slug }.jpg` ];
 	if ( ! file ) {
@@ -18,7 +21,7 @@ const shot = ( slug: string ) => {
 <ul class="pattern-shots">
 	{ patterns.map( ( { slug, title, description } ) => (
 		<li id={ slug }>
-			<h3>{ title }</h3>
+			<Heading>{ title }</Heading>
 			<p>{ description }</p>
 			<Zoom src={ shot( slug ) }><Image src={ shot( slug ) } alt={ `The pattern ${ title } on a page` } widths={ [ 390, 800, 1280 ] } sizes="(min-width: 1100px) 49rem, 100vw" /></Zoom>
 		</li>

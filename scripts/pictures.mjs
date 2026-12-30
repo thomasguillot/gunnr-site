@@ -1,6 +1,7 @@
 // Takes the pictures of the documentation from the demo magazines of the theme in sources/, on throwaway sites. All come from the magazine
 // Home in the style Home, which a new site has: the templates (t-*), patterns (p-*), headers (h-*) and editor (e-*). shot-* is its front
-// page in every style, and only demo-away and demo-third show the other two magazines.
+// page in every style, and only demo-away and demo-third show the other two magazines. The patterns of the shop (p-shop-*) are taken on a
+// second site of Home, with WooCommerce and its shop.
 // Needs a browser once: npx playwright-core install chromium. A name or two limits it, such as "t- e-sticky".
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -15,11 +16,24 @@ const images = join( root, 'images' );
 const wanted = ( name ) => ! only.length || only.some( ( word ) => name.startsWith( word ) );
 const failed = [];
 
-const seed = ( magazine ) => open( [
+const install = ( slug ) => ( { step: 'installPlugin', pluginData: { resource: 'wordpress.org/plugins', slug }, options: { activate: true } } );
+const run = ( command ) => ( { step: 'wp-cli', command: 'wp eval-file /wordpress/wp-content/themes/gunnr/demo/' + command } );
+const seed = ( magazine, shop = [] ) => open( [
 	{ step: 'activateTheme', themeFolderName: 'gunnr' },
-	{ step: 'installPlugin', pluginData: { resource: 'wordpress.org/plugins', slug: 'simple-local-avatars' }, options: { activate: true } },
-	{ step: 'wp-cli', command: `wp eval-file /wordpress/wp-content/themes/gunnr/demo/seed.php ${ magazine }` },
+	install( 'simple-local-avatars' ),
+	run( 'seed.php ' + magazine ),
+	...shop,
 ], [ [ theme, 'themes/gunnr' ], [ theme + '/demo/static-export-switch.php', 'mu-plugins/static-export-switch.php' ] ] );
+
+/** Playground signs in every visitor who comes without its cookie. */
+async function signOut( context ) {
+	await context.clearCookies();
+	await context.addCookies( [ { name: 'playground_auto_login_already_happened', value: '1', url: origin } ] );
+}
+const read = ( width, height, task ) => visit( width, height, 2, async ( page, context ) => {
+	await signOut( context );
+	return task( page, context );
+} );
 
 async function picture( name, task ) {
 	if ( ! wanted( name ) ) {
@@ -34,14 +48,14 @@ async function picture( name, task ) {
 	}
 }
 
-const front = ( slug ) => picture( `demo-${ slug }.jpg`, ( file ) => visit( 1280, 1024, 2, async ( page ) => {
+const front = ( slug ) => picture( `demo-${ slug }.jpg`, ( file ) => read( 1280, 900, async ( page ) => {
 	await show( page, '/' );
 	await page.screenshot( file );
 } ) );
 
 async function shots( names ) {
 	for ( const name of names ) {
-		await picture( `shot-${ name }.jpg`, ( file ) => visit( 1280, 900, 1, async ( page, context ) => {
+		await picture( `shot-${ name }.jpg`, ( file ) => read( 1280, 900, async ( page, context ) => {
 			await context.addCookies( [ { name: 'wp_static_export', value: name + '.nolive', url: origin } ] );
 			await show( page, '/' );
 			await page.screenshot( file );
@@ -64,6 +78,26 @@ const select = ( page, name, key ) => page.evaluate( ( [ type, value ] ) => {
 	window.wp.data.dispatch( 'core/block-editor' ).selectBlock( id );
 }, [ name, key ] );
 
+/** A pattern on an empty page, as a visitor sees it. */
+const pattern = ( name, slug ) => picture( `${ name }.jpg`, ( file ) => visit( 1280, 900, 2, async ( page, context ) => {
+	await editor( page, '/wp-admin/post-new.php' );
+	const content = `<!-- wp:group {"anchor":"shot","align":"full","layout":{"type":"constrained"}} --><div class="wp-block-group alignfull" id="shot"><!-- wp:pattern {"slug":"gunnr/${ slug }"} /--></div><!-- /wp:group -->`;
+	// A footer lists every published page, also the one that it is on.
+	const isPart = name.startsWith( 'h-' );
+	const { id, link } = await api( page, '/wp/v2/pages', 'POST', { title: 'Pattern', status: isPart ? 'private' : 'publish', template: 'page-no-title', content } );
+	const signedIn = await context.cookies();
+	if ( ! isPart ) {
+		await signOut( context );
+	}
+	await show( page, new URL( link ).pathname );
+	await page.locator( '#shot' ).screenshot( file );
+	// The next pictures show the pages of the site, so this one goes.
+	await context.clearCookies();
+	await context.addCookies( signedIn );
+	await editor( page, '/wp-admin/post-new.php' );
+	await api( page, `/wp/v2/pages/${ id }?force=true`, 'DELETE' );
+} ) );
+
 async function documentation() {
 	const story = '/champions-three-points-clear/';
 	const facts = await visit( 1280, 900, 1, async ( page ) => {
@@ -75,59 +109,53 @@ async function documentation() {
 	} );
 
 	for ( const [ name, path ] of [ [ 'front', '/' ], [ 'latest', '/latest/' ], [ 'section', '/category/news/' ], [ 'author', facts.author ], [ 'search', '/?s=goal' ], [ '404', '/nothing-here/' ], [ 'article', story ], [ 'long', facts.long ], [ 'page', '/about/' ] ] ) {
-		await picture( `t-${ name }.jpg`, ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
+		await picture( `t-${ name }.jpg`, ( file ) => read( 1280, 900, async ( page ) => {
 			await show( page, path );
 			await page.screenshot( file );
 		} ) );
 	}
 	for ( const part of [ 'header', 'footer' ] ) {
-		await picture( `h-${ part }.jpg`, ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
+		await picture( `h-${ part }.jpg`, ( file ) => read( 1280, 900, async ( page ) => {
 			await show( page, '/' );
 			await page.locator( part ).last().screenshot( file );
 		} ) );
 	}
-	await picture( 'h-menu.jpg', ( file ) => visit( 390, 844, 1.5, async ( page ) => {
+	await picture( 'h-menu.jpg', ( file ) => read( 390, 844, async ( page ) => {
 		await show( page, '/' );
 		await page.locator( 'header' ).getByRole( 'button', { name: /menu/i } ).click();
 		await page.waitForTimeout( 700 );
 		await page.screenshot( file );
 	} ) );
 
-	const shown = [ ...patterns.filter( ( { categories: [ first ] } ) => first.startsWith( 'gunnr' ) ).map( ( { slug } ) => [ 'p-' + slug, slug ] ), [ 'h-header-masthead', 'header-masthead' ], [ 'h-footer-simple', 'footer-simple' ] ];
+	const shown = [ ...patterns.filter( ( { categories: [ first ] } ) => first.startsWith( 'gunnr' ) && first !== 'gunnr-shop' ).map( ( { slug } ) => [ 'p-' + slug, slug ] ), [ 'h-header-masthead', 'header-masthead' ], [ 'h-footer-simple', 'footer-simple' ] ];
 	for ( const [ name, slug ] of shown ) {
-		await picture( `${ name }.jpg`, ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
-			if ( slug === 'more-and-picks' ) {
+		if ( slug === 'more-and-picks' ) {
+			await picture( `${ name }.jpg`, ( file ) => read( 1280, 900, async ( page ) => {
 				await show( page, '/' );
 				const box = await page.locator( 'main .wp-block-columns', { hasText: 'Get the newsletter' } ).last().boundingBox();
 				await page.screenshot( { ...file, fullPage: true, clip: { x: 0, y: box.y - 24, width: 1280, height: box.height + 48 } } );
-				return;
-			}
-			await editor( page, '/wp-admin/post-new.php' );
-			const content = `<!-- wp:group {"anchor":"shot","align":"full","layout":{"type":"constrained"}} --><div class="wp-block-group alignfull" id="shot"><!-- wp:pattern {"slug":"gunnr/${ slug }"} /--></div><!-- /wp:group -->`;
-			const { id, link } = await api( page, '/wp/v2/pages', 'POST', { title: 'Pattern', status: 'private', template: 'page-no-title', content } );
-			await show( page, new URL( link ).pathname );
-			await page.locator( '#shot' ).screenshot( file );
-			await editor( page, '/wp-admin/post-new.php' );
-			await api( page, `/wp/v2/pages/${ id }?force=true`, 'DELETE' );
-		} ) );
+			} ) );
+			continue;
+		}
+		await pattern( name, slug );
 	}
 
 	const edit = `/wp-admin/post.php?post=${ facts.post }&action=edit`;
-	await picture( 'e-styles.png', ( file ) => visit( 1280, 820, 2, async ( page ) => {
+	await picture( 'e-styles.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/styles' );
 		await page.getByRole( 'button', { name: 'Browse styles' } ).click();
 		await page.waitForTimeout( 4000 );
 		await page.screenshot( file );
 	} ) );
-	await picture( 'e-sticky.png', ( file ) => visit( 1280, 860, 2, async ( page ) => {
+	await picture( 'e-sticky.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, edit );
 		const side = await sidebar( page );
 		await side.getByRole( 'tab', { name: 'Post' } ).click();
 		await side.getByRole( 'button', { name: 'Edit Status' } ).click();
 		await page.waitForTimeout( 700 );
-		await page.screenshot( { ...file, clip: { x: 640, y: 28, width: 640, height: 660 } } );
+		await page.screenshot( { ...file, clip: { x: 640, y: 58, width: 640, height: 640 } } );
 	} ) );
-	await picture( 'e-template.png', ( file ) => visit( 1280, 860, 2, async ( page ) => {
+	await picture( 'e-template.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, edit );
 		const side = await sidebar( page );
 		await side.getByRole( 'tab', { name: 'Post' } ).click();
@@ -139,7 +167,7 @@ async function documentation() {
 		await page.waitForTimeout( 300 );
 		await page.screenshot( { ...file, clip: { x: 640, y: 380, width: 640, height: 480 } } );
 	} ) );
-	await picture( 'e-parts.png', ( file ) => visit( 1280, 790, 2, async ( page ) => {
+	await picture( 'e-parts.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, edit );
 		await page.getByRole( 'button', { name: 'Block Inserter', exact: true } ).click();
 		await page.getByRole( 'tab', { name: 'Patterns' } ).click();
@@ -151,13 +179,13 @@ async function documentation() {
 		await page.waitForTimeout( 5000 );
 		await page.screenshot( file );
 	} ) );
-	await picture( 'e-header.png', ( file ) => visit( 1280, 720, 2, async ( page ) => {
+	await picture( 'e-header.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/wp_template_part/gunnr//header&canvas=edit' );
 		await sidebar( page );
 		await page.waitForTimeout( 3000 );
 		await page.screenshot( file );
 	} ) );
-	await picture( 'e-category.png', ( file ) => visit( 1280, 790, 2, async ( page ) => {
+	await picture( 'e-category.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, '/wp-admin/post-new.php' );
 		const { id } = await api( page, '/wp/v2/blocks', 'POST', { title: 'Section Row', status: 'publish', content: '<!-- wp:pattern {"slug":"gunnr/section-row"} /-->' } );
 		await editor( page, `/wp-admin/site-editor.php?p=/wp_block/${ id }&canvas=edit` );
@@ -176,7 +204,7 @@ const magazines = [
 	[ 'third', [], () => {} ],
 	[ 'home', [ 'shot-', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
 		await shots( styles.map( ( { slug } ) => slug ) );
-		await picture( 'full-home.jpg', ( file ) => visit( 1280, 900, 1.5, async ( page ) => {
+		await picture( 'full-home.jpg', ( file ) => read( 1280, 900, async ( page ) => {
 			await show( page, '/' );
 			await page.screenshot( { ...file, fullPage: true } );
 		} ) );
@@ -191,6 +219,14 @@ for ( const [ slug, names, rest ] of magazines ) {
 	await seed( slug );
 	await front( slug );
 	await rest();
+	await close();
+}
+const sold = patterns.filter( ( { categories: [ first ] } ) => first === 'gunnr-shop' ).map( ( { slug } ) => slug );
+if ( sold.some( ( slug ) => wanted( `p-${ slug }.jpg` ) ) ) {
+	await seed( 'home', [ install( 'woocommerce' ), run( 'seed-shop.php' ) ] );
+	for ( const slug of sold ) {
+		await pattern( 'p-' + slug, slug );
+	}
 	await close();
 }
 finish( failed );

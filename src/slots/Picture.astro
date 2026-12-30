@@ -5,7 +5,7 @@ const { name } = Astro.props;
 const files = import.meta.glob< { default: ImageMetadata } >( '../../images/*.{jpg,png}', { eager: true } );
 const image = ( file: string ) => files[ `../../images/${ file }` ].default;
 const pictures = {
-	styles: { src: image( 'e-styles.png' ), width: 1280, alt: 'Browse styles in the Site Editor: twelve cards with the colors of each style, beside the front page' },
+	styles: { src: image( 'e-styles.png' ), width: 1280, alt: 'Browse styles in the Site Editor: cards for the five styles, their colors and their lettering, beside the front page' },
 	front: { src: image( 't-front.jpg' ), width: 1280, alt: 'The top of a front page: a lead story with a picture, beside five numbered latest stories' },
 	sticky: { src: image( 'e-sticky.png' ), width: 640, alt: 'The Status settings of a story in the editor, with Sticky checked' },
 	category: { src: image( 'e-category.png' ), width: 1280, alt: 'The Section Row pattern in the Site Editor, with a Query Loop selected and its category News under Filters in the sidebar' },
@@ -15,7 +15,7 @@ const pictures = {
 	'header-masthead': { src: image( 'h-header-masthead.jpg' ), width: 1280, alt: 'A site title across the whole page on red, with the tagline above and the sections below' },
 	'header-design': { src: image( 'e-header.png' ), width: 1280, alt: 'The Header part in the Site Editor, with both headers under Design in the sidebar' },
 	footer: { src: image( 'h-footer.jpg' ), width: 1280, alt: 'A dark footer with a large site title, a list of sections, the latest stories and a line of pages' },
-	'footer-simple': { src: image( 'h-footer-simple.jpg' ), width: 1280, alt: 'A footer in one line: the site title, the pages and Built with WordPress' },
+	'footer-simple': { src: image( 'h-footer-simple.jpg' ), width: 1280, alt: 'A simple footer: the site title, links to the pages and Built with WordPress' },
 	menu: { src: image( 'h-menu.jpg' ), width: 390, alt: 'The open menu on a phone: the sections in large capitals on red, with a search field below' },
 };
 const picture = pictures[ name ];
