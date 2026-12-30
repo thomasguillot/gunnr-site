@@ -305,7 +305,11 @@
 	--card: #0b3b21;
 }
 :root {
-	color-scheme: only light;
+	--spine-background: #0f4a2a;
+	--spine-foreground: #f6fbf3;
+}
+:root {
+	color-scheme: light;
 	--wp--custom--color--brand: #cf0a1d;
 	--wp--custom--color--brand-ink: #ffffff;
 	--wp--custom--color--deep: #173f4d;

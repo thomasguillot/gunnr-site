@@ -43,7 +43,8 @@ export const duotonesOf = ( kits ) => kits.filter( ( { hasPrint } ) => hasPrint 
  * @param {string} options.folder The theme.
  * @param {object} options.look
  * @param {string} options.wears The style of the site.
- * @param {{ slug: string, wears: string }} options.band The other site and its style, for the band about it.
+ * @param {{ slug: string, wears: string, spine: string[] }} options.band The other site and its style, for the band about it, and the two
+ * colors of that style for its spine.
  * @param {Function} options.saveFont
  */
 export function designOf( { folder, look, wears, band, saveFont } ) {
@@ -54,11 +55,13 @@ export function designOf( { folder, look, wears, band, saveFont } ) {
 	const varsOf = ( name ) => colorVars( json( folder, 'styles/colors', files( join( folder, 'styles/colors' ), '.json' ).find( ( file ) => file.endsWith( `-${ name }.json` ) ) ).settings ).map( ( [ key, value ] ) => [ key, oneSide( value, kitOf( name ).scheme ) ] );
 	const { scheme, hasPrint } = kitOf( wears );
 	const other = new Map( varsOf( band.wears ) );
+	const colorOf = ( slug ) => other.get( '--wp--preset--color--' + slug );
 	return notice( 'look.mjs and Gunnr' )
 		+ themeFonts( folder, settings, saveFont )
 		+ rules( ':root', designVars( settings ) )
 		+ tokenRules( design, ':root, .band' )
-		+ rules( '.band--' + band.slug, [ [ 'background', 'base' ], [ 'foreground', 'ink' ], [ 'primary', 'accent' ], [ 'primary-foreground', 'accent-ink' ], [ 'border', 'line' ], [ 'card', 'surface' ] ].map( ( [ token, slug ] ) => [ '--' + token, other.get( '--wp--preset--color--' + slug ) ] ) )
+		+ rules( '.band--' + band.slug, [ [ 'background', 'base' ], [ 'foreground', 'ink' ], [ 'primary', 'accent' ], [ 'primary-foreground', 'accent-ink' ], [ 'border', 'line' ], [ 'card', 'surface' ] ].map( ( [ token, slug ] ) => [ '--' + token, colorOf( slug ) ] ) )
+		+ rules( ':root', [ [ '--spine-background', colorOf( band.spine[ 0 ] ) ], [ '--spine-foreground', colorOf( band.spine[ 1 ] ) ] ] )
 		+ rules( ':root', [ [ 'color-scheme', scheme ], ...varsOf( wears ) ] )
 		+ ( hasPrint ? rules( '.print', [ [ 'filter', `url(#print-${ wears })` ] ] ) : '' )
 		+ tokenRules( colors );

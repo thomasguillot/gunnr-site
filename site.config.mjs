@@ -32,6 +32,7 @@ export default defineSite( {
 		slug: 'gaffr',
 		relation: 'Gaffr is a plugin for live and match coverage.',
 		menu: true,
+		spine: true,
 		pages: [
 			{ here: '/match-day/', there: '/cover/live/' },
 			{ here: '/match-day/#scoreboard', there: '/blocks/scoreboard/' },
