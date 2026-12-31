@@ -94,7 +94,7 @@
 	--wp--preset--border-radius--card: var(--wp--custom--shape--radius);
 	--wp--preset--border-radius--control: var(--wp--custom--shape--control);
 	--wp--preset--border-radius--round: 9999px;
-	--wp--custom--color-scheme: light;
+	--wp--custom--color-scheme: only light;
 	--wp--custom--color-scheme-inverse: dark;
 	--wp--custom--shape--texture: none;
 	--wp--custom--shape--radius: 0px;
@@ -282,7 +282,7 @@
 	--card: #0b3b21;
 }
 :root {
-	color-scheme: light;
+	color-scheme: only light;
 	--wp--custom--color--brand: #cf0a1d;
 	--wp--custom--color--brand-ink: #ffffff;
 	--wp--custom--color--deep: #173f4d;

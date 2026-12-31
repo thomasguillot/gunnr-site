@@ -1,6 +1,6 @@
 /* Written from the theme. Do not edit. */
 :root[data-style="home"], [data-swatch="home"] {
-	color-scheme: light;
+	color-scheme: only light;
 	--wp--custom--color--brand: light-dark(#cf0a1d, #d8142a);
 	--wp--custom--color--brand-ink: #ffffff;
 	--wp--custom--color--deep: light-dark(#173f4d, #1b3f4b);
@@ -63,7 +63,7 @@
 	--wp--preset--color--deep-ink: #ffffff;
 }
 :root[data-style="away"], [data-swatch="away"] {
-	color-scheme: light;
+	color-scheme: only light;
 	--wp--custom--color--brand: light-dark(#0c1c4a, #ffdd33);
 	--wp--custom--color--brand-ink: light-dark(#ffdd33, #0c1c4a);
 	--wp--custom--color--deep: light-dark(#0c1c4a, #162962);

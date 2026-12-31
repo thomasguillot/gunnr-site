@@ -19,7 +19,8 @@ export default defineSite( {
 	slug: 'gunnr',
 	kind: 'theme',
 	repository: 'https://github.com/thomasguillot/gunnr',
-	scheme: 'light',
+	// "only" keeps a browser that forces dark mode from repainting a light design.
+	scheme: 'only light',
 	icon: { color: '#cf0a1d', path: 'M9 6h14v5H14v10h4v-3h-2v-4h7v12H9z' },
 	social: 'Gunnr: The front page that fills itself, beside the front page of a soccer magazine',
 	readers: 'For the people who fill the pages, and for those who build on the theme.',
@@ -43,7 +44,7 @@ export default defineSite( {
 		{ href: '/demo/third/', name: 'Third', seed: 'third', search: 'record', blueprint: 'demo/third/blueprint.json' },
 	],
 	moved,
-	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: '.example>.wp-block-gaffr-lineup{max-width:30rem}' },
+	examples: { plugin: 'gaffr', themes: [ { slug: 'gunnr', name: 'Gunnr' } ], styles: ':root{color-scheme:only light}.example>.wp-block-gaffr-lineup{max-width:30rem}' },
 	related: {
 		slug: 'gaffr',
 		relation: 'Gaffr is a plugin for live and match coverage.',

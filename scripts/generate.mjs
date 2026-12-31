@@ -8,12 +8,14 @@ import { choicesOf, designOf, duotonesOf, kitsOf } from './design.mjs';
 
 needFiles( { gunnr: [ 'theme.json', 'style.css', 'readme.txt' ], gaffr: [ 'src' ] } );
 const [ folder, gaffr ] = [ 'gunnr', 'gaffr' ].map( folderOf );
+// The theme says "light", which a browser that forces dark mode overrides.
+const onlyLight = ( css ) => css.replace( /(color-scheme[\w-]*: )light\b/g, '$1only light' );
 const { save, saveFont, write } = collect();
 const kits = kitsOf( folder );
 const styles = kits.map( ( { slug, title } ) => ( { slug, title } ) );
 
-save( 'styles/look.css', designOf( { folder, look, wears: 'home', band: { slug: 'gaffr', wears: 'goalkeeper' }, saveFont } ) );
-save( 'styles/choices.css', choicesOf( kits ) );
+save( 'styles/look.css', onlyLight( designOf( { folder, look, wears: 'home', band: { slug: 'gaffr', wears: 'goalkeeper' }, saveFont } ) ) );
+save( 'styles/choices.css', onlyLight( choicesOf( kits ) ) );
 save( 'data/choices.json', { styles, palettes: [] } );
 save( 'data/duotones.json', duotonesOf( kits ) );
 save( 'data/product.json', { ...themeFacts( folder ), styles } );
