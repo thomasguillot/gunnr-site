@@ -26,15 +26,14 @@ function oneSide( value, scheme ) {
 export const kitsOf = ( folder ) => [
 	{ slug: 'home', title: 'Home', data: json( folder, 'theme.json' ) },
 	...files( join( folder, 'styles' ), '.json' ).map( ( file ) => ( { slug: basename( file, '.json' ).replace( /^\d+-/, '' ), data: json( folder, 'styles', file ) } ) ),
-].map( ( { slug, title, data } ) => ( { slug, title: title ?? data.title, data, scheme: data.settings.custom.colorScheme, hasPrint: Boolean( data.styles?.blocks?.[ 'core/post-featured-image' ]?.filter ) } ) );
+].map( ( { slug, title, data } ) => ( { slug, title: title ?? data.title, data, scheme: data.settings.custom.colorScheme } ) );
+
+/** "only" keeps a browser that forces dark mode from repainting a light design. A dark one stays as it is. */
+const schemeRule = ( scheme ) => [ 'color-scheme', scheme === 'light' ? 'only light' : scheme ];
 
 /** The rules that dress the site in a style, for a visitor who tries one. */
-export const choicesOf = ( kits ) => notice( 'the theme' ) + kits.map( ( { slug, scheme, hasPrint, data: { settings: { custom, color } } } ) =>
-	rules( `:root[data-style="${ slug }"], [data-swatch="${ slug }"]`, [ [ 'color-scheme', scheme ], ...customVars( custom ).filter( ( [ name ] ) => ! name.includes( 'color-scheme' ) ), ...paletteVars( color.palette ) ] )
-		+ ( hasPrint ? rules( `:root[data-style="${ slug }"] .print`, [ [ 'filter', `url(#print-${ slug })` ] ] ) : '' ) ).join( '' );
-
-/** The colors that a style prints pictures in. */
-export const duotonesOf = ( kits ) => kits.filter( ( { hasPrint } ) => hasPrint ).map( ( { slug, data } ) => ( { id: slug, colors: data.settings.color.duotone[ 0 ].colors } ) );
+export const choicesOf = ( kits ) => notice( 'the theme' ) + kits.map( ( { slug, scheme, data: { settings: { custom, color } } } ) =>
+	rules( `:root[data-style="${ slug }"], [data-swatch="${ slug }"]`, [ schemeRule( scheme ), ...customVars( custom ).filter( ( [ name ] ) => ! name.includes( 'color-scheme' ) ), ...paletteVars( color.palette ) ] ) ).join( '' );
 
 /**
  * The stylesheet of a site that wears one style.
@@ -53,7 +52,7 @@ export function designOf( { folder, look, wears, band, saveFont } ) {
 	const kits = kitsOf( folder );
 	const kitOf = ( name ) => kits.find( ( { slug } ) => slug === name );
 	const varsOf = ( name ) => colorVars( json( folder, 'styles/colors', files( join( folder, 'styles/colors' ), '.json' ).find( ( file ) => file.endsWith( `-${ name }.json` ) ) ).settings ).map( ( [ key, value ] ) => [ key, oneSide( value, kitOf( name ).scheme ) ] );
-	const { scheme, hasPrint } = kitOf( wears );
+	const { scheme } = kitOf( wears );
 	const other = new Map( varsOf( band.wears ) );
 	const colorOf = ( slug ) => other.get( '--wp--preset--color--' + slug );
 	return notice( 'look.mjs and Gunnr' )
@@ -62,7 +61,6 @@ export function designOf( { folder, look, wears, band, saveFont } ) {
 		+ tokenRules( design, ':root, .band' )
 		+ rules( '.band--' + band.slug, [ [ 'background', 'base' ], [ 'foreground', 'ink' ], [ 'primary', 'accent' ], [ 'primary-foreground', 'accent-ink' ], [ 'border', 'line' ], [ 'card', 'surface' ] ].map( ( [ token, slug ] ) => [ '--' + token, colorOf( slug ) ] ) )
 		+ rules( ':root', [ [ '--spine-background', colorOf( band.spine[ 0 ] ) ], [ '--spine-foreground', colorOf( band.spine[ 1 ] ) ] ] )
-		+ rules( ':root', [ [ 'color-scheme', scheme ], ...varsOf( wears ) ] )
-		+ ( hasPrint ? rules( '.print', [ [ 'filter', `url(#print-${ wears })` ] ] ) : '' )
+		+ rules( ':root', [ schemeRule( scheme ), ...varsOf( wears ) ] )
 		+ tokenRules( colors );
 }
