@@ -23,7 +23,7 @@ export default defineSite( {
 		// For the live examples on Match day.
 		gaffr: { repository: 'https://github.com/thomasguillot/gaffr.git', ref: '1.0.0', build: [ 'npm ci --no-audit --no-fund', 'npm run build' ] },
 	},
-	// The magazine Home with its shop, in WordPress Playground.
+	// The magazine Home with its shop and live matches, in WordPress Playground.
 	demos: [ { blueprint: 'demo/home/blueprint-shop.json' } ],
 	// The static copies of the demos were under /demo/, at first under other names.
 	moved: { '/demo': '/', '/demo/*': '/' },
