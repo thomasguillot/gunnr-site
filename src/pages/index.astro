@@ -23,13 +23,14 @@ import '../home.css';
 
 const files = import.meta.glob< { default: ImageMetadata } >( '../../images/demo-*.jpg', { eager: true } );
 const fronts = [
-	{ name: 'Home', subject: 'Soccer', style: 'White and red, with bold capitals', image: files[ '../../images/demo-home.jpg' ].default },
-	{ name: 'Away', subject: 'Eating and walking in a city', style: 'Yellow and navy, with thick rules and stripes', image: files[ '../../images/demo-away.jpg' ].default },
-	{ name: 'Third', subject: 'Records, films and small venues', style: 'Black and pink, with round corners and dots', image: files[ '../../images/demo-third.jpg' ].default },
+	{ name: 'Home', subject: 'Soccer', style: 'White, red and near-black', image: files[ '../../images/demo-home.jpg' ].default },
+	{ name: 'Away', subject: 'Eating and walking in a city', style: 'A dark page in navy and yellow, with red labels', image: files[ '../../images/demo-away.jpg' ].default },
+	{ name: 'Third', subject: 'Records, films and small venues', style: 'Light silver and near-black', image: files[ '../../images/demo-third.jpg' ].default },
 ];
-const { styles, patterns, templates } = product;
+const { styles, typesets, patterns, templates } = product;
 const figures = [
 	[ styles.length, 'styles' ],
+	[ typesets.length, 'typesets' ],
 	[ patterns.filter( ( item ) => item.categories[ 0 ].startsWith( 'gunnr' ) ).length, 'patterns for pages, stories and shops' ],
 	[ templates.length, 'templates' ],
 ];
@@ -50,7 +51,7 @@ const subjects = [
 ];
 ---
 
-<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with five styles, named like the kits of a team, and a shop when you add WooCommerce.">
+<Base title="a magazine theme for WordPress" description="Gunnr is a WordPress theme for magazines and blogs, with four styles, named like the kits of a team, and a shop when you add WooCommerce.">
 	<Lead title="The front page that fills itself" headlineFirst>
 		<ul class="fronts" slot="stage" aria-label="Three magazines made with Gunnr">
 			{ fronts.map( ( { name, subject, style, image }, index ) => (
@@ -83,8 +84,8 @@ const subjects = [
 		</div>
 	</Section>
 
-	<Section title="Five styles" id="styles" more={ { href: '/styles/', text: 'All styles' } }>
-		<p class="intro">The styles are named like the kits of a team.</p>
+	<Section title="Four styles" id="styles" more={ { href: '/styles/', text: 'All styles' } }>
+		<p class="intro">The styles are named like the kits of a team, and set the colors. Six typesets set the lettering, and work with every style.</p>
 		<ul class="tiles">
 			{ styles.map( ( { slug, title } ) => (
 				<li>
@@ -120,7 +121,7 @@ const subjects = [
 	<HomeEnd>
 		<Fragment slot="facts">
 			<div><h3>Your stories stay yours</h3><p>The story and page patterns are made of WordPress’s own blocks, so they keep working if you change themes, though they lose their look. <a href="/patterns/">All patterns</a></p></div>
-			<div><h3>Pictures in the colors of the style</h3><p>Every style but Home prints the pictures in lists in its own tones. The story itself shows them in full color. <a href="/styles/#pictures-in-the-styles-tones">How to turn it off</a></p></div>
+			<div><h3>Pictures in full color</h3><p>No style changes the colors of your pictures. Each has a filter in its own tones, for the lists where you want one. <a href="/styles/#pictures">How to use it</a></p></div>
 		</Fragment>
 	</HomeEnd>
 

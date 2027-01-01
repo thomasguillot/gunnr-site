@@ -72,7 +72,7 @@ export default defineSite( {
 		{
 			title: 'Styles and patterns',
 			pages: [
-				{ text: 'Styles', href: '/styles/', doc: 'styles.md', keywords: 'color palette dark light kit variation home away third fourth goalkeeper' },
+				{ text: 'Styles', href: '/styles/', doc: 'styles.md', keywords: 'color palette dark light kit variation home away third goalkeeper typeset lettering matchday stadium fanzine numbers tabloid encore' },
 				{ text: 'Patterns', href: '/patterns/', doc: 'patterns.md', keywords: 'review fact box timeline listings quote grid newsletter' },
 				{ text: 'Full pages', href: '/full-pages/', doc: 'full-pages.md', keywords: 'about subscribe event contact advertise newsletter page pattern' },
 				{ text: 'Templates', href: '/templates/', doc: 'templates.md', keywords: 'layout archive category author search 404' },
@@ -95,7 +95,7 @@ export default defineSite( {
 			pages: [
 				{ text: 'How the theme is built', href: '/develop/structure/', doc: 'develop/structure.md', keywords: 'files scripts build python code' },
 				{ text: 'Add a pattern', href: '/develop/add-a-pattern/', doc: 'develop/add-a-pattern.md', keywords: 'python build inserter register slug' },
-				{ text: 'Add a style', href: '/develop/add-a-style/', doc: 'develop/add-a-style.md', keywords: 'colors contrast texture' },
+				{ text: 'Add a style', href: '/develop/add-a-style/', doc: 'develop/add-a-style.md', keywords: 'colors contrast palette band' },
 				{ text: 'Change a typeface', href: '/develop/change-a-typeface/', doc: 'develop/change-a-typeface.md', keywords: 'font family woff2' },
 				{ text: 'Make a child theme', href: '/develop/child-theme/', doc: 'develop/child-theme.md', keywords: 'css functions override' },
 				{ text: 'Accessibility', href: '/accessibility/', doc: 'accessibility.md', keywords: 'wcag contrast keyboard screen reader' },

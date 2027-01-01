@@ -2,16 +2,18 @@
 .style-shot figcaption { align-items: center; display: flex; font-family: var(--font-ui); font-size: 1rem; font-weight: 700; justify-content: space-between; padding-block: 0.625rem; }
 .swatches { border: 1px solid var(--border); display: grid; grid-auto-flow: column; height: 1.75rem; list-style: none; }
 .text .swatches { list-style: none; padding: 0; }
-.pattern-shots, .template-shots { display: grid; gap: 2.5rem; }
-.text > :is(.pattern-shots, .template-shots) { list-style: none; max-width: none; padding: 0; }
+.pattern-shots, .template-shots, .typeset-shots { display: grid; gap: 2.5rem; }
+.text > :is(.pattern-shots, .template-shots, .typeset-shots) { list-style: none; max-width: none; padding: 0; }
 .pattern-shots p { margin-block: 0.25rem 0.875rem; max-width: 44rem; }
 .pattern-shots :is(h2, h3) { margin: 0; }
 .text .pattern-shots h2 { border: 0; font-size: var(--h3-size); padding: 0; }
-.text > :is(.pattern-shots, .template-shots) > li + li { margin: 0; }
+.text > :is(.pattern-shots, .template-shots, .typeset-shots) > li + li { margin: 0; }
 .pattern-shots > li { scroll-margin-block-start: calc(var(--header-height) + 1rem); }
 .template-shots { gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
 .template-shots img { aspect-ratio: 4 / 3; border: 1px solid var(--border); object-fit: cover; object-position: top; width: 100%; }
-.template-shots p { font-family: var(--font-ui); font-size: 1rem; font-weight: 700; margin-block-start: 0.5rem; }
+.typeset-shots { gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
+.typeset-shots img { border: 1px solid var(--border); width: 100%; }
+:is(.template-shots, .typeset-shots) p { font-family: var(--font-ui); font-size: 1rem; font-weight: 700; margin-block-start: 0.5rem; }
 @media print {
 	.style-shot { break-inside: avoid; }
 }

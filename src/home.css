@@ -10,19 +10,16 @@
 .page-shot img { width: 100%; }
 .tiles { display: grid; gap: 1.5rem 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; padding: 0; }
 .tiles a { color: var(--foreground); display: grid; text-decoration: none; }
-.tiles li:first-child { grid-column: 1 / -1; }
 .tiles__name { font-family: var(--head-font); font-size: 1.75rem; font-weight: var(--head-weight); line-height: 1.1; padding-block-end: 0.5rem; }
 .tiles a:hover .tiles__name { text-decoration: underline; }
 .tile { background: var(--wp--preset--color--base); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--wp--preset--color--ink) 25%, transparent); color: var(--wp--preset--color--ink); display: flex; flex-direction: column; height: clamp(9rem, 18vw, 15rem); justify-content: space-between; overflow: hidden; padding: 0.875rem; position: relative; }
-.tile::before { background: var(--wp--custom--shape--texture); content: ""; inset: 0; position: absolute; }
 .tile b { font-family: var(--wp--custom--typography--display); font-size: clamp(2.75rem, 5.5vw, 4.75rem); font-weight: var(--wp--custom--typography--display-weight); letter-spacing: var(--wp--custom--typography--display-tracking); line-height: var(--wp--custom--typography--display-leading); }
 .tile i { background: var(--wp--preset--color--accent); height: 32%; margin: 0 -0.875rem -0.875rem; position: relative; }
 @media (min-width: 700px) {
 	.fronts { grid-auto-columns: minmax(0, 1fr); overflow: visible; padding-block: 0; }
 }
 @media (min-width: 961px) {
-	.tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-	.tiles li:first-child { grid-column: auto; }
+	.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media print {
 	.fronts a { display: none !important; }

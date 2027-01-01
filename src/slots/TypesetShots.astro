@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import Zoom from 'documentation-site/components/Zoom.astro';
+import { product } from 'documentation-site/site';
+import '../shots.css';
+
+const shots = import.meta.glob< { default: ImageMetadata } >( '../../images/{shot-home,type-*}.jpg', { eager: true } );
+const typesets = product.typesets.map( ( { slug, title, file }: { slug: string; title: string; file?: string } ) => {
+	// The pictures of the styles already show the default lettering.
+	const shot = shots[ `../../images/${ file ? 'type-' + slug : 'shot-home' }.jpg` ];
+	if ( ! shot ) {
+		throw new Error( 'There is no picture of the typeset ' + title );
+	}
+	return { title, image: shot.default };
+} );
+---
+
+<ul class="typeset-shots">
+	{ typesets.map( ( { title, image } ) => (
+		<li>
+			<Zoom src={ image }><Image src={ image } alt={ `The top of the front page of the soccer demo in the typeset ${ title }` } widths={ [ 390, 640, 1280 ] } sizes="(min-width: 700px) 24rem, 100vw" /></Zoom>
+			<p>{ title }</p>
+		</li>
+	) ) }
+</ul>
