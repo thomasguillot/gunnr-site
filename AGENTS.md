@@ -24,7 +24,7 @@ A draft lands in `dist-draft/` and has a page with every component at `/draft/co
 | `social.mjs` | What the social image shows |
 | `examples/` | The block markup of the live examples on Match day. The site of Gaffr has the same folder |
 | `scripts/design.mjs` | Turns the theme into the design of the site. The site of Gaffr has the same file |
-| `src/slots/` | The pictures of styles, templates and patterns that a page asks for |
+| `src/slots/` | The pictures of styles, typesets, templates and patterns that a page asks for |
 | `src/pages/about.astro` | The About page. Its words are approved |
 | `scripts/generate.mjs` | Reads the theme and writes its facts and the design |
 | `scripts/pictures.mjs` | Takes the pictures |
@@ -50,7 +50,8 @@ In full: `npm run sources`, `npm run generate`, `npm run docs`, `npm run example
 - A script checks what it needs before it changes anything, and replaces its old output only when the new one is complete.
 - `generated/data/made-from.json` holds the commit that each part was made from. The build fails when a product has moved on.
 - The build also makes `llms.txt`, `llms-full.txt` and a Markdown version of every page. Never edit them. The versions come from the product through `npm run generate`, the tagline is in `family.json`, and what else the product needs (`alone`), the license and the sidebar are in `site.config.mjs`. After a change to any of these, read `dist/llms.txt` before you publish: its first lines have to be true, and every page has to be in the right group. The files go live only when the site is published, so publish it after every release.
-- Every picture comes from the demo Home, in the style Home, the default. Only what is about another style shows one: `shot-*` on the page Styles, and `demo-away.jpg` and `demo-third.jpg` on the home page. The patterns of the shop (`p-shop-*`) are taken on a second site, with WooCommerce and the shop of the demo.
+- Every picture comes from the demo Home, in the style Home, the default. Only what is about another style or typeset shows one: `shot-*` and `type-*` on the page Styles, and `demo-away.jpg` and `demo-third.jpg` on the home page. The patterns of the shop (`p-shop-*`) are taken on a second site, with WooCommerce and the shop of the demo.
+- The typesets are read from `styles/typography/` of the theme. Their pictures are taken last, because each one is saved for the whole demo.
 - The sizes and formats of the pictures are in the `AGENTS.md` of Gunnr, under Pictures.
 - When a control in the editor gets another name, `npm run pictures` says which picture it could not take. It does not notice an ugly crop, so look at every new picture.
 
@@ -106,7 +107,7 @@ A change to a component, the layout or a check belongs in that package, because 
 - Every page reads without JavaScript.
 - No tracking, no cookies, no pop-ups. The footer says so.
 - Write in US English, in short, plain sentences. No hype, no em dashes, no invented numbers, no testimonials. No first person outside the About page.
-- Gunnr has five styles, named like the kits of a team: Home, Away, Third, Fourth and Goalkeeper. The site wears Home. The three demo magazines are all called Gunnr, and go by the name of their style here. None is on the site. "Try it in WordPress Playground" opens Home with its shop, from `demo/home/blueprint-shop.json` on the main branch of the theme, which `demos` in `site.config.mjs` names. The page about installing links to all three.
+- Gunnr has four styles, named like the kits of a team: Home, Away, Third and Goalkeeper. A style sets the colors only. The lettering is a typeset: Matchday, which is the default, Stadium, Fanzine, Numbers, Tabloid and Encore. The site wears Home with Matchday. Pictures are in full color in every style. The three demo magazines are all called Gunnr, and go by the name of their style here. None is on the site. "Try it in WordPress Playground" opens Home with its shop, from `demo/home/blueprint-shop.json` on the main branch of the theme, which `demos` in `site.config.mjs` names. The page about installing links to all three.
 - `sources/gaffr` is there for the live examples and the band about Gaffr. Never suggest that one product needs the other: Gaffr works with any block theme, and Gunnr works alone.
 - Say soccer in stories, and both soccer and football in descriptions. Say field and kickoff in running text. Every club, player, match and publication is made up. Never name or hint at a real one.
 - `generated/data/heights.json` holds the first and the tallest height of each example. `npm run examples` writes it.
