@@ -189,7 +189,7 @@ async function documentation() {
 	await picture( 'e-styles.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/styles' );
 		await page.getByRole( 'button', { name: 'Browse styles' } ).click();
-		// The preview draws its frame first, and the drawing and the portrait much later.
+		// The preview draws its frame first, and the picture and the portrait much later.
 		for ( const block of [ 'post-featured-image', 'avatar' ] ) {
 			await page.frameLocator( 'iframe[name="editor-canvas"]' ).locator( `.wp-block-${ block } img[src*="/uploads/"]` ).first().waitFor( { timeout: 60000 } );
 		}
