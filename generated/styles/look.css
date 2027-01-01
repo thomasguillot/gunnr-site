@@ -94,7 +94,7 @@
 	--wp--preset--border-radius--card: var(--wp--custom--shape--radius);
 	--wp--preset--border-radius--control: var(--wp--custom--shape--control);
 	--wp--preset--border-radius--round: 9999px;
-	--wp--custom--color-scheme: only light;
+	--wp--custom--color-scheme: light;
 	--wp--custom--color-scheme-inverse: dark;
 	--wp--custom--motion--press: 160ms;
 	--wp--custom--motion--hover: 125ms;
@@ -103,7 +103,6 @@
 	--wp--custom--motion--leave: 150ms;
 	--wp--custom--motion--ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 	--wp--custom--motion--ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-	--wp--custom--shape--texture: none;
 	--wp--custom--shape--radius: 0px;
 	--wp--custom--shape--control: 0px;
 	--wp--custom--shape--field: 0px;
@@ -125,6 +124,12 @@
 	--wp--custom--typography--wordmark-tracking: -0.02em;
 	--wp--custom--typography--wordmark-leading: 0.86;
 	--wp--custom--typography--wordmark-advance: 0.5;
+	--wp--custom--typography--wordmark-floor: 1.125rem;
+	--wp--custom--typography--menu: var(--wp--preset--font-family--display);
+	--wp--custom--typography--menu-size: 1.1875rem;
+	--wp--custom--typography--menu-weight: 700;
+	--wp--custom--typography--menu-tracking: 0;
+	--wp--custom--typography--rank-column: 3.75rem;
 	--wp--custom--typography--title-leading: 0.98;
 	--wp--custom--typography--drop-cap: 5.6em;
 	--wp--custom--typography--drop-cap-leading: 0.76;
@@ -142,6 +147,7 @@
 	--wp--custom--typography--head-tracking: -0.012em;
 	--wp--custom--typography--head-leading: 1.02;
 	--wp--custom--typography--head-scale: 1;
+	--wp--custom--typography--head-advance: 0.47;
 	--wp--custom--typography--text: var(--wp--preset--font-family--text);
 	--wp--custom--typography--text-size: 1.25rem;
 	--wp--custom--typography--text-leading: 1.58;
@@ -152,6 +158,7 @@
 	--mark-light: block;
 	--mark-dark: none;
 	--header-lip: none;
+	--band-texture: none;
 	--button-pressed-background: var(--button-hover-background);
 	--button-press-scale: 0.97;
 	--button-press-move: 0px;
@@ -218,7 +225,6 @@
 	--highlight-foreground: var(--primary-foreground);
 	--highlight-leading: var(--wp--custom--typography--highlight-leading);
 	--highlight-padding: 0.15em 0.16em;
-	--band-texture: var(--wp--custom--shape--texture);
 	--radius-card: var(--wp--custom--shape--radius);
 	--radius-control: var(--wp--custom--shape--control);
 	--radius-field: var(--wp--custom--shape--field);
@@ -279,8 +285,8 @@
 	--label-weight: var(--wp--custom--typography--label-weight);
 	--label-case: var(--wp--custom--typography--label-case);
 	--label-tracking: var(--wp--custom--typography--label-tracking);
-	--label-background: var(--primary);
-	--label-foreground: var(--primary-foreground);
+	--label-background: var(--wp--custom--color--label);
+	--label-foreground: var(--wp--custom--color--label-ink);
 	--label-line: 0;
 	--label-shadow: none;
 	--label-padding: 0.34em 0.62em 0.28em;
@@ -309,12 +315,15 @@
 	--spine-foreground: #f6fbf3;
 }
 :root {
-	color-scheme: light;
+	color-scheme: only light;
 	--wp--custom--color--brand: #cf0a1d;
 	--wp--custom--color--brand-ink: #ffffff;
-	--wp--custom--color--deep: #173f4d;
+	--wp--custom--color--deep: #6a1024;
 	--wp--custom--color--deep-ink: #ffffff;
-	--wp--custom--color--band: #17110f;
+	--wp--custom--color--label: var(--wp--preset--color--accent);
+	--wp--custom--color--label-ink: var(--wp--preset--color--accent-ink);
+	--wp--custom--color--rail: var(--wp--preset--color--base);
+	--wp--custom--color--band: #cf0a1d;
 	--wp--custom--color--field: color-mix(in oklab, #17110f 62%, #ffffff);
 	--wp--custom--color--scheme: light;
 	--wp--custom--color--scheme-inverse: dark;
@@ -328,7 +337,7 @@
 	--wp--preset--color--accent-ink: #ffffff;
 	--wp--preset--color--link: #b80819;
 	--wp--preset--color--spot-ink: #ffffff;
-	--wp--preset--color--deep: #173f4d;
+	--wp--preset--color--deep: #6a1024;
 	--wp--preset--color--deep-ink: #ffffff;
 }
 :root {

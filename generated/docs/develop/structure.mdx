@@ -43,6 +43,24 @@ Each color holds two values, the one of the page and its reverse, with the CSS f
 
 Shapes and type are custom properties too, such as `--wp--custom--shape--radius`. So a block never needs a rule for one style.
 
+Labels, the short bars above section headings and the list beside the top story have properties of their own, under `color` in `custom`. A style can then give them a color apart from the palette, and the section styles **Color** and **Deep** replace them like the palette.
+
+The block of the site title reaches one pixel down over the line under the header, so that it runs into a band of its own color below.
+
+## How a typeset works
+
+A typeset is a file in `styles/typography/`. It lists its own families and the custom properties under `typography`, so WordPress lists it under **Typesets** and mixes it with any style. Matchday has no file: it is `theme.json`, which the list calls **Default**.
+
+`gunnr_preload_font()` reads which family headlines use and loads its first file early. So it follows the typeset, and a typeface of your own from the Font Library is left to the browser.
+
+A list with ten entries or more gets a wider column for its ranks, `rankColumn`, so that all titles in it still line up.
+
+From right to left, the color behind a headline is a border image and not a background with padding, because Safari leaves out the padding of some lines there.
+
+On wide screens the gaps of the header close up before the menu takes a second line, more so for a long site title. Search, account and cart keep their distance. A part of the header whose **Block Spacing** somebody changed keeps that: `gunnr_keep_header_spacing()` gives it the class `gunnr-own-gap`.
+
+The outline of what has the focus has the color of its text. Filled buttons, fields, boxes to tick, social links, the links of the account and some pictures are exceptions. Most of them have no text, or text in the color of the page around them. Their outline is Ink, the color of text on the page or in the section. Inside the outline of buttons, boxes to tick and social links is a line of Base, which shows on a background of Ink. The buttons of the cart, the checkout and the mini cart are always on Base and have no such line. On a picture, or beside another color, there is a second line around the first or inside it.
+
 ## How the layout follows the text
 
 Breakpoints are in `em`, in the stylesheets and under `viewport` in `theme.json`, which WooCommerce uses for the filters. So they follow the size of text in the settings of the browser, and larger text gets the layout of a smaller window. 60em is 960 pixels with text of the usual size.

@@ -1,6 +1,6 @@
 ---
 title: "Add a style"
-description: "Make a sixth style that passes the same checks as the others."
+description: "Make one more style that passes the same checks as the others."
 path: "develop/add-a-style"
 source: "docs/develop/add-a-style.md"
 ---
@@ -23,31 +23,35 @@ Add the style to `STYLES`. `page` holds the colors of the page, and `reverse` th
 
 ## 2. The strip behind the lead
 
-Add it to `BANDS`, for the page and in reverse. It must differ from the accent, or the block behind the site title gets lost.
+Add it to `BANDS`, for the page and in reverse.
 
 ```python
 "harbor": ("#dcd2be", "#1f3c47"),
 ```
 
-## 3. The tones of the pictures
+## 3. The tones of the Print filter
 
-Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray.
+Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray. No style applies the filter. An editor can.
 
 ```python
 "harbor": ("#14232b", "#0b7186", "#f3efe6"),
 ```
 
-## 4. The shape and the type
+## 4. Labels and the list beside the top story
 
-Add it to `SHAPE`. `texture` is a name from `TEXTURES`.
+Most styles leave these alone. Labels and the short bars above section headings take the accent. To give them another color, add it and the color of its text to `LABELS`, beside what is there:
 
 ```python
-"harbor": {"texture": "ruled", "radius": "0.25rem", "control": "0.25rem", "field": "0.25rem", "labelRadius": "0.25rem", "rule": "2px", "bar": "6px"},
+"harbor": ("#8a2b16", "#ffffff"),
 ```
 
-A new texture is a CSS background drawn in `currentColor`. Keep it faint, because text sits on it.
+The list beside the top story stands on the color of the page. To put it on another color of the palette, name it in `RAILS`, beside what is there:
 
-Then add its headlines and reading text to `TYPE`. Start from a copy of another entry.
+```python
+"harbor": "surface",
+```
+
+The lettering, the corners and the rules are the same in every style. Other lettering is a typeset, in `SETS` and `TYPE`: see [Change a typeface](/develop/change-a-typeface/).
 
 ## 5. Build and check
 
@@ -59,13 +63,13 @@ npm run test:contrast
 npm run test:schemas
 ```
 
-The first writes `05-harbor.json` in `styles/`, a palette in `styles/colors/` and a typeset in `styles/typography/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak. `tests/php/templates-test.php` lists the styles by title, so add yours there.
+The first writes `04-harbor.json` in `styles/` and a palette in `styles/colors/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak. `tests/php/templates-test.php` lists the styles by title, so add yours there. Some tests in `tests/` go through a list of all styles, so add its file name to those too.
 
 ## 6. Look at it
 
 Go to **Appearance**, **Editor**, **Styles**, **Browse styles** and pick it. Check these:
 
-- the block behind the site title against the strip under it;
+- the block behind the site title, the strip and the headline of the lead;
 - the pictures on the front page;
 - a section with each of Color, Deep, Ink and Paper;
 - a story, with its links and quotes.

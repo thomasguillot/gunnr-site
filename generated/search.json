@@ -32,6 +32,10 @@
 					"content": "Each uses another style. Nothing you do there is kept."
 				},
 				{
+					"heading": "try-it-with-a-demo-first",
+					"content": "Home with its shop and live matches also shows the soccer magazine with WooCommerce and with Gaffr, a plugin for live and match coverage. Gunnr needs neither."
+				},
+				{
 					"heading": "what-you-need",
 					"content": "WordPress 7.2 or later."
 				},
@@ -81,7 +85,7 @@
 				},
 				{
 					"heading": "take-a-first-look",
-					"content": "**Your style.** Go to **Appearance**, **Editor**, **Styles**, choose **Browse styles** and pick one of the five."
+					"content": "**Your style.** Go to **Appearance**, **Editor**, **Styles**, choose **Browse styles** and pick one of the four."
 				},
 				{
 					"heading": "take-a-first-look",
@@ -233,10 +237,6 @@
 					"heading": "add-more-than-text",
 					"content": "| Block     | Looks     |\n| --------- | --------- |\n| Separator | Short Bar |",
 					"table": "table-0"
-				},
-				{
-					"heading": "if-the-picture-has-other-colors-on-the-front-page",
-					"content": "Every style but Home prints the pictures in lists in its own colors. The story itself shows them in full color. Styles says how to turn that off."
 				}
 			],
 			"headings": [
@@ -255,10 +255,6 @@
 				{
 					"id": "add-more-than-text",
 					"content": "Add more than text"
-				},
-				{
-					"id": "if-the-picture-has-other-colors-on-the-front-page",
-					"content": "If the picture has other colors on the front page"
 				}
 			]
 		}
@@ -703,12 +699,12 @@
 	},
 	{
 		"title": "Styles",
-		"description": "Five styles, named like the kits of a team: Home, Away, Third, Fourth and Goalkeeper. A style sets the colors, type, texture, corners and rules.",
+		"description": "Four styles, named like the kits of a team: Home, Away, Third and Goalkeeper. A style sets the colors. All of them have the same square corners and rules, and start with the same lettering. Six typesets change that.",
 		"url": "/styles/",
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: color palette dark light kit variation home away third fourth goalkeeper"
+					"content": "Keywords: color palette dark light kit variation home away third goalkeeper typeset lettering matchday stadium fanzine numbers tabloid encore"
 				},
 				{
 					"content": "This page is for site owners. After it, you can pick a style, mix two of them and color a part of a page."
@@ -724,27 +720,23 @@
 				},
 				{
 					"heading": "home",
-					"content": "White, red and near-black, with bold capitals over sentence-case headlines. Square corners, no texture. It is the default, and WordPress lists it as **Default**."
+					"content": "White, red and near-black. A band of the same red as the block of the site title runs behind the top story. It is the default, and WordPress lists it as **Default**."
 				},
 				{
 					"heading": "away",
-					"content": "Yellow and navy, with heavy capitals set tight, thick rules and broad diagonal stripes, like a market awning."
+					"content": "A dark page in navy and yellow, with red labels."
 				},
 				{
 					"heading": "third",
-					"content": "Black and pink, with lighter capitals, round corners, pill labels and halftone dots."
-				},
-				{
-					"heading": "fourth",
-					"content": "Navy and pale gold, with serif headlines, thin rules and column lines."
+					"content": "Light silver and near-black. The list beside the top story stands on white."
 				},
 				{
 					"heading": "goalkeeper",
-					"content": "Green and off-white, with medium-weight headlines in sentence case, slightly round corners and ruled paper."
+					"content": "A dark page in grass green and off-white, with yellow."
 				},
 				{
 					"heading": "mix-your-own",
-					"content": "Pick the style first, because a style sets everything. Then change one part of it:"
+					"content": "Pick the style first. Then change one part of it:"
 				},
 				{
 					"heading": "mix-your-own",
@@ -752,43 +744,81 @@
 				},
 				{
 					"heading": "mix-your-own",
-					"content": "A **typeset** takes the lettering of another style. It is under **Typography**, **Typesets**."
+					"content": "A **typeset** changes the lettering and leaves the rest alone. It is under **Typography**, **Typesets**."
 				},
 				{
 					"heading": "mix-your-own",
-					"content": "Both parts have the name of the style they come from."
+					"content": "A palette has the name of the style it comes from."
 				},
 				{
 					"heading": "mix-your-own",
-					"content": "For the colors of Home, pick the **Home** palette. **Default** is something else: on Third, Fourth and Goalkeeper it shows Home’s colors turned around. The small pictures in the list of palettes can show a dark palette in its light colors. On your site it is dark."
+					"content": "A typeset works with every style and palette. Reading text is in Faustina in all of them."
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
-					"content": "Every style but Home prints the pictures in story lists in its own tones, so any photo sits well on a colored page. The picture at the top of an article, and those in its text, keep their colors."
+					"heading": "mix-your-own",
+					"content": "| Typeset                         | Headlines         | Menu and labels | Good for                           |\n| ------------------------------- | ----------------- | --------------- | ---------------------------------- |\n| Matchday, listed as **Default** | Mona Sans, narrow | Mona Sans       | Sport and news. Long headlines fit |",
+					"table": "table-0"
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
-					"content": "This is WordPress’s own duotone filter. To turn it off for a list:"
+					"heading": "mix-your-own",
+					"content": "| Typeset     | Headlines     | Menu and labels | Good for                                  |\n| ----------- | ------------- | --------------- | ----------------------------------------- |\n| **Stadium** | Archivo, wide | Archivo         | Short, loud headlines, such as for events |",
+					"table": "table-0"
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
+					"heading": "mix-your-own",
+					"content": "| Typeset     | Headlines                   | Menu and labels     | Good for                 |\n| ----------- | --------------------------- | ------------------- | ------------------------ |\n| **Fanzine** | Bricolage Grotesque, narrow | Bricolage Grotesque | Music, culture and clubs |",
+					"table": "table-0"
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "| Typeset     | Headlines          | Menu and labels            | Good for                             |\n| ----------- | ------------------ | -------------------------- | ------------------------------------ |\n| **Numbers** | Saira, very narrow | Saira, the menu narrow too | Results, rankings and long headlines |",
+					"table": "table-0"
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "| Typeset     | Headlines            | Menu and labels | Good for                 |\n| ----------- | -------------------- | --------------- | ------------------------ |\n| **Tabloid** | Roboto Serif, narrow | Figtree         | A newspaper with a serif |",
+					"table": "table-0"
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "| Typeset    | Headlines        | Menu and labels | Good for                  |\n| ---------- | ---------------- | --------------- | ------------------------- |\n| **Encore** | Instrument Serif | Figtree         | Arts, food and long reads |",
+					"table": "table-0"
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "To go back to Matchday, click **Default** in the list of typesets."
+				},
+				{
+					"heading": "mix-your-own",
+					"content": "For the colors of Home, pick the **Home** palette. **Default** is something else: on Away and Goalkeeper it shows Home’s colors turned around. The small pictures in the list of palettes can show a dark palette in its light colors. On your site it is dark."
+				},
+				{
+					"heading": "pictures",
+					"content": "Pictures are in full color in every style. Each style also has a duotone filter called **Print**, in three of its tones. To use it on the pictures of a list:"
+				},
+				{
+					"heading": "pictures",
 					"content": "Go to **Appearance**, **Editor**, **Templates** and open the template with the list."
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
+					"heading": "pictures",
 					"content": "Click a picture in the list, then choose **Edit pattern** in the sidebar."
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
+					"heading": "pictures",
 					"content": "Select the Featured Image block and open **Styles** in the sidebar."
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
-					"content": "Under **Filters**, choose **Duotone**, then **Unset**, the crossed-out circle. Save."
+					"heading": "pictures",
+					"content": "Under **Filters**, choose **Duotone**, then **Print**. Save."
 				},
 				{
-					"heading": "pictures-in-the-styles-tones",
-					"content": "**Clear** does something else: it goes back to the tones of the style. The setting covers every story in that list. One story cannot be left out."
+					"heading": "pictures",
+					"content": "The setting covers every story in that list. One story cannot be left out."
+				},
+				{
+					"heading": "pictures",
+					"content": "Did you pick a style before January 2027? Then your site keeps its colors, its lettering and the tones of its pictures, but the textures are gone. Pick a style again to get the new look, with pictures in full color. A site on **Default** has the new look at once. The style Fourth is not in the list anymore, so you cannot pick it again."
 				},
 				{
 					"heading": "color-one-section",
@@ -797,22 +827,22 @@
 				{
 					"heading": "color-one-section",
 					"content": "| Style | What it does   |\n| ----- | -------------- |\n| Color | The main color |",
-					"table": "table-0"
+					"table": "table-1"
 				},
 				{
 					"heading": "color-one-section",
-					"content": "| Style | What it does           |\n| ----- | ---------------------- |\n| Deep  | A second, darker color |",
-					"table": "table-0"
+					"content": "| Style | What it does   |\n| ----- | -------------- |\n| Deep  | A second color |",
+					"table": "table-1"
 				},
 				{
 					"heading": "color-one-section",
 					"content": "| Style | What it does                                                               |\n| ----- | -------------------------------------------------------------------------- |\n| Ink   | The page’s colors turned around: dark on a light page, light on a dark one |",
-					"table": "table-0"
+					"table": "table-1"
 				},
 				{
 					"heading": "color-one-section",
-					"content": "| Style | What it does         |\n| ----- | -------------------- |\n| Paper | The page’s own color |",
-					"table": "table-0"
+					"content": "| Style | What it does                          |\n| ----- | ------------------------------------- |\n| Paper | A quiet color beside that of the page |",
+					"table": "table-1"
 				},
 				{
 					"heading": "if-a-style-does-not-apply",
@@ -837,10 +867,6 @@
 					"content": "Third"
 				},
 				{
-					"id": "fourth",
-					"content": "Fourth"
-				},
-				{
 					"id": "goalkeeper",
 					"content": "Goalkeeper"
 				},
@@ -849,8 +875,8 @@
 					"content": "Mix your own"
 				},
 				{
-					"id": "pictures-in-the-styles-tones",
-					"content": "Pictures in the style’s tones"
+					"id": "pictures",
+					"content": "Pictures"
 				},
 				{
 					"id": "color-one-section",
@@ -1998,6 +2024,38 @@
 					"content": "Shapes and type are custom properties too, such as `--wp--custom--shape--radius`. So a block never needs a rule for one style."
 				},
 				{
+					"heading": "how-a-style-works",
+					"content": "Labels, the short bars above section headings and the list beside the top story have properties of their own, under `color` in `custom`. A style can then give them a color apart from the palette, and the section styles **Color** and **Deep** replace them like the palette."
+				},
+				{
+					"heading": "how-a-style-works",
+					"content": "The block of the site title reaches one pixel down over the line under the header, so that it runs into a band of its own color below."
+				},
+				{
+					"heading": "how-a-typeset-works",
+					"content": "A typeset is a file in `styles/typography/`. It lists its own families and the custom properties under `typography`, so WordPress lists it under **Typesets** and mixes it with any style. Matchday has no file: it is `theme.json`, which the list calls **Default**."
+				},
+				{
+					"heading": "how-a-typeset-works",
+					"content": "`gunnr_preload_font()` reads which family headlines use and loads its first file early. So it follows the typeset, and a typeface of your own from the Font Library is left to the browser."
+				},
+				{
+					"heading": "how-a-typeset-works",
+					"content": "A list with ten entries or more gets a wider column for its ranks, `rankColumn`, so that all titles in it still line up."
+				},
+				{
+					"heading": "how-a-typeset-works",
+					"content": "From right to left, the color behind a headline is a border image and not a background with padding, because Safari leaves out the padding of some lines there."
+				},
+				{
+					"heading": "how-a-typeset-works",
+					"content": "On wide screens the gaps of the header close up before the menu takes a second line, more so for a long site title. Search, account and cart keep their distance. A part of the header whose **Block Spacing** somebody changed keeps that: `gunnr_keep_header_spacing()` gives it the class `gunnr-own-gap`."
+				},
+				{
+					"heading": "how-a-typeset-works",
+					"content": "The outline of what has the focus has the color of its text. Filled buttons, fields, boxes to tick, social links, the links of the account and some pictures are exceptions. Most of them have no text, or text in the color of the page around them. Their outline is Ink, the color of text on the page or in the section. Inside the outline of buttons, boxes to tick and social links is a line of Base, which shows on a background of Ink. The buttons of the cart, the checkout and the mini cart are always on Base and have no such line. On a picture, or beside another color, there is a second line around the first or inside it."
+				},
+				{
 					"heading": "how-the-layout-follows-the-text",
 					"content": "Breakpoints are in `em`, in the stylesheets and under `viewport` in `theme.json`, which WooCommerce uses for the filters. So they follow the size of text in the settings of the browser, and larger text gets the layout of a smaller window. 60em is 960 pixels with text of the usual size."
 				},
@@ -2160,6 +2218,10 @@
 					"content": "How a style works"
 				},
 				{
+					"id": "how-a-typeset-works",
+					"content": "How a typeset works"
+				},
+				{
 					"id": "how-the-layout-follows-the-text",
 					"content": "How the layout follows the text"
 				},
@@ -2276,7 +2338,7 @@
 				},
 				{
 					"heading": "4-look-at-it",
-					"content": "Start the site of Install, build and check, and add the pattern to a new page or story. Look at it at 320, 390, 782 and 1280 pixels, in Home and in Third. To change the style, go to **Appearance**, **Editor**, **Styles**, **Browse styles**. Install, build and check says how to look at it from right to left."
+					"content": "Start the site of Install, build and check, and add the pattern to a new page or story. Look at it at 320, 390, 782 and 1280 pixels, in Home and in Away, which is dark. To change the style, go to **Appearance**, **Editor**, **Styles**, **Browse styles**. Install, build and check says how to look at it from right to left."
 				},
 				{
 					"heading": "4-look-at-it",
@@ -2292,7 +2354,7 @@
 				},
 				{
 					"heading": "5-check-it",
-					"content": "`not decided` means that axe-core could not measure something, mostly text on a picture or a texture. Look at that yourself."
+					"content": "`not decided` means that axe-core could not measure something, mostly text on a picture. Look at that yourself."
 				},
 				{
 					"heading": "6-document-it",
@@ -2345,12 +2407,12 @@
 	},
 	{
 		"title": "Add a style",
-		"description": "Make a sixth style that passes the same checks as the others.",
+		"description": "Make one more style that passes the same checks as the others.",
 		"url": "/develop/add-a-style/",
 		"structuredData": {
 			"contents": [
 				{
-					"content": "Keywords: colors contrast texture"
+					"content": "Keywords: colors contrast palette band"
 				},
 				{
 					"content": "This page is for developers who work on the theme itself. For one site, a child theme is the better place. The example here adds a style called Harbor."
@@ -2364,23 +2426,23 @@
 				},
 				{
 					"heading": "2-the-strip-behind-the-lead",
-					"content": "Add it to `BANDS`, for the page and in reverse. It must differ from the accent, or the block behind the site title gets lost."
+					"content": "Add it to `BANDS`, for the page and in reverse."
 				},
 				{
-					"heading": "3-the-tones-of-the-pictures",
-					"content": "Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray."
+					"heading": "3-the-tones-of-the-print-filter",
+					"content": "Add them to `TONES`, shadows first. Two are enough when they blend cleanly. Add one in the middle when they meet in gray. No style applies the filter. An editor can."
 				},
 				{
-					"heading": "4-the-shape-and-the-type",
-					"content": "Add it to `SHAPE`. `texture` is a name from `TEXTURES`."
+					"heading": "4-labels-and-the-list-beside-the-top-story",
+					"content": "Most styles leave these alone. Labels and the short bars above section headings take the accent. To give them another color, add it and the color of its text to `LABELS`, beside what is there:"
 				},
 				{
-					"heading": "4-the-shape-and-the-type",
-					"content": "A new texture is a CSS background drawn in `currentColor`. Keep it faint, because text sits on it."
+					"heading": "4-labels-and-the-list-beside-the-top-story",
+					"content": "The list beside the top story stands on the color of the page. To put it on another color of the palette, name it in `RAILS`, beside what is there:"
 				},
 				{
-					"heading": "4-the-shape-and-the-type",
-					"content": "Then add its headlines and reading text to `TYPE`. Start from a copy of another entry."
+					"heading": "4-labels-and-the-list-beside-the-top-story",
+					"content": "The lettering, the corners and the rules are the same in every style. Other lettering is a typeset, in `SETS` and `TYPE`: see Change a typeface."
 				},
 				{
 					"heading": "5-build-and-check",
@@ -2388,7 +2450,7 @@
 				},
 				{
 					"heading": "5-build-and-check",
-					"content": "The first writes `05-harbor.json` in `styles/`, a palette in `styles/colors/` and a typeset in `styles/typography/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak. `tests/php/templates-test.php` lists the styles by title, so add yours there."
+					"content": "The first writes `04-harbor.json` in `styles/` and a palette in `styles/colors/`. The second measures the colors on every surface: 4.5:1 for text, 3:1 for the edges of fields. It names the pairs that are too weak. `tests/php/templates-test.php` lists the styles by title, so add yours there. Some tests in `tests/` go through a list of all styles, so add its file name to those too."
 				},
 				{
 					"heading": "6-look-at-it",
@@ -2396,7 +2458,7 @@
 				},
 				{
 					"heading": "6-look-at-it",
-					"content": "the block behind the site title against the strip under it;"
+					"content": "the block behind the site title, the strip and the headline of the lead;"
 				},
 				{
 					"heading": "6-look-at-it",
@@ -2425,12 +2487,12 @@
 					"content": "2. The strip behind the lead"
 				},
 				{
-					"id": "3-the-tones-of-the-pictures",
-					"content": "3. The tones of the pictures"
+					"id": "3-the-tones-of-the-print-filter",
+					"content": "3. The tones of the Print filter"
 				},
 				{
-					"id": "4-the-shape-and-the-type",
-					"content": "4. The shape and the type"
+					"id": "4-labels-and-the-list-beside-the-top-story",
+					"content": "4. Labels and the list beside the top story"
 				},
 				{
 					"id": "5-build-and-check",
@@ -2456,7 +2518,7 @@
 					"content": "This page is for developers who work on the theme itself, or on a copy of it. The example puts Archivo Condensed in the place of Mona Sans Condensed."
 				},
 				{
-					"content": "Gunnr has three families. `display` is for headlines, labels and numerals, `sans` for the interface, and `text` for reading. The first two are one pair of files at two widths."
+					"content": "The theme has three families of its own. `display` is for headlines, labels and numerals, `sans` for the interface, and `text` for reading. The first two are one pair of files at two widths. The other typesets are in `SETS`: each adds a fourth family, `headline`, for headlines, numerals and the site title, and keeps `display` for labels and buttons. Stadium sets its numerals in `display` too, because those of `headline` are very wide."
 				},
 				{
 					"heading": "1-add-the-files",
@@ -2471,57 +2533,73 @@
 					"content": "In `bin/build-theme-json.py`, change the entry in `FACES`. Keep its slug, because everything else uses it."
 				},
 				{
-					"heading": "3-load-it-early",
-					"content": "In `functions.php`, change the file in `gunnr_preload_font()`. It is the only other place that names a font."
-				},
-				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
 					"content": "Fonts differ in width and height, so look at the site before you call it done. Archivo is wider than Mona Sans at 75 percent, and a long site title takes one more line."
 				},
 				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
 					"content": "| What looks wrong                    | What to change                                          |\n| ----------------------------------- | ------------------------------------------------------- |\n| Headlines are too wide or too small | `displayScale` in `TYPE`. A wide font needs less than 1 |",
 					"table": "table-0"
 				},
 				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
+					"content": "| What looks wrong                       | What to change                                                                                                                |\n| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |\n| A word in the name of a product breaks | `headAdvance` in `TYPE`: the width of an average letter at the size that `headScale` gives, as a share of the size without it |",
+					"table": "table-0"
+				},
+				{
+					"heading": "3-build-then-fit-it",
 					"content": "| What looks wrong                                  | What to change                               |\n| ------------------------------------------------- | -------------------------------------------- |\n| Lines of a headline touch, or stand too far apart | `displayLeading` and `headLeading` in `TYPE` |",
 					"table": "table-0"
 				},
 				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
 					"content": "| What looks wrong                                                    | What to change               |\n| ------------------------------------------------------------------- | ---------------------------- |\n| The blocks of color behind the lead headline overlap or leave a gap | `highlightLeading` in `TYPE` |",
 					"table": "table-0"
 				},
 				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
 					"content": "| What looks wrong                                                | What to change                                                                               |\n| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |\n| The site title takes too many lines, or does not fill its place | `wordmarkAdvance` in `FACE_SETTINGS`: the width of an average letter, as a share of its size |",
 					"table": "table-0"
 				},
 				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
 					"content": "| What looks wrong                                    | What to change                                                                                                                                                 |\n| --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |\n| Titles start above or below the numeral beside them | `headRise` in `TYPE`, and `numeralRise` in `FACE_SETTINGS`. How far the capitals or the figures reach above the middle of their line, as a share of their size |",
 					"table": "table-0"
 				},
 				{
-					"heading": "4-build-then-fit-it",
+					"heading": "3-build-then-fit-it",
 					"content": "| What looks wrong                               | What to change                                       |\n| ---------------------------------------------- | ---------------------------------------------------- |\n| Labels and numerals are too light or too heavy | `labelWeight` and `numeralWeight` in `FACE_SETTINGS` |",
 					"table": "table-0"
 				},
 				{
-					"heading": "4-build-then-fit-it",
-					"content": "`TYPE` has an entry for each style. Change the ones that use the family."
+					"heading": "3-build-then-fit-it",
+					"content": "| What looks wrong         | What to change                                   |\n| ------------------------ | ------------------------------------------------ |\n| The menu takes two lines | `menuSize` and `menuTracking` in `FACE_SETTINGS` |",
+					"table": "table-0"
 				},
 				{
-					"heading": "5-finish",
+					"heading": "3-build-then-fit-it",
+					"content": "| What looks wrong                       | What to change                  |\n| -------------------------------------- | ------------------------------- |\n| A rank of two digits touches its title | `rankColumn` in `FACE_SETTINGS` |",
+					"table": "table-0"
+				},
+				{
+					"heading": "3-build-then-fit-it",
+					"content": "| What looks wrong                                  | What to change                                                        |\n| ------------------------------------------------- | --------------------------------------------------------------------- |\n| A long site title takes too many lines on a phone | `wordmarkFloor` in `FACE_SETTINGS`: the smallest size before it wraps |",
+					"table": "table-0"
+				},
+				{
+					"heading": "3-build-then-fit-it",
+					"content": "`TYPE` has an entry for Matchday, the lettering of the theme, and one for each other typeset. An entry there overrides `FACE_SETTINGS`. The theme loads the file for headlines early by itself, so no other file names a font."
+				},
+				{
+					"heading": "4-finish",
 					"content": "Run `npm run test:schemas`."
 				},
 				{
-					"heading": "5-finish",
+					"heading": "4-finish",
 					"content": "Update the font credits in `readme.txt` and `README.md`."
 				},
 				{
-					"heading": "5-finish",
+					"heading": "4-finish",
 					"content": "Check the license of the font. It must allow you to share the files with the theme."
 				}
 			],
@@ -2535,16 +2613,12 @@
 					"content": "2. Change the family"
 				},
 				{
-					"id": "3-load-it-early",
-					"content": "3. Load it early"
+					"id": "3-build-then-fit-it",
+					"content": "3. Build, then fit it"
 				},
 				{
-					"id": "4-build-then-fit-it",
-					"content": "4. Build, then fit it"
-				},
-				{
-					"id": "5-finish",
-					"content": "5. Finish"
+					"id": "4-finish",
+					"content": "4. Finish"
 				}
 			]
 		}
@@ -2582,7 +2656,7 @@
 				},
 				{
 					"heading": "2-settings",
-					"content": "A style that you pick in the editor comes after this file, and brings its own shape."
+					"content": "A style that you pick in the editor comes after this file. It brings colors only, so the corners stay as you set them."
 				},
 				{
 					"heading": "3-a-style-of-your-own",
@@ -2671,7 +2745,7 @@
 				},
 				{
 					"heading": "what-the-theme-does",
-					"content": "Text has a contrast of at least 5.18:1 in all five styles. The rule asks for 4.5:1."
+					"content": "Text on the pages of the demo has a contrast of at least 5.34:1 in all four styles. The rule asks for 4.5:1."
 				},
 				{
 					"heading": "what-the-theme-does",
@@ -2711,7 +2785,7 @@
 				},
 				{
 					"heading": "what-was-not-tested",
-					"content": "A palette of one style mixed with the type of another."
+					"content": "Palettes mixed across styles. A palette was measured in its own style only."
 				},
 				{
 					"heading": "what-was-not-tested",
@@ -2731,7 +2805,7 @@
 				},
 				{
 					"heading": "what-is-up-to-you",
-					"content": "**Pictures that need their color.** Every style but Home prints pictures in lists in its own colors. If color carries the point, say it in the caption too."
+					"content": "**Pictures that need their color.** The **Print** filter takes the colors out of a picture. If color carries the point, say it in the caption too."
 				},
 				{
 					"heading": "what-is-up-to-you",
