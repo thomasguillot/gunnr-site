@@ -1,7 +1,7 @@
 // Takes the pictures of the documentation from the demo magazines of the theme in sources/, on throwaway sites. All come from the magazine
 // Home in the style Home, which a new site has: the templates (t-*), patterns (p-*), headers (h-*) and editor (e-*). shot-* is its front
-// page in every style, and only demo-away and demo-third show the other two magazines. The patterns of the shop (p-shop-*) are taken on a
-// second site of Home, with WooCommerce and its shop.
+// page in every style, and type-* in every typeset but the default. Only demo-away and demo-third show the other two magazines. The patterns
+// of the shop (p-shop-*) are taken on a second site of Home, with WooCommerce and its shop.
 // Needs a browser once: npx playwright-core install chromium. A name or two limits it, such as "t- e-sticky".
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -10,7 +10,7 @@ import { folderOf } from 'documentation-site/files';
 import { api, close, editor, finish, open, origin, show, visit } from 'documentation-site/playground';
 
 const theme = folderOf( 'gunnr' );
-const { styles, patterns } = JSON.parse( readFileSync( join( root, 'generated/data/product.json' ), 'utf8' ) );
+const { styles, typesets, patterns } = JSON.parse( readFileSync( join( root, 'generated/data/product.json' ), 'utf8' ) );
 const only = process.argv.slice( 2 );
 const images = join( root, 'images' );
 const wanted = ( name ) => ! only.length || only.some( ( word ) => name.startsWith( word ) );
@@ -60,6 +60,38 @@ async function shots( names ) {
 			await show( page, '/' );
 			await page.screenshot( file );
 		} ) );
+	}
+}
+
+/** A typeset is saved for the whole site, as the Site Editor does it, and taken back after the pictures. */
+async function lettering() {
+	const added = typesets.filter( ( { slug, file } ) => file && wanted( `type-${ slug }.jpg` ) );
+	if ( ! added.length ) {
+		return;
+	}
+	const save = ( change ) => visit( 1280, 900, 1, async ( page ) => {
+		await editor( page, '/wp-admin/post-new.php' );
+		const [ { _links: links } ] = await api( page, '/wp/v2/themes?status=active' );
+		const path = '/wp/v2/global-styles/' + links[ 'wp:user-global-styles' ][ 0 ].href.split( '/' ).pop();
+		const { settings, styles: rules } = await api( page, path + '?context=edit' );
+		await api( page, path, 'POST', change );
+		return { settings, styles: rules };
+	} );
+	let before;
+	for ( const { slug, file } of added ) {
+		await picture( `type-${ slug }.jpg`, async ( shot ) => {
+			const { settings } = JSON.parse( readFileSync( join( theme, 'styles/typography', file ), 'utf8' ) );
+			const old = await save( { settings, styles: {} } );
+			before ??= old;
+			await read( 1280, 900, async ( page, context ) => {
+				await context.addCookies( [ { name: 'wp_static_export', value: 'nolive', url: origin } ] );
+				await show( page, '/' );
+				await page.screenshot( shot );
+			} );
+		} );
+	}
+	if ( before ) {
+		await save( before );
 	}
 }
 
@@ -157,6 +189,10 @@ async function documentation() {
 	await picture( 'e-styles.png', ( file ) => visit( 1280, 900, 2, async ( page ) => {
 		await editor( page, '/wp-admin/site-editor.php?p=/styles' );
 		await page.getByRole( 'button', { name: 'Browse styles' } ).click();
+		// The preview draws its frame first, and the drawing and the portrait much later.
+		for ( const block of [ 'post-featured-image', 'avatar' ] ) {
+			await page.frameLocator( 'iframe[name="editor-canvas"]' ).locator( `.wp-block-${ block } img[src*="/uploads/"]` ).first().waitFor( { timeout: 60000 } );
+		}
 		await page.waitForTimeout( 4000 );
 		await page.screenshot( file );
 	} ) );
@@ -215,13 +251,15 @@ async function documentation() {
 const magazines = [
 	[ 'away', [], () => {} ],
 	[ 'third', [], () => {} ],
-	[ 'home', [ 'shot-', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
+	[ 'home', [ 'shot-', 'type-', 'full-', 't-', 'h-', 'p-', 'e-' ], async () => {
 		await shots( styles.map( ( { slug } ) => slug ) );
 		await picture( 'full-home.jpg', ( file ) => read( 1280, 900, async ( page ) => {
 			await show( page, '/' );
 			await page.screenshot( { ...file, fullPage: true } );
 		} ) );
 		await documentation();
+		// Last, because every typeset adds a revision, and the Site Editor counts them.
+		await lettering();
 	} ],
 ];
 for ( const [ slug, names, rest ] of magazines ) {
